@@ -19,7 +19,7 @@
     .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:#0b0f14}.ticker-track{display:flex;width:max-content;animation:marquee 36s linear infinite;padding:15px 0;gap:34px;color:#818b97;font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase}.ticker-track b{color:var(--acid);font-weight:400}@keyframes marquee{to{transform:translateX(-50%)}}
     .section{padding:112px 0;border-bottom:1px solid var(--line);position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.section-index{color:var(--acid);font-size:10px}.section-title{font:700 clamp(38px,5vw,64px)/1.02 var(--display);letter-spacing:-.075em;margin:15px 0 0}.section-title em{font-style:normal;color:#79838f}.section-desc{max-width:380px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
     .work-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:#9da7b3;padding:8px 13px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.07em;cursor:pointer;transition:.2s}.filter:hover,.filter.active{color:var(--acid);border-color:rgba(213,251,98,.6);background:rgba(213,251,98,.06)}.work-count{font:10px var(--mono);color:#6e7885}
-    .project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}.project{--glow:rgba(213,251,98,.12);min-height:355px;grid-column:span 6;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#141b24,#0c1118 72%);padding:25px;display:flex;flex-direction:column;isolation:isolate;transform-style:preserve-3d;transition:border-color .3s,transform .3s,box-shadow .3s}.project:nth-child(1),.project:nth-child(4){grid-column:span 7}.project:nth-child(2),.project:nth-child(3){grid-column:span 5}.project:hover{border-color:rgba(213,251,98,.42);box-shadow:0 24px 70px rgba(0,0,0,.24),inset 0 0 80px var(--glow)}.project[hidden]{display:none}.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,80%) var(--my,10%),var(--glow),transparent 42%);opacity:.8;z-index:-1;pointer-events:none}.project-top{display:flex;justify-content:space-between;gap:14px;align-items:center;position:relative;z-index:2}.project-label{font-size:9px;color:var(--acid)}.project-state{font:9px var(--mono);color:#8c96a3;border:1px solid var(--line);padding:5px 8px}.project-art{height:150px;position:relative;margin:18px -2px 20px;overflow:hidden;display:flex;align-items:center;justify-content:center}.project h3{font:700 clamp(24px,3vw,34px)/1.05 var(--display);letter-spacing:-.06em;margin:0 0 11px;position:relative;z-index:2}.project p{max-width:590px;color:#9ca6b2;font-size:12px;line-height:1.8;margin:0 0 22px;position:relative;z-index:2}.project-foot{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:15px;position:relative;z-index:2}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font:9px var(--mono);color:#b4bdc8;border:1px solid rgba(220,230,240,.12);padding:5px 7px}.project-link{font:10px var(--mono);color:var(--acid);white-space:nowrap}.project-link:hover{text-decoration:underline;text-underline-offset:4px}
+    .project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}.project{--glow:rgba(213,251,98,.12);min-height:355px;grid-column:span 6;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#141b24,#0c1118 72%);padding:25px;display:flex;flex-direction:column;isolation:isolate;transform-style:preserve-3d;transition:border-color .3s,transform .3s,box-shadow .3s}.project:nth-child(1),.project:nth-child(4){grid-column:span 7}.project:nth-child(2),.project:nth-child(3){grid-column:span 5}.project:hover{border-color:rgba(213,251,98,.42);box-shadow:0 24px 70px rgba(0,0,0,.24),inset 0 0 80px var(--glow)}.project[hidden]{display:none}.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,80%) var(--my,10%),var(--glow),transparent 42%);opacity:.8;z-index:-1;pointer-events:none}.project-top{display:flex;justify-content:space-between;gap:14px;align-items:center;position:relative;z-index:2}.project-label{font-size:9px;color:var(--acid)}.project-state{font:9px var(--mono);color:#8c96a3;border:1px solid var(--line);padding:5px 8px}.project-art{height:150px;position:relative;margin:18px -2px 20px;overflow:hidden;display:flex;align-items:center;justify-content:center}.project h3{font:700 clamp(24px,3vw,34px)/1.05 var(--display);letter-spacing:-.06em;margin:0 0 11px;position:relative;z-index:2}.project p{max-width:590px;color:#9ca6b2;font-size:12px;line-height:1.8;margin:0 0 22px;position:relative;z-index:2}.project-foot{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:15px;position:relative;z-index:2}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font:9px var(--mono);color:#b4bdc8;border:1px solid rgba(220,230,240,.12);padding:5px 7px;white-space:nowrap;line-height:1.35}.project-link{font:10px var(--mono);color:var(--acid);white-space:nowrap}.project-link:hover{text-decoration:underline;text-underline-offset:4px}
     /* Bespoke CSS artwork for each case study */
     .art-kavosh{background:radial-gradient(ellipse,rgba(117,227,209,.1),transparent 65%)}.data-plane{width:230px;height:125px;position:relative;transform:rotateX(58deg) rotateZ(-28deg);transform-style:preserve-3d}.data-plane i{position:absolute;width:100%;height:100%;border:1px solid rgba(117,227,209,.4);background:linear-gradient(135deg,rgba(117,227,209,.08),transparent);transform:translateZ(var(--z));box-shadow:0 0 20px rgba(117,227,209,.04)}.data-plane i:nth-child(1){--z:0px}.data-plane i:nth-child(2){--z:15px}.data-plane i:nth-child(3){--z:30px}.data-plane i:nth-child(4){--z:45px}.data-plane:after{content:"";position:absolute;inset:15px;background:repeating-linear-gradient(90deg,transparent 0 24px,rgba(117,227,209,.25) 25px 26px),repeating-linear-gradient(0deg,transparent 0 24px,rgba(117,227,209,.25) 25px 26px);transform:translateZ(54px)}
     .art-agile{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.agile-bars{display:flex;align-items:end;gap:8px;height:105px;transform:skewY(-8deg)}.agile-bars i{display:block;width:17px;height:var(--h);border:1px solid rgba(169,149,255,.7);background:linear-gradient(0deg,rgba(169,149,255,.35),rgba(169,149,255,.02));box-shadow:0 0 18px rgba(169,149,255,.08)}.agile-axis{position:absolute;width:250px;height:1px;background:rgba(169,149,255,.5);transform:rotate(-8deg);bottom:33px}
@@ -28,7 +28,16 @@
     .art-semantic{background:radial-gradient(ellipse,rgba(117,227,209,.12),transparent 68%)}.semantic-rings{width:142px;height:142px;border:1px solid rgba(117,227,209,.55);border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:0 0 35px rgba(117,227,209,.08)}.semantic-rings i{position:absolute;border:1px solid rgba(117,227,209,.35);border-radius:50%;inset:18px}.semantic-rings i:nth-child(2){inset:37px}.semantic-rings i:nth-child(3){inset:57px}.semantic-rings b{width:9px;height:9px;background:var(--cyan);border-radius:50%;box-shadow:0 0 22px var(--cyan);position:absolute;top:17px;right:28px}
     .art-askdb{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.askdb-visual{width:230px;height:115px;position:relative;display:flex;align-items:center;justify-content:center;gap:12px}.askdb-visual span,.askdb-visual b{font:10px var(--mono);letter-spacing:.12em;color:#d4caff;border:1px solid rgba(169,149,255,.55);padding:10px 12px;background:rgba(169,149,255,.08)}.askdb-visual b{color:var(--acid);border-color:rgba(213,251,98,.5)}.askdb-visual i{position:absolute;width:18px;height:1px;background:rgba(169,149,255,.6);left:calc(50% - 9px)}.askdb-visual i:nth-of-type(1){top:25px;transform:rotate(25deg)}.askdb-visual i:nth-of-type(2){top:50%;transform:rotate(0)}.askdb-visual i:nth-of-type(3){bottom:25px;transform:rotate(-25deg)}
     .art-laboriq{background:radial-gradient(ellipse,rgba(213,251,98,.10),transparent 68%)}
-    .art-customs-logistics{background:radial-gradient(ellipse,rgba(117,227,209,.11),transparent 68%)}.logistics-flow{width:250px;height:110px;position:relative;display:flex;align-items:center;justify-content:space-between}.logistics-flow:before{content:"";position:absolute;left:20px;right:20px;top:50%;height:1px;background:linear-gradient(90deg,rgba(117,227,209,.2),rgba(117,227,209,.8),rgba(117,227,209,.2))}.logistics-flow i{width:25px;height:25px;border:1px solid rgba(117,227,209,.7);background:#101820;transform:rotate(45deg);z-index:1;box-shadow:0 0 18px rgba(117,227,209,.12)}.logistics-flow b{position:absolute;left:calc(50% - 20px);top:calc(50% - 8px);font:8px var(--mono);letter-spacing:.1em;color:var(--acid);background:#101820;padding:3px 5px}
+    .project-art.art-epl,.project-art.art-logistics{display:block;height:156px;margin:14px -25px 16px;background:#070b10}
+    .project-art.art-epl svg,.project-art.art-logistics svg{width:100%;height:100%;display:block}
+    .epl-doc{animation:epl-run 3.8s linear infinite}
+    .epl-doc.d2{animation-duration:5s;animation-delay:-1.6s}
+    .epl-doc.d3{animation-duration:4.4s;animation-delay:-2.4s}
+    @keyframes epl-run{from{transform:translate(0,0)}to{transform:translate(34px,-28px)}}
+    .truck-drift{animation:truck-drift 6.8s ease-in-out infinite alternate}
+    .truck-drift.alt{animation-duration:8.6s;animation-delay:-2.2s}
+    .truck-drift.far{animation-duration:10s;animation-delay:-4s}
+    @keyframes truck-drift{from{transform:translateX(-5px)}to{transform:translateX(10px)}}
     .art-customs-assessment{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.assessment-doc{width:86px;height:112px;border:1px solid rgba(169,149,255,.65);background:linear-gradient(145deg,rgba(169,149,255,.12),rgba(169,149,255,.02));position:relative;padding:28px 14px;box-shadow:15px 10px 0 -7px rgba(169,149,255,.12),30px 20px 0 -14px rgba(169,149,255,.10)}.assessment-doc i{display:block;height:1px;background:rgba(210,201,255,.55);margin:0 0 11px}.assessment-doc b{position:absolute;right:-20px;bottom:8px;width:29px;height:29px;border:1px solid var(--acid);border-radius:50%;display:grid;place-items:center;color:var(--acid);font:14px var(--mono);background:#10151d}
     .art-moneasy-wallet{background:radial-gradient(ellipse,rgba(169,149,255,.15),transparent 68%)}.wallet-card{width:142px;height:88px;border:1px solid rgba(169,149,255,.7);border-radius:12px;background:linear-gradient(135deg,rgba(169,149,255,.2),rgba(169,149,255,.04));position:relative;padding:15px;box-shadow:0 12px 35px rgba(0,0,0,.2)}.wallet-card i{display:block;width:24px;height:17px;border:1px solid rgba(213,251,98,.7);border-radius:4px}.wallet-card b{position:absolute;right:14px;top:15px;font:10px var(--mono);letter-spacing:.1em;color:var(--acid)}.wallet-card em{position:absolute;bottom:13px;left:15px;font:8px var(--mono);font-style:normal;letter-spacing:.18em;color:rgba(255,255,255,.7)}
     .art-customs-seal{background:radial-gradient(ellipse,rgba(213,251,98,.10),transparent 68%)}.seal-radar{width:126px;height:126px;border:1px solid rgba(213,251,98,.55);border-radius:50%;position:relative;display:grid;place-items:center;background:repeating-radial-gradient(circle,transparent 0 19px,rgba(213,251,98,.12) 20px 21px)}.seal-radar:before{content:"";position:absolute;width:1px;height:100%;background:rgba(213,251,98,.2);transform:rotate(45deg)}.seal-radar i{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--acid);box-shadow:0 0 12px var(--acid)}.seal-radar i:nth-child(1){top:20px;left:37px}.seal-radar i:nth-child(2){right:17px;top:54px}.seal-radar i:nth-child(3){bottom:19px;left:53px}.seal-radar b{font:9px var(--mono);color:var(--acid);letter-spacing:.08em;background:#11170e;padding:5px 7px;border:1px solid rgba(213,251,98,.35)}
@@ -39,7 +48,7 @@
     .contact{padding:110px 0 70px;position:relative;overflow:hidden}.contact:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;border:1px solid rgba(213,251,98,.13);right:-180px;top:0;box-shadow:0 0 0 55px rgba(213,251,98,.018),0 0 0 110px rgba(213,251,98,.014)}.contact h2{font:800 clamp(58px,10vw,128px)/.9 var(--display);letter-spacing:-.09em;margin:24px 0 32px;position:relative}.contact h2 span{color:var(--acid)}.contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:25px;position:relative}.contact-bottom p{max-width:350px;color:var(--muted);font-size:13px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.footer{border-top:1px solid var(--line);padding:22px 0 30px;color:#78838f;font:9px var(--mono);text-transform:uppercase;letter-spacing:.1em;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer a:hover{color:var(--acid)}
     .scroll-progress{position:fixed;top:0;left:0;height:2px;background:var(--acid);width:0;z-index:100;box-shadow:0 0 12px var(--acid)}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.cursor-glow{position:fixed;pointer-events:none;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(213,251,98,.045),transparent 68%);transform:translate(-50%,-50%);z-index:1;mix-blend-mode:screen}
     @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding:75px 0 30px}.hero-copy{padding:20px 0 0}.hero-art{height:440px;margin-top:-10px}.hero:after{right:-40vw;top:0}.section{padding:82px 0}.section-head{align-items:start;flex-direction:column;gap:18px}.project:nth-child(n){grid-column:span 6}.approach-layout{grid-template-columns:1fr;gap:35px}.about{gap:35px}.other-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:600px){.shell{width:calc(100% - 34px)}.topbar{height:66px}.nav{gap:14px;font-size:10px}.nav a:nth-child(2){display:none}.nav-cta{padding:7px 9px}.hero{padding-top:55px}h1{font-size:clamp(59px,16vw,88px);margin:27px 0 20px}.hero-art{height:340px;margin:0 -25px}.art-caption{bottom:15px;font-size:8px}.section{padding:68px 0}.section-title{font-size:42px}.work-tools{align-items:start;flex-direction:column}.project-grid{display:block}.project{min-height:340px;margin-bottom:12px;padding:20px}.project-art{height:125px}.project h3{font-size:27px}.project-foot{align-items:start;flex-direction:column}.other-grid{grid-template-columns:1fr 1fr}.other{min-height:108px;padding:13px}.about{grid-template-columns:1fr;gap:5px}.about-copy{padding-top:0}.contact{padding:80px 0 50px}.contact h2{font-size:clamp(58px,15vw,88px)}.contact-bottom{align-items:start;flex-direction:column}.footer{font-size:8px}.cursor-glow{display:none}}
+    @media(max-width:600px){.project-art.art-epl,.project-art.art-logistics{height:128px;margin:12px -20px 14px}.shell{width:calc(100% - 34px)}.topbar{height:66px}.nav{gap:14px;font-size:10px}.nav a:nth-child(2){display:none}.nav-cta{padding:7px 9px}.hero{padding-top:55px}h1{font-size:clamp(59px,16vw,88px);margin:27px 0 20px}.hero-art{height:340px;margin:0 -25px}.art-caption{bottom:15px;font-size:8px}.section{padding:68px 0}.section-title{font-size:42px}.work-tools{align-items:start;flex-direction:column}.project-grid{display:block}.project{min-height:340px;margin-bottom:12px;padding:20px}.project-art{height:125px}.project h3{font-size:27px}.project-foot{align-items:start;flex-direction:column}.other-grid{grid-template-columns:1fr 1fr}.other{min-height:108px;padding:13px}.about{grid-template-columns:1fr;gap:5px}.about-copy{padding-top:0}.contact{padding:80px 0 50px}.contact h2{font-size:clamp(58px,15vw,88px)}.contact-bottom{align-items:start;flex-direction:column}.footer{font-size:8px}.cursor-glow{display:none}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
@@ -70,17 +79,369 @@
       <div class="work-tools reveal"><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="data">Data & AI</button><button class="filter" data-filter="enterprise">Enterprise</button><button class="filter" data-filter="analytics">Analytics</button></div><span class="work-count" id="workCount">11 / FEATURED PROJECTS</span></div>
       <div class="project-grid">
 
-        <article class="project reveal" data-category="data" style="--glow:rgba(117,227,209,.13)"><div class="project-top"><span class="project-label">01 / Data intelligence</span><span class="project-state">Enterprise · Product work</span></div><div class="project-art art-kavosh"><div class="data-plane"><i></i><i></i><i></i><i></i></div></div><h3>Kavosh</h3><p>Enterprise data intelligence: connecting large-scale data processing, ETL, text and graph analysis. Product architecture work included separating organization-owned Datasets from collaborative Work Profiles, with explicit access boundaries.</p><div class="project-foot"><div class="tags"><span class="tag">Data platforms</span><span class="tag">Architecture</span><span class="tag">Graph analysis</span></div><span class="project-link">DAPA GROUP / 2023—NOW</span></div></article>
-        <article class="project reveal" data-category="data" style="--glow:rgba(117,227,209,.12)"><div class="project-top"><span class="project-label">02 / Retrieval systems</span><span class="project-state">Semantic · AI</span></div><div class="project-art art-semantic"><div class="semantic-rings"><i></i><i></i><i></i><b></b></div></div><h3>Semantic Search</h3><p>A semantic retrieval system built around embeddings and meaning-aware search, helping users find relevant information beyond exact keyword matches.</p><div class="project-foot"><div class="tags"><span class="tag">Embeddings</span><span class="tag">Vector search</span><span class="tag">Retrieval</span></div><span class="project-link">AI / SEARCH</span></div></article>
-        <article class="project reveal" data-category="data" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">03 / Conversational data</span><span class="project-state">AI · Text-to-SQL</span></div><div class="project-art art-askdb"><div class="askdb-visual"><span>ASK</span><i></i><i></i><i></i><b>SQL</b></div></div><h3>AskDB</h3><p>A natural-language interface for databases, translating questions into SQL so users can explore structured data through conversation.</p><div class="project-foot"><div class="tags"><span class="tag">LLM</span><span class="tag">Text-to-SQL</span><span class="tag">Data access</span></div><span class="project-link">AI / DATA INTERFACE</span></div></article>
-        <article class="project reveal" data-category="data" style="--glow:rgba(255,166,112,.12)"><div class="project-top"><span class="project-label">04 / Legal intelligence</span><span class="project-state">In development</span></div><div class="project-art art-legal"><div class="legal-network"><i></i><i></i><i></i><i></i></div></div><h3>LegalTech Platform</h3><p>An Iran-focused legal assistance initiative designed around curated legal sources, traceable retrieval, cited answers and explicit uncertainty. The architecture separates PostgreSQL as the source of truth from Qdrant retrieval indexes.</p><div class="project-foot"><div class="tags"><span class="tag">RAG</span><span class="tag">Knowledge systems</span><span class="tag">MCP</span></div><span class="project-link">LEGAL AI / IRAN</span></div></article>
-        <article class="project reveal" data-category="analytics" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">05 / Product analytics</span><span class="project-state">Analytics platform</span></div><div class="project-art art-agile"><div class="agile-bars"><i style="--h:35%"></i><i style="--h:57%"></i><i style="--h:44%"></i><i style="--h:78%"></i><i style="--h:63%"></i><i style="--h:94%"></i><i style="--h:72%"></i><i style="--h:100%"></i></div><div class="agile-axis"></div></div><h3>Smart Agile</h3><p>A Jira-backed analytics platform for team and project visibility, issue workflows, worklog compliance and participation analysis. It keeps raw evidence, defined metrics, KPIs and interpretation distinct.</p><div class="project-foot"><div class="tags"><span class="tag">Jira</span><span class="tag">Metrics</span><span class="tag">PostgreSQL</span></div><span class="project-link">PRODUCT ANALYTICS</span></div></article>
-        <article class="project reveal" data-category="analytics" style="--glow:rgba(213,251,98,.12)"><div class="project-top"><span class="project-label">06 / Market intelligence</span><span class="project-state">Live · Online</span></div><div class="project-art art-laboriq"><div class="laboriq-radar"><i></i><i></i><i></i><i></i><b></b></div></div><h3>LaborIQ</h3><p>A market intelligence product focused on turning labor-market signals into accessible insight and decision support.</p><div class="project-foot"><div class="tags"><span class="tag">Market intelligence</span><span class="tag">Data</span><span class="tag">Insights</span></div><a class="project-link" href="http://87.107.166.59:2222/" target="_blank" rel="noreferrer">VIEW LIVE PROJECT ↗</a></div></article>
-        <article class="project reveal" data-category="enterprise" style="--glow:rgba(117,227,209,.13)"><div class="project-top"><span class="project-label">07 / Trade facilitation</span><span class="project-state">National platform · IAIS</span></div><div class="project-art art-customs-logistics"><div class="logistics-flow"><i></i><i></i><i></i><i></i><b>EPL</b></div></div><h3>EPL — Customs Single Window</h3><p>A national single-window platform connecting importers, exporters, cargo owners and other trade stakeholders with Iran Customs. Users submit import and export declarations, initiate through-transport operations and manage the customs procedures associated with cross-border trade through one digital channel.</p><div class="project-foot"><div class="tags"><span class="tag">Government digital platform</span><span class="tag">Trade facilitation</span><span class="tag">Customs operations</span></div><a class="project-link" href="https://epl.irica.ir/" target="_blank" rel="noreferrer">OPEN EPL ↗</a></div></article>
-        <article class="project reveal" data-category="enterprise" style="--glow:rgba(117,227,209,.13)"><div class="project-top"><span class="project-label">08 / Logistics operations</span><span class="project-state">Customs platform · IAIS</span></div><div class="project-art art-customs-logistics"><div class="logistics-flow"><i></i><i></i><i></i><i></i><b>FLOW</b></div></div><h3>Customs Logistics Management</h3><p>An operational logistics management system for Iran Customs, focused on managing customs procedures and transport carriers. It provides a structured digital environment for coordinating carrier-related operations and the procedural workflows that move cargo through customs logistics.</p><div class="project-foot"><div class="tags"><span class="tag">Logistics management</span><span class="tag">Carrier operations</span><span class="tag">Process management</span></div><span class="project-link">LOGISTICS / IAIS</span></div></article>
-        <article class="project reveal" data-category="enterprise" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">09 / Customs assessment</span><span class="project-state">Internal operations · IAIS</span></div><div class="project-art art-customs-assessment"><div class="assessment-doc"><i></i><i></i><i></i><b>✓</b></div></div><h3>Customs Assessment System</h3><p>An internal operational system used by customs employees to examine shipment documents, perform cargo assessment and direct each cargo case through its required processing flow. It supports the review and evaluation work behind customs decisions and the orderly progression of shipment files.</p><div class="project-foot"><div class="tags"><span class="tag">Document examination</span><span class="tag">Cargo assessment</span><span class="tag">Case workflow</span></div><span class="project-link">ASSESSMENT / IAIS</span></div></article>
-        <article class="project reveal" data-category="enterprise" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">10 / Digital payments</span><span class="project-state">National rollout · 95 customs offices</span></div><div class="project-art art-moneasy-wallet"><div class="wallet-card"><i></i><b>MON</b><em>PAY</em></div></div><h3>MonEasy — Customs Digital Wallet</h3><p>A digital wallet and payment platform deployed across 95 customs offices in Iran to replace manual collection of operational service fees with electronic payments. It digitized payments for services including cargo sealing and weighbridge operations, modernizing the financial touchpoints of customs workflows at national scale.</p><div class="project-foot"><div class="tags"><span class="tag">FinTech</span><span class="tag">Digital wallet</span><span class="tag">95 customs offices</span></div><a class="project-link" href="https://moneasy.ir/" target="_blank" rel="noreferrer">OPEN MONEASY ↗</a></div></article>
-        <article class="project reveal" data-category="enterprise" style="--glow:rgba(213,251,98,.12)"><div class="project-top"><span class="project-label">11 / IoT & asset tracking</span><span class="project-state">Smart Seal · IAIS</span></div><div class="project-art art-customs-seal"><div class="seal-radar"><i></i><i></i><i></i><b>RFID</b></div></div><h3>Smart Seal Tracking</h3><p>An RFID-enabled cargo seal tracking system supporting warehouse visibility and shipment traceability. RFID seals were read by readers installed at intercity checkpoints; each read event was captured in the system to build a traceable movement record for sealed cargo.</p><div class="project-foot"><div class="tags"><span class="tag">RFID / IoT</span><span class="tag">Asset tracking</span><span class="tag">Logistics visibility</span></div><span class="project-link">SMART SEAL / IAIS</span></div></article>
+        <article class="project reveal" data-category="data" style="--glow:rgba(117,227,209,.13)"><div class="project-top"><span class="project-label">01 / Data intelligence</span><span class="project-state">Enterprise · Product work</span></div><div class="project-art art-kavosh"><div class="data-plane"><i></i><i></i><i></i><i></i></div></div><h3>Kavosh</h3><p>Enterprise data intelligence: connecting large-scale data processing, ETL, text and graph analysis. Product architecture work included separating organization-owned Datasets from collaborative Work Profiles, with explicit access boundaries.</p><div class="project-foot"><div class="tags"><span class="tag">Data Intelligence</span><span class="tag">Big Data</span><span class="tag">Analytics</span><span class="tag">Graph Analysis</span></div><span class="project-link">DAPA GROUP / 2023—NOW</span></div></article>
+        <article class="project reveal" data-category="data" style="--glow:rgba(117,227,209,.12)"><div class="project-top"><span class="project-label">02 / Retrieval systems</span><span class="project-state">Semantic · AI</span></div><div class="project-art art-semantic"><div class="semantic-rings"><i></i><i></i><i></i><b></b></div></div><h3>Semantic Search</h3><p>A semantic retrieval system built around embeddings and meaning-aware search, helping users find relevant information beyond exact keyword matches.</p><div class="project-foot"><div class="tags"><span class="tag">NLP</span><span class="tag">Vector Search</span><span class="tag">Semantic Retrieval</span><span class="tag">Embeddings</span></div><span class="project-link">AI / SEARCH</span></div></article>
+        <article class="project reveal" data-category="data" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">03 / Conversational data</span><span class="project-state">AI · Text-to-SQL</span></div><div class="project-art art-askdb"><div class="askdb-visual"><span>ASK</span><i></i><i></i><i></i><b>SQL</b></div></div><h3>AskDB</h3><p>A natural-language interface for databases, translating questions into SQL so users can explore structured data through conversation.</p><div class="project-foot"><div class="tags"><span class="tag">LLM</span><span class="tag">Text-to-SQL</span><span class="tag">Conversational BI</span><span class="tag">Data Access</span></div><span class="project-link">AI / DATA INTERFACE</span></div></article>
+        <article class="project reveal" data-category="data" style="--glow:rgba(255,166,112,.12)"><div class="project-top"><span class="project-label">04 / Legal intelligence</span><span class="project-state">In development</span></div><div class="project-art art-legal"><div class="legal-network"><i></i><i></i><i></i><i></i></div></div><h3>LegalTech Platform</h3><p>An Iran-focused legal assistance initiative designed around curated legal sources, traceable retrieval, cited answers and explicit uncertainty. The architecture separates PostgreSQL as the source of truth from Qdrant retrieval indexes.</p><div class="project-foot"><div class="tags"><span class="tag">Legal AI</span><span class="tag">RAG</span><span class="tag">MCP</span><span class="tag">Knowledge Systems</span></div><span class="project-link">LEGAL AI / IRAN</span></div></article>
+        <article class="project reveal" data-category="analytics" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">05 / Product analytics</span><span class="project-state">Analytics platform</span></div><div class="project-art art-agile"><div class="agile-bars"><i style="--h:35%"></i><i style="--h:57%"></i><i style="--h:44%"></i><i style="--h:78%"></i><i style="--h:63%"></i><i style="--h:94%"></i><i style="--h:72%"></i><i style="--h:100%"></i></div><div class="agile-axis"></div></div><h3>Smart Agile</h3><p>A Jira-backed analytics platform for team and project visibility, issue workflows, worklog compliance and participation analysis. It keeps raw evidence, defined metrics, KPIs and interpretation distinct.</p><div class="project-foot"><div class="tags"><span class="tag">Agile Analytics</span><span class="tag">Jira</span><span class="tag">Product Metrics</span><span class="tag">Project Intelligence</span></div><span class="project-link">PRODUCT ANALYTICS</span></div></article>
+        <article class="project reveal" data-category="analytics" style="--glow:rgba(213,251,98,.12)"><div class="project-top"><span class="project-label">06 / Market intelligence</span><span class="project-state">Live · Online</span></div><div class="project-art art-laboriq"><div class="laboriq-radar"><i></i><i></i><i></i><i></i><b></b></div></div><h3>LaborIQ</h3><p>A market intelligence product focused on turning labor-market signals into accessible insight and decision support.</p><div class="project-foot"><div class="tags"><span class="tag">Market Intelligence</span><span class="tag">Labor Market</span><span class="tag">Data Analytics</span></div><a class="project-link" href="http://87.107.166.59:2222/" target="_blank" rel="noreferrer">VIEW LIVE PROJECT ↗</a></div></article>
+        <article class="project reveal" data-category="enterprise" style="--glow:rgba(22,140,69,.2)"><div class="project-top"><span class="project-label">07 / Trade facilitation</span><span class="project-state">National platform · IAIS</span></div><div class="project-art art-epl"><svg viewBox="0 0 640 168" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="epl-bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#141c24"/>
+                <stop offset=".5" stop-color="#070b10"/>
+                <stop offset="1" stop-color="#05070a"/>
+              </linearGradient>
+              <linearGradient id="epl-green" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#0c5a2e"/>
+                <stop offset=".48" stop-color="#168C45"/>
+                <stop offset="1" stop-color="#46d27e"/>
+              </linearGradient>
+              <linearGradient id="epl-red" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#861814"/>
+                <stop offset=".5" stop-color="#CD2B26"/>
+                <stop offset="1" stop-color="#ff6d64"/>
+              </linearGradient>
+              <linearGradient id="epl-frame" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3a4b5c"/>
+                <stop offset="1" stop-color="#0b1016"/>
+              </linearGradient>
+              <filter id="epl-soft" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="7"/>
+              </filter>
+              <clipPath id="epl-hole"><rect x="250" y="18" width="136" height="132"/></clipPath>
+            </defs>
+            <rect width="640" height="168" fill="url(#epl-bg)"/>
+            <polygon points="125.1,211.9 477.5,-83.8 491.6,-66.9 139.2,228.8" fill="#168C45" opacity=".34" filter="url(#epl-soft)"/>
+            <polygon points="144.4,234.9 496.8,-60.8 510.9,-43.9 158.5,251.8" fill="#CD2B26" opacity=".28" filter="url(#epl-soft)"/>
+            <polygon points="125.1,211.9 477.5,-83.8 491.6,-66.9 139.2,228.8" fill="url(#epl-green)"/>
+            <polygon points="126.3,213.3 478.6,-82.4 482.7,-77.5 130.4,218.2" fill="#fff" opacity=".34"/>
+            <polygon points="144.4,234.9 496.8,-60.8 510.9,-43.9 158.5,251.8" fill="url(#epl-red)"/>
+            <g fill="#f6f8f4">
+              <g class="epl-doc"><rect x="188" y="118" width="24" height="15" rx="1.2"/><path d="M192 123h15M192 127h11" stroke="#168C45" stroke-width="1"/></g>
+              <g class="epl-doc d2"><rect x="214" y="96" width="20" height="13" rx="1.2"/><path d="M218 100h12M218 104h8" stroke="#168C45" stroke-width="1"/></g>
+              <g class="epl-doc d3"><rect x="348" y="46" width="22" height="14" rx="1.2"/><path d="M352 51h13M352 55h9" stroke="#CD2B26" stroke-width="1"/></g>
+            </g>
+            <polygon points="239,150 251,162 401,162 389,150" fill="#070b10"/>
+            <polygon points="389,16 401,28 401,162 389,150" fill="#121922"/>
+            <rect x="239" y="16" width="150" height="134" fill="none" stroke="url(#epl-frame)" stroke-width="16"/>
+            <rect x="239" y="16" width="150" height="134" fill="none" stroke="rgba(232,238,244,.62)" stroke-width="1.2"/>
+            <text x="412" y="80" fill="#e8eef3" font-family="DM Mono, monospace" font-size="13" letter-spacing="3.2">EPL</text>
+            <text x="412" y="96" fill="#168C45" font-family="DM Mono, monospace" font-size="7.5" letter-spacing="1.6">SINGLE WINDOW</text>
+          </svg></div><h3>EPL — Customs Single Window</h3><p>A national single-window platform connecting importers, exporters, cargo owners and other trade stakeholders with Iran Customs. Users submit import and export declarations, initiate through-transport operations and manage the customs procedures associated with cross-border trade through one digital channel.</p><div class="project-foot"><div class="tags"><span class="tag">CustomsTech</span><span class="tag">Digital Trade</span><span class="tag">e-Government</span><span class="tag">Trade Facilitation</span></div><a class="project-link" href="https://epl.irica.ir/" target="_blank" rel="noreferrer">OPEN EPL ↗</a></div></article>
+        <article class="project reveal" data-category="enterprise" style="--glow:rgba(160,190,206,.16)"><div class="project-top"><span class="project-label">08 / Logistics operations</span><span class="project-state">Customs platform · IAIS</span></div><div class="project-art art-logistics"><svg viewBox="0 0 740 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="log-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#243646"/>
+                <stop offset=".45" stop-color="#15202b"/>
+                <stop offset="1" stop-color="#0c1218"/>
+              </linearGradient>
+              <linearGradient id="log-road" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2a3440"/>
+                <stop offset="1" stop-color="#151b23"/>
+              </linearGradient>
+              <linearGradient id="log-cab" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f7f9fb"/>
+                <stop offset=".4" stop-color="#c9d3dc"/>
+                <stop offset="1" stop-color="#7e8b99"/>
+              </linearGradient>
+              <linearGradient id="log-front" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e7eef4"/>
+                <stop offset="1" stop-color="#8b9aab"/>
+              </linearGradient>
+              <linearGradient id="log-glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e7fbff"/>
+                <stop offset="1" stop-color="#6eafc2"/>
+              </linearGradient>
+              <linearGradient id="log-concrete" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#c5d0da"/>
+                <stop offset="1" stop-color="#667480"/>
+              </linearGradient>
+              <filter id="log-glow" x="-80%" y="-80%" width="260%" height="260%">
+                <feGaussianBlur stdDeviation="1.6"/>
+              </filter>
+            </defs>
+            <rect width="740" height="210" fill="url(#log-sky)"/>
+            <g opacity=".95">
+              <rect x="38" y="86" width="34" height="20" fill="#8d3d36"/>
+              <polygon points="38,86 46,80 78,80 70,86" fill="#c45a50"/>
+              <rect x="70" y="78" width="30" height="28" fill="#1a5568"/>
+              <polygon points="70,78 78,72 108,72 100,78" fill="#2f86a0"/>
+              <rect x="46" y="74" width="22" height="14" fill="#9a463c"/>
+              <polygon points="46,74 52,69 74,69 68,74" fill="#d16a5e"/>
+            </g>
+            <g>
+              <rect x="600" y="84" width="86" height="32" fill="#1a242e"/>
+              <polygon points="600,84 610,76 696,76 686,84" fill="#2a3846"/>
+              <rect x="614" y="92" width="14" height="10" fill="#f0d48a"/>
+              <rect x="636" y="92" width="14" height="10" fill="#8fd0c4" opacity=".8"/>
+              <rect x="658" y="92" width="14" height="10" fill="#1a242e" stroke="#8fd0c4" stroke-opacity=".5"/>
+            </g>
+            <polygon points="-30,210 770,210 612,112 128,112" fill="url(#log-road)"/>
+            <g stroke="#d9c48a" stroke-width="2" stroke-dasharray="12 14" opacity=".5" fill="none">
+              <line x1="230" y1="208" x2="330" y2="116"/>
+              <line x1="520" y1="208" x2="430" y2="116"/>
+            </g>
+            <line x1="128" y1="112" x2="612" y2="112" stroke="#fff" stroke-opacity=".08"/>
+            <g class="truck-drift far"><g transform="translate(500,50) scale(0.5)">
+              <ellipse cx="122" cy="104" rx="102" ry="5.5" fill="#000" opacity=".4"/>
+              <polygon points="82,40 94,29 228,29 216,40" fill="#5d6e7e" opacity=".78"/>
+              <polygon points="82,40 94,29 228,29 216,40" fill="#fff" opacity=".2"/>
+              <rect x="82" y="40" width="134" height="46" fill="#5d6e7e"/>
+              <rect x="82" y="40" width="134" height="10" fill="#fff" opacity=".16"/>
+              <g stroke="#000" stroke-opacity=".28" stroke-width="1">
+                <line x1="104" y1="40" x2="104" y2="86"/>
+                <line x1="126" y1="40" x2="126" y2="86"/>
+                <line x1="148" y1="40" x2="148" y2="86"/>
+                <line x1="170" y1="40" x2="170" y2="86"/>
+                <line x1="192" y1="40" x2="192" y2="86"/>
+              </g>
+              <line x1="82" y1="63" x2="216" y2="63" stroke="#fff" stroke-opacity=".22"/>
+              <polygon points="216,40 228,29 228,75 216,86" fill="#5d6e7e"/>
+              <polygon points="216,40 228,29 228,75 216,86" fill="#000" opacity=".32"/>
+              <line x1="222" y1="34" x2="222" y2="80" stroke="#fff" stroke-opacity=".4"/>
+              <g fill="#e4ebf1">
+                <rect x="82" y="40" width="5" height="4.5"/>
+                <rect x="211" y="40" width="5" height="4.5"/>
+                <rect x="82" y="81.5" width="5" height="4.5"/>
+                <rect x="211" y="81.5" width="5" height="4.5"/>
+              </g>
+              <polygon points="26,38 38,27 86,27 74,38" fill="#f4f7fa"/>
+              <path d="M18 86 V45 Q18 35 30 35 H74 V86 Z" fill="url(#log-cab)"/>
+              <path d="M28 46 H46 V63 H28 Z" fill="url(#log-glass)"/>
+              <path d="M52 43 H70 V66 H49 Z" fill="url(#log-glass)"/>
+              <path d="M52 43 H70 V48 H49 Z" fill="#fff" opacity=".28"/>
+              <line x1="49" y1="40" x2="49" y2="84" stroke="#2c3844" stroke-opacity=".45"/>
+              <polygon points="74,35 86,27 86,78 74,86" fill="url(#log-front)"/>
+              <rect x="77" y="56" width="6.5" height="14" rx=".4" fill="#222a32"/>
+              <g stroke="#9aabba" stroke-width=".7">
+                <line x1="78" y1="59" x2="83" y2="59"/>
+                <line x1="78" y1="62.5" x2="83" y2="62.5"/>
+                <line x1="78" y1="66" x2="83" y2="66"/>
+              </g>
+              <circle cx="79.5" cy="75" r="2.2" fill="#f8f4d4"/>
+              <circle cx="79.5" cy="75" r="5" fill="#f8f4d4" opacity=".28" filter="url(#log-glow)"/>
+              <path d="M70 40 L81 34 L81 46 L70 49 Z" fill="#d5dee6"/>
+              <rect x="73" y="80" width="13" height="4.5" fill="#2c3540"/>
+              <rect x="14" y="84" width="208" height="6" rx="1" fill="#1a2128"/>
+              <rect x="36" y="79" width="18" height="7" rx="3.2" fill="#2a333c"/>
+              <rect x="74" y="78" width="10" height="8" fill="#242c34"/>
+              <rect x="98" y="86" width="2" height="9" fill="#3c4650"/>
+              <rect x="106" y="86" width="2" height="9" fill="#3c4650"/>
+              <rect x="206" y="86" width="4" height="10" fill="#161b20"/>
+              <g fill="#14191e">
+                <circle cx="28" cy="97" r="11.2"/>
+                <circle cx="43" cy="97" r="11.2"/>
+                <circle cx="66" cy="97" r="11.2"/>
+                <circle cx="156" cy="97" r="11.2"/>
+                <circle cx="174" cy="97" r="11.2"/>
+                <circle cx="192" cy="97" r="11.2"/>
+              </g>
+              <g fill="#66727e">
+                <circle cx="28" cy="97" r="5.3"/>
+                <circle cx="43" cy="97" r="5.3"/>
+                <circle cx="66" cy="97" r="5.3"/>
+                <circle cx="156" cy="97" r="5.3"/>
+                <circle cx="174" cy="97" r="5.3"/>
+                <circle cx="192" cy="97" r="5.3"/>
+              </g>
+              <g fill="#e7edf2">
+                <circle cx="28" cy="97" r="1.8"/>
+                <circle cx="43" cy="97" r="1.8"/>
+                <circle cx="66" cy="97" r="1.8"/>
+                <circle cx="156" cy="97" r="1.8"/>
+                <circle cx="174" cy="97" r="1.8"/>
+                <circle cx="192" cy="97" r="1.8"/>
+              </g>
+              <g fill="#e8c56a">
+                <circle cx="42" cy="29" r="1.35"/>
+                <circle cx="50" cy="28.4" r="1.35"/>
+                <circle cx="58" cy="28.2" r="1.35"/>
+              </g>
+            </g>
+            </g>
+            <g>
+              <ellipse cx="400" cy="168" rx="110" ry="7" fill="#000" opacity=".28"/>
+              <rect x="292" y="40" width="18" height="124" fill="url(#log-concrete)"/>
+              <rect x="292" y="40" width="4" height="124" fill="#fff" opacity=".22"/>
+              <rect x="470" y="34" width="18" height="132" fill="url(#log-concrete)"/>
+              <polygon points="488,34 498,26 498,158 488,166" fill="#3d4a56"/>
+              <polygon points="278,46 508,32 508,50 278,64" fill="#24303a"/>
+              <polygon points="278,46 508,32 508,37 278,51" fill="#9aabba"/>
+              <rect x="332" y="22" width="96" height="18" rx="1" fill="#10161c" stroke="#d5fb62" stroke-opacity=".65"/>
+              <text x="346" y="35" fill="#e7f6c8" font-family="DM Mono, monospace" font-size="9" letter-spacing="2.2">CUSTOMS</text>
+              <circle cx="306" cy="36" r="3.2" fill="#7dff9a"/>
+              <circle cx="474" cy="30" r="3.2" fill="#7dff9a"/>
+              <circle cx="306" cy="36" r="7" fill="#7dff9a" opacity=".25" filter="url(#log-glow)"/>
+              <rect x="508" y="118" width="52" height="42" fill="#141c24" stroke="#75e3d1" stroke-opacity=".55"/>
+              <rect x="516" y="126" width="20" height="14" fill="#f0d48a"/>
+              <rect x="540" y="126" width="12" height="14" fill="#0e161c"/>
+              <polygon points="508,118 516,112 568,112 560,118" fill="#243440"/>
+              <line x1="300" y1="162" x2="470" y2="154" stroke="#f4f7f8" stroke-width="3"/>
+              <g stroke-linecap="butt">
+                <line x1="310" y1="112" x2="448" y2="74" stroke="#f7f7f7" stroke-width="5"/>
+                <line x1="310" y1="112" x2="448" y2="74" stroke="#cd2b26" stroke-width="5" stroke-dasharray="9 9"/>
+              </g>
+              <circle cx="310" cy="112" r="5" fill="#8d1e1b" stroke="#f2f2f2"/>
+            </g>
+            <g class="truck-drift alt"><g transform="translate(312,78) scale(0.66)">
+              <ellipse cx="122" cy="104" rx="102" ry="5.5" fill="#000" opacity=".4"/>
+              <polygon points="82,40 94,29 228,29 216,40" fill="#1b738c" opacity=".78"/>
+              <polygon points="82,40 94,29 228,29 216,40" fill="#fff" opacity=".2"/>
+              <rect x="82" y="40" width="134" height="46" fill="#1b738c"/>
+              <rect x="82" y="40" width="134" height="10" fill="#fff" opacity=".16"/>
+              <g stroke="#000" stroke-opacity=".28" stroke-width="1">
+                <line x1="104" y1="40" x2="104" y2="86"/>
+                <line x1="126" y1="40" x2="126" y2="86"/>
+                <line x1="148" y1="40" x2="148" y2="86"/>
+                <line x1="170" y1="40" x2="170" y2="86"/>
+                <line x1="192" y1="40" x2="192" y2="86"/>
+              </g>
+              <line x1="82" y1="63" x2="216" y2="63" stroke="#fff" stroke-opacity=".22"/>
+              <polygon points="216,40 228,29 228,75 216,86" fill="#1b738c"/>
+              <polygon points="216,40 228,29 228,75 216,86" fill="#000" opacity=".32"/>
+              <line x1="222" y1="34" x2="222" y2="80" stroke="#fff" stroke-opacity=".4"/>
+              <g fill="#e4ebf1">
+                <rect x="82" y="40" width="5" height="4.5"/>
+                <rect x="211" y="40" width="5" height="4.5"/>
+                <rect x="82" y="81.5" width="5" height="4.5"/>
+                <rect x="211" y="81.5" width="5" height="4.5"/>
+              </g>
+              <polygon points="26,38 38,27 86,27 74,38" fill="#f4f7fa"/>
+              <path d="M18 86 V45 Q18 35 30 35 H74 V86 Z" fill="url(#log-cab)"/>
+              <path d="M28 46 H46 V63 H28 Z" fill="url(#log-glass)"/>
+              <path d="M52 43 H70 V66 H49 Z" fill="url(#log-glass)"/>
+              <path d="M52 43 H70 V48 H49 Z" fill="#fff" opacity=".28"/>
+              <line x1="49" y1="40" x2="49" y2="84" stroke="#2c3844" stroke-opacity=".45"/>
+              <polygon points="74,35 86,27 86,78 74,86" fill="url(#log-front)"/>
+              <rect x="77" y="56" width="6.5" height="14" rx=".4" fill="#222a32"/>
+              <g stroke="#9aabba" stroke-width=".7">
+                <line x1="78" y1="59" x2="83" y2="59"/>
+                <line x1="78" y1="62.5" x2="83" y2="62.5"/>
+                <line x1="78" y1="66" x2="83" y2="66"/>
+              </g>
+              <circle cx="79.5" cy="75" r="2.2" fill="#f8f4d4"/>
+              <circle cx="79.5" cy="75" r="5" fill="#f8f4d4" opacity=".28" filter="url(#log-glow)"/>
+              <path d="M70 40 L81 34 L81 46 L70 49 Z" fill="#d5dee6"/>
+              <rect x="73" y="80" width="13" height="4.5" fill="#2c3540"/>
+              <rect x="14" y="84" width="208" height="6" rx="1" fill="#1a2128"/>
+              <rect x="36" y="79" width="18" height="7" rx="3.2" fill="#2a333c"/>
+              <rect x="74" y="78" width="10" height="8" fill="#242c34"/>
+              <rect x="98" y="86" width="2" height="9" fill="#3c4650"/>
+              <rect x="106" y="86" width="2" height="9" fill="#3c4650"/>
+              <rect x="206" y="86" width="4" height="10" fill="#161b20"/>
+              <g fill="#14191e">
+                <circle cx="28" cy="97" r="11.2"/>
+                <circle cx="43" cy="97" r="11.2"/>
+                <circle cx="66" cy="97" r="11.2"/>
+                <circle cx="156" cy="97" r="11.2"/>
+                <circle cx="174" cy="97" r="11.2"/>
+                <circle cx="192" cy="97" r="11.2"/>
+              </g>
+              <g fill="#66727e">
+                <circle cx="28" cy="97" r="5.3"/>
+                <circle cx="43" cy="97" r="5.3"/>
+                <circle cx="66" cy="97" r="5.3"/>
+                <circle cx="156" cy="97" r="5.3"/>
+                <circle cx="174" cy="97" r="5.3"/>
+                <circle cx="192" cy="97" r="5.3"/>
+              </g>
+              <g fill="#e7edf2">
+                <circle cx="28" cy="97" r="1.8"/>
+                <circle cx="43" cy="97" r="1.8"/>
+                <circle cx="66" cy="97" r="1.8"/>
+                <circle cx="156" cy="97" r="1.8"/>
+                <circle cx="174" cy="97" r="1.8"/>
+                <circle cx="192" cy="97" r="1.8"/>
+              </g>
+              <g fill="#e8c56a">
+                <circle cx="42" cy="29" r="1.35"/>
+                <circle cx="50" cy="28.4" r="1.35"/>
+                <circle cx="58" cy="28.2" r="1.35"/>
+              </g>
+            </g>
+            </g>
+            <g class="truck-drift"><g transform="translate(116,108) scale(0.74)">
+              <ellipse cx="122" cy="104" rx="102" ry="5.5" fill="#000" opacity=".4"/>
+              <polygon points="82,40 94,29 228,29 216,40" fill="#c4493a" opacity=".78"/>
+              <polygon points="82,40 94,29 228,29 216,40" fill="#fff" opacity=".2"/>
+              <rect x="82" y="40" width="134" height="46" fill="#c4493a"/>
+              <rect x="82" y="40" width="134" height="10" fill="#fff" opacity=".16"/>
+              <g stroke="#000" stroke-opacity=".28" stroke-width="1">
+                <line x1="104" y1="40" x2="104" y2="86"/>
+                <line x1="126" y1="40" x2="126" y2="86"/>
+                <line x1="148" y1="40" x2="148" y2="86"/>
+                <line x1="170" y1="40" x2="170" y2="86"/>
+                <line x1="192" y1="40" x2="192" y2="86"/>
+              </g>
+              <line x1="82" y1="63" x2="216" y2="63" stroke="#fff" stroke-opacity=".22"/>
+              <polygon points="216,40 228,29 228,75 216,86" fill="#c4493a"/>
+              <polygon points="216,40 228,29 228,75 216,86" fill="#000" opacity=".32"/>
+              <line x1="222" y1="34" x2="222" y2="80" stroke="#fff" stroke-opacity=".4"/>
+              <g fill="#e4ebf1">
+                <rect x="82" y="40" width="5" height="4.5"/>
+                <rect x="211" y="40" width="5" height="4.5"/>
+                <rect x="82" y="81.5" width="5" height="4.5"/>
+                <rect x="211" y="81.5" width="5" height="4.5"/>
+              </g>
+              <polygon points="26,38 38,27 86,27 74,38" fill="#f4f7fa"/>
+              <path d="M18 86 V45 Q18 35 30 35 H74 V86 Z" fill="url(#log-cab)"/>
+              <path d="M28 46 H46 V63 H28 Z" fill="url(#log-glass)"/>
+              <path d="M52 43 H70 V66 H49 Z" fill="url(#log-glass)"/>
+              <path d="M52 43 H70 V48 H49 Z" fill="#fff" opacity=".28"/>
+              <line x1="49" y1="40" x2="49" y2="84" stroke="#2c3844" stroke-opacity=".45"/>
+              <polygon points="74,35 86,27 86,78 74,86" fill="url(#log-front)"/>
+              <rect x="77" y="56" width="6.5" height="14" rx=".4" fill="#222a32"/>
+              <g stroke="#9aabba" stroke-width=".7">
+                <line x1="78" y1="59" x2="83" y2="59"/>
+                <line x1="78" y1="62.5" x2="83" y2="62.5"/>
+                <line x1="78" y1="66" x2="83" y2="66"/>
+              </g>
+              <circle cx="79.5" cy="75" r="2.2" fill="#f8f4d4"/>
+              <circle cx="79.5" cy="75" r="5" fill="#f8f4d4" opacity=".28" filter="url(#log-glow)"/>
+              <path d="M70 40 L81 34 L81 46 L70 49 Z" fill="#d5dee6"/>
+              <rect x="73" y="80" width="13" height="4.5" fill="#2c3540"/>
+              <rect x="14" y="84" width="208" height="6" rx="1" fill="#1a2128"/>
+              <rect x="36" y="79" width="18" height="7" rx="3.2" fill="#2a333c"/>
+              <rect x="74" y="78" width="10" height="8" fill="#242c34"/>
+              <rect x="98" y="86" width="2" height="9" fill="#3c4650"/>
+              <rect x="106" y="86" width="2" height="9" fill="#3c4650"/>
+              <rect x="206" y="86" width="4" height="10" fill="#161b20"/>
+              <g fill="#14191e">
+                <circle cx="28" cy="97" r="11.2"/>
+                <circle cx="43" cy="97" r="11.2"/>
+                <circle cx="66" cy="97" r="11.2"/>
+                <circle cx="156" cy="97" r="11.2"/>
+                <circle cx="174" cy="97" r="11.2"/>
+                <circle cx="192" cy="97" r="11.2"/>
+              </g>
+              <g fill="#66727e">
+                <circle cx="28" cy="97" r="5.3"/>
+                <circle cx="43" cy="97" r="5.3"/>
+                <circle cx="66" cy="97" r="5.3"/>
+                <circle cx="156" cy="97" r="5.3"/>
+                <circle cx="174" cy="97" r="5.3"/>
+                <circle cx="192" cy="97" r="5.3"/>
+              </g>
+              <g fill="#e7edf2">
+                <circle cx="28" cy="97" r="1.8"/>
+                <circle cx="43" cy="97" r="1.8"/>
+                <circle cx="66" cy="97" r="1.8"/>
+                <circle cx="156" cy="97" r="1.8"/>
+                <circle cx="174" cy="97" r="1.8"/>
+                <circle cx="192" cy="97" r="1.8"/>
+              </g>
+              <g fill="#e8c56a">
+                <circle cx="42" cy="29" r="1.35"/>
+                <circle cx="50" cy="28.4" r="1.35"/>
+                <circle cx="58" cy="28.2" r="1.35"/>
+              </g>
+            </g>
+            </g>
+          </svg></div><h3>Customs Logistics Management</h3><p>An operational logistics management system for Iran Customs, focused on managing customs procedures and transport carriers. It provides a structured digital environment for coordinating carrier-related operations and the procedural workflows that move cargo through customs logistics.</p><div class="project-foot"><div class="tags"><span class="tag">LogisticsTech</span><span class="tag">Fleet Management</span><span class="tag">Transportation</span><span class="tag">Supply Chain</span></div><span class="project-link">LOGISTICS / IAIS</span></div></article>
+        <article class="project reveal" data-category="enterprise" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">09 / Customs assessment</span><span class="project-state">Internal operations · IAIS</span></div><div class="project-art art-customs-assessment"><div class="assessment-doc"><i></i><i></i><i></i><b>✓</b></div></div><h3>Customs Assessment System</h3><p>An internal operational system used by customs employees to examine shipment documents, perform cargo assessment and direct each cargo case through its required processing flow. It supports the review and evaluation work behind customs decisions and the orderly progression of shipment files.</p><div class="project-foot"><div class="tags"><span class="tag">Document Examination</span><span class="tag">Cargo Assessment</span><span class="tag">Case Workflow</span></div><span class="project-link">ASSESSMENT / IAIS</span></div></article>
+        <article class="project reveal" data-category="enterprise" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">10 / Digital payments</span><span class="project-state">National rollout · 95 customs offices</span></div><div class="project-art art-moneasy-wallet"><div class="wallet-card"><i></i><b>MON</b><em>PAY</em></div></div><h3>MonEasy — Customs Digital Wallet</h3><p>A digital wallet and payment platform deployed across 95 customs offices in Iran to replace manual collection of operational service fees with electronic payments. It digitized payments for services including cargo sealing and weighbridge operations, modernizing the financial touchpoints of customs workflows at national scale.</p><div class="project-foot"><div class="tags"><span class="tag">FinTech</span><span class="tag">Digital Wallet</span><span class="tag">Payment Gateway</span><span class="tag">Financial Automation</span></div><a class="project-link" href="https://moneasy.ir/" target="_blank" rel="noreferrer">OPEN MONEASY ↗</a></div></article>
+        <article class="project reveal" data-category="enterprise" style="--glow:rgba(213,251,98,.12)"><div class="project-top"><span class="project-label">11 / IoT & asset tracking</span><span class="project-state">Smart Seal · IAIS</span></div><div class="project-art art-customs-seal"><div class="seal-radar"><i></i><i></i><i></i><b>RFID</b></div></div><h3>Smart Seal Tracking</h3><p>An RFID-enabled cargo seal tracking system supporting warehouse visibility and shipment traceability. RFID seals were read by readers installed at intercity checkpoints; each read event was captured in the system to build a traceable movement record for sealed cargo.</p><div class="project-foot"><div class="tags"><span class="tag">IoT</span><span class="tag">RFID</span><span class="tag">Asset Tracking</span><span class="tag">Traceability</span></div><span class="project-link">SMART SEAL / IAIS</span></div></article>
       </div>
     </div></section>
     <section class="section" id="other"><div class="shell"><div class="section-head reveal"><div><div class="section-index">02 / Beyond the spotlight</div><h2 class="section-title">More things<br><em>put into motion.</em></h2></div><p class="section-desc">A broader collection of experiments and products across automation, commerce and digital workflows.</p></div>
