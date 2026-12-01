@@ -3,195 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Ali Hosseini — Technical Product Manager focused on Data Platforms, AI, Analytics, and Enterprise Software. Selected product work and projects.">
-  <title>Ali Hosseini — Technical Product Manager</title>
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="Ali Hosseini — Technical Product Manager working across data intelligence, AI systems, enterprise products and analytics.">
+  <title>Ali Hosseini — Product, Data & Intelligence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#080d19;--surface:#101a2b;--surface2:#131f33;--line:rgba(163,184,216,.14);--text:#edf4ff;--muted:#9aabc4;--blue:#69a7ff;--cyan:#69e0e4;--green:#8ce2bf;--max:1120px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(48,105,178,.18),transparent 34%),radial-gradient(ellipse at 5% 25%,rgba(33,117,135,.10),transparent 28%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-    .topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-    .brand{font:800 17px Manrope,sans-serif;letter-spacing:-.04em}.brand span{color:var(--cyan)}
-    nav{display:flex;gap:28px;color:var(--muted);font-size:13px}nav a:hover,.text-link:hover{color:var(--cyan)}
-    .hero{padding:104px 0 86px;display:grid;grid-template-columns:1.45fr .55fr;gap:60px;align-items:center}
-    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
-    h1{font:800 clamp(44px,7vw,76px)/1.04 Manrope,sans-serif;letter-spacing:-.065em;margin:22px 0 18px}
-    h1 span{background:linear-gradient(100deg,#8fc1ff 5%,#70e1df 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .role{font:600 clamp(17px,2vw,22px) Manrope,sans-serif;color:#c6d5eb;margin:0 0 18px}
-    .intro{max-width:690px;color:var(--muted);font-size:16px;line-height:1.9;margin:0}
-    .hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:9px;font-size:13px;font-weight:700;border:1px solid var(--line);transition:.2s}
-    .btn.primary{background:linear-gradient(110deg,#4d91ec,#39b9c1);border:0;color:#06111e}.btn:hover{transform:translateY(-2px);border-color:rgba(105,224,228,.5)}
-    .hero-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(24,39,62,.88),rgba(13,22,37,.88));padding:26px;border-radius:18px;box-shadow:0 22px 80px rgba(0,0,0,.22)}
-    .monogram{width:56px;height:56px;border-radius:15px;background:linear-gradient(145deg,#6ca9ff,#5de0d9);display:grid;place-items:center;color:#081322;font:800 21px Manrope;margin-bottom:25px}
-    .hero-card .small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.hero-card strong{display:block;font:700 16px Manrope;margin:6px 0 18px}.hero-card p{font-size:12px;color:var(--muted);margin:0}
-    .section{padding:64px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
-    .kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--cyan);font-weight:700}
-    h2{font:700 clamp(27px,4vw,38px)/1.2 Manrope,sans-serif;letter-spacing:-.045em;margin:8px 0 0}
-    .section-desc{color:var(--muted);max-width:520px;font-size:13px;margin:0}
-    .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
-    .filter{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font:600 11px "DM Sans";cursor:pointer}
-    .filter.active,.filter:hover{background:rgba(105,167,255,.12);border-color:rgba(105,167,255,.45);color:#d9eaff}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-    .project{background:linear-gradient(150deg,rgba(18,30,49,.96),rgba(12,20,34,.96));border:1px solid var(--line);border-radius:15px;padding:22px;min-height:225px;display:flex;flex-direction:column;transition:.2s}
-    .project:hover{transform:translateY(-3px);border-color:rgba(105,167,255,.42);box-shadow:0 16px 45px rgba(0,0,0,.18)}
-    .project-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}
-    .category{font-size:10px;color:var(--cyan);font-weight:700;letter-spacing:.1em;text-transform:uppercase}
-    .status{font-size:10px;color:#a9bad1;border:1px solid var(--line);padding:3px 8px;border-radius:999px;white-space:nowrap}
-    .project h3{font:700 19px Manrope;margin:0 0 8px;letter-spacing:-.03em}.project p{font-size:13px;color:var(--muted);margin:0 0 18px;line-height:1.75}
-    .project-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px}
-    .tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:10px;color:#b9c9df;background:rgba(133,164,205,.09);padding:4px 7px;border-radius:5px}
-    .text-link{font-size:12px;color:#9fc7ff;font-weight:700;white-space:nowrap}
-    .other-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.other{border:1px solid var(--line);border-radius:10px;padding:14px 15px;background:rgba(16,26,43,.55)}.other strong{display:block;font:600 13px Manrope}.other span{font-size:11px;color:var(--muted)}
-    .note{font-size:12px;color:var(--muted);margin-top:17px}
-    .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.principle{padding:21px;border:1px solid var(--line);border-radius:13px;background:rgba(16,26,43,.5)}.principle b{font:700 14px Manrope}.principle p{font-size:12px;color:var(--muted);margin:8px 0 0}
-    footer{border-top:1px solid var(--line);padding:28px 0 38px;color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:70px 0 60px;gap:30px}.hero-card{max-width:430px}.section{padding:48px 0}.section-head{display:block}.section-desc{margin-top:12px}.grid{grid-template-columns:1fr}.other-grid{grid-template-columns:repeat(2,1fr)}.approach{grid-template-columns:1fr}nav{gap:14px;font-size:11px}}
-    @media(max-width:430px){.wrap{width:min(var(--max),calc(100% - 30px))}.topbar{height:64px}nav a:nth-child(2){display:none}.other-grid{grid-template-columns:1fr}.project{padding:19px}}
+    :root{color-scheme:dark;--bg:#07090d;--panel:#10151d;--panel2:#151c26;--ink:#f2f4ef;--muted:#929ba7;--line:rgba(222,232,241,.13);--acid:#d5fb62;--cyan:#75e3d1;--violet:#a995ff;--mono:"DM Mono",monospace;--sans:"DM Sans",sans-serif;--display:Manrope,sans-serif;--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(var(--max),calc(100% - 64px));margin:auto}.mono,.eyebrow,.section-index,.meta,.project-label,.nav-status{font-family:var(--mono);text-transform:uppercase;letter-spacing:.11em}.eyebrow{font-size:10px;color:var(--acid);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:22px;height:1px;background:var(--acid)}.muted{color:var(--muted)}
+    .topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:20}.brand{font:800 17px var(--display);letter-spacing:-.08em}.brand span{color:var(--acid)}.nav{display:flex;align-items:center;gap:32px;font-size:12px;color:#aab2bd}.nav a{transition:color .2s}.nav a:hover{color:var(--acid)}.nav-cta{border:1px solid var(--line);padding:9px 14px;color:var(--ink)!important}.nav-cta:hover{border-color:var(--acid)}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;position:relative;padding:70px 0 80px}.hero:after{content:"";position:absolute;width:60vw;height:60vw;max-width:850px;max-height:850px;right:-20vw;top:-18vw;background:radial-gradient(circle,rgba(117,227,209,.10),rgba(117,227,209,0) 66%);pointer-events:none}.hero-copy{position:relative;z-index:3;padding:30px 0}.hero-kicker{display:flex;gap:12px;align-items:center;color:var(--muted);font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.live-dot{width:7px;height:7px;border-radius:50%;background:var(--acid);box-shadow:0 0 15px var(--acid)}h1{font:800 clamp(64px,9vw,126px)/.91 var(--display);letter-spacing:-.095em;margin:34px 0 26px;max-width:760px}h1 .line2{display:block;color:transparent;-webkit-text-stroke:1px rgba(242,244,239,.68)}h1 .accent{color:var(--acid);-webkit-text-stroke:0}.hero-role{font:600 clamp(17px,2vw,22px) var(--display);letter-spacing:-.04em;margin:0 0 16px}.hero-intro{max-width:520px;color:#a4adb8;font-size:15px;line-height:1.9;margin:0}.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;gap:20px;padding:13px 17px;border:1px solid var(--line);font-size:11px;font-weight:700;letter-spacing:.04em;transition:transform .25s,border-color .25s,background .25s}.button.primary{background:var(--acid);color:#11160a;border-color:var(--acid)}.button:hover{transform:translateY(-3px);border-color:var(--acid)}.button .arrow{font-size:16px}
+    .hero-art{height:570px;position:relative;z-index:2;isolation:isolate}.hero-art:before{content:"";position:absolute;inset:12% 4%;background:radial-gradient(ellipse,rgba(213,251,98,.07),transparent 63%);filter:blur(16px)}#orbital{width:100%;height:100%;display:block;position:relative;z-index:1}.art-caption{position:absolute;bottom:32px;left:8%;right:8%;display:flex;justify-content:space-between;color:#76808d;font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;z-index:2}.art-coordinate{position:absolute;top:11%;right:5%;font:9px var(--mono);color:#7b8592;line-height:1.8;text-align:right;z-index:2}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:#0b0f14}.ticker-track{display:flex;width:max-content;animation:marquee 36s linear infinite;padding:15px 0;gap:34px;color:#818b97;font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase}.ticker-track b{color:var(--acid);font-weight:400}@keyframes marquee{to{transform:translateX(-50%)}}
+    .section{padding:112px 0;border-bottom:1px solid var(--line);position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.section-index{color:var(--acid);font-size:10px}.section-title{font:700 clamp(38px,5vw,64px)/1.02 var(--display);letter-spacing:-.075em;margin:15px 0 0}.section-title em{font-style:normal;color:#79838f}.section-desc{max-width:380px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+    .work-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:#9da7b3;padding:8px 13px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.07em;cursor:pointer;transition:.2s}.filter:hover,.filter.active{color:var(--acid);border-color:rgba(213,251,98,.6);background:rgba(213,251,98,.06)}.work-count{font:10px var(--mono);color:#6e7885}
+    .project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}.project{--glow:rgba(213,251,98,.12);min-height:355px;grid-column:span 6;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#141b24,#0c1118 72%);padding:25px;display:flex;flex-direction:column;isolation:isolate;transform-style:preserve-3d;transition:border-color .3s,transform .3s,box-shadow .3s}.project:nth-child(1),.project:nth-child(4){grid-column:span 7}.project:nth-child(2),.project:nth-child(3){grid-column:span 5}.project:hover{border-color:rgba(213,251,98,.42);box-shadow:0 24px 70px rgba(0,0,0,.24),inset 0 0 80px var(--glow)}.project[hidden]{display:none}.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,80%) var(--my,10%),var(--glow),transparent 42%);opacity:.8;z-index:-1;pointer-events:none}.project-top{display:flex;justify-content:space-between;gap:14px;align-items:center;position:relative;z-index:2}.project-label{font-size:9px;color:var(--acid)}.project-state{font:9px var(--mono);color:#8c96a3;border:1px solid var(--line);padding:5px 8px}.project-art{height:150px;position:relative;margin:18px -2px 20px;overflow:hidden;display:flex;align-items:center;justify-content:center}.project h3{font:700 clamp(24px,3vw,34px)/1.05 var(--display);letter-spacing:-.06em;margin:0 0 11px;position:relative;z-index:2}.project p{max-width:590px;color:#9ca6b2;font-size:12px;line-height:1.8;margin:0 0 22px;position:relative;z-index:2}.project-foot{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:15px;position:relative;z-index:2}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font:9px var(--mono);color:#b4bdc8;border:1px solid rgba(220,230,240,.12);padding:5px 7px}.project-link{font:10px var(--mono);color:var(--acid);white-space:nowrap}.project-link:hover{text-decoration:underline;text-underline-offset:4px}
+    /* Bespoke CSS artwork for each case study */
+    .art-kavosh{background:radial-gradient(ellipse,rgba(117,227,209,.1),transparent 65%)}.data-plane{width:230px;height:125px;position:relative;transform:rotateX(58deg) rotateZ(-28deg);transform-style:preserve-3d}.data-plane i{position:absolute;width:100%;height:100%;border:1px solid rgba(117,227,209,.4);background:linear-gradient(135deg,rgba(117,227,209,.08),transparent);transform:translateZ(var(--z));box-shadow:0 0 20px rgba(117,227,209,.04)}.data-plane i:nth-child(1){--z:0px}.data-plane i:nth-child(2){--z:15px}.data-plane i:nth-child(3){--z:30px}.data-plane i:nth-child(4){--z:45px}.data-plane:after{content:"";position:absolute;inset:15px;background:repeating-linear-gradient(90deg,transparent 0 24px,rgba(117,227,209,.25) 25px 26px),repeating-linear-gradient(0deg,transparent 0 24px,rgba(117,227,209,.25) 25px 26px);transform:translateZ(54px)}
+    .art-khaan{background:radial-gradient(ellipse,rgba(213,251,98,.10),transparent 66%)}.meal-orbit{width:126px;height:126px;border:1px solid rgba(213,251,98,.65);border-radius:50%;position:relative;box-shadow:0 0 40px rgba(213,251,98,.08),inset 0 0 35px rgba(213,251,98,.06)}.meal-orbit:before,.meal-orbit:after{content:"";position:absolute;border:1px solid rgba(213,251,98,.35);border-radius:50%;inset:17px}.meal-orbit:after{inset:-18px 34px;transform:rotate(55deg)}.meal-core{position:absolute;width:32px;height:32px;border-radius:50%;background:var(--acid);left:calc(50% - 16px);top:calc(50% - 16px);box-shadow:0 0 32px var(--acid)}.meal-node{position:absolute;width:9px;height:9px;background:#fff;border-radius:50%;top:12px;left:84px;box-shadow:0 0 18px var(--acid)}
+    .art-agile{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.agile-bars{display:flex;align-items:end;gap:8px;height:105px;transform:skewY(-8deg)}.agile-bars i{display:block;width:17px;height:var(--h);border:1px solid rgba(169,149,255,.7);background:linear-gradient(0deg,rgba(169,149,255,.35),rgba(169,149,255,.02));box-shadow:0 0 18px rgba(169,149,255,.08)}.agile-axis{position:absolute;width:250px;height:1px;background:rgba(169,149,255,.5);transform:rotate(-8deg);bottom:33px}
+    .art-legal{background:radial-gradient(ellipse,rgba(255,166,112,.1),transparent 68%)}.legal-network{position:relative;width:230px;height:130px}.legal-network:before{content:"";position:absolute;inset:0;background:linear-gradient(28deg,transparent 49.6%,rgba(255,166,112,.35) 50%,transparent 50.4%),linear-gradient(150deg,transparent 49.6%,rgba(255,166,112,.3) 50%,transparent 50.4%),linear-gradient(90deg,transparent 49.6%,rgba(255,166,112,.25) 50%,transparent 50.4%)}.legal-network i{position:absolute;width:12px;height:12px;border:1px solid #ffb78d;background:#171b20;border-radius:50%;box-shadow:0 0 18px rgba(255,166,112,.3)}.legal-network i:nth-child(1){left:calc(50% - 6px);top:0}.legal-network i:nth-child(2){left:12px;top:57px}.legal-network i:nth-child(3){right:12px;top:57px}.legal-network i:nth-child(4){left:calc(50% - 6px);bottom:0}
+    .other-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.other{min-height:115px;padding:17px;border:1px solid var(--line);background:#0d1219;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.other:hover{border-color:rgba(213,251,98,.5);transform:translateY(-3px)}.other strong{font:600 13px var(--display)}.other span{font:9px var(--mono);color:#828d99;text-transform:uppercase;letter-spacing:.08em}.note{font-size:11px;color:#75808c;margin-top:18px}
+    .approach-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.approach-intro{font:500 clamp(23px,3vw,35px)/1.35 var(--display);letter-spacing:-.05em;max-width:390px}.approach-intro em{color:var(--acid);font-style:normal}.principles{border-top:1px solid var(--line)}.principle{display:grid;grid-template-columns:50px 1fr;gap:20px;padding:23px 0;border-bottom:1px solid var(--line)}.principle-num{font:10px var(--mono);color:var(--acid);padding-top:5px}.principle h3{font:600 17px var(--display);margin:0 0 5px}.principle p{font-size:12px;color:var(--muted);margin:0;max-width:540px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about h2{font:700 clamp(44px,6vw,76px)/.98 var(--display);letter-spacing:-.08em;margin:20px 0}.about h2 span{color:var(--acid)}.about-copy{padding-top:30px;color:#a1abb7;font-size:14px;line-height:1.95}.about-copy p{margin:0 0 20px}.experience-line{display:flex;gap:20px;border-top:1px solid var(--line);padding:17px 0;margin-top:28px}.experience-line time{font:10px var(--mono);color:var(--acid);min-width:100px}.experience-line strong{display:block;color:var(--ink);font:600 14px var(--display)}.experience-line small{color:var(--muted);font-size:11px}
+    .contact{padding:110px 0 70px;position:relative;overflow:hidden}.contact:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;border:1px solid rgba(213,251,98,.13);right:-180px;top:0;box-shadow:0 0 0 55px rgba(213,251,98,.018),0 0 0 110px rgba(213,251,98,.014)}.contact h2{font:800 clamp(58px,10vw,128px)/.9 var(--display);letter-spacing:-.09em;margin:24px 0 32px;position:relative}.contact h2 span{color:var(--acid)}.contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:25px;position:relative}.contact-bottom p{max-width:350px;color:var(--muted);font-size:13px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.footer{border-top:1px solid var(--line);padding:22px 0 30px;color:#78838f;font:9px var(--mono);text-transform:uppercase;letter-spacing:.1em;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer a:hover{color:var(--acid)}
+    .scroll-progress{position:fixed;top:0;left:0;height:2px;background:var(--acid);width:0;z-index:100;box-shadow:0 0 12px var(--acid)}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.cursor-glow{position:fixed;pointer-events:none;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(213,251,98,.045),transparent 68%);transform:translate(-50%,-50%);z-index:1;mix-blend-mode:screen}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding:75px 0 30px}.hero-copy{padding:20px 0 0}.hero-art{height:440px;margin-top:-10px}.hero:after{right:-40vw;top:0}.section{padding:82px 0}.section-head{align-items:start;flex-direction:column;gap:18px}.project:nth-child(n){grid-column:span 6}.approach-layout{grid-template-columns:1fr;gap:35px}.about{gap:35px}.other-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.shell{width:calc(100% - 34px)}.topbar{height:66px}.nav{gap:14px;font-size:10px}.nav a:nth-child(2){display:none}.nav-cta{padding:7px 9px}.hero{padding-top:55px}h1{font-size:clamp(59px,16vw,88px);margin:27px 0 20px}.hero-art{height:340px;margin:0 -25px}.art-caption{bottom:15px;font-size:8px}.section{padding:68px 0}.section-title{font-size:42px}.work-tools{align-items:start;flex-direction:column}.project-grid{display:block}.project{min-height:340px;margin-bottom:12px;padding:20px}.project-art{height:125px}.project h3{font-size:27px}.project-foot{align-items:start;flex-direction:column}.other-grid{grid-template-columns:1fr 1fr}.other{min-height:108px;padding:13px}.about{grid-template-columns:1fr;gap:5px}.about-copy{padding-top:0}.contact{padding:80px 0 50px}.contact h2{font-size:clamp(58px,15vw,88px)}.contact-bottom{align-items:start;flex-direction:column}.footer{font-size:8px}.cursor-glow{display:none}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-  <header class="wrap topbar">
-    <a class="brand" href="#">AH<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Selected Work</a><a href="#other">Other Projects</a><a href="#approach">Approach</a>
-    </nav>
+  <div class="scroll-progress" id="progress"></div><div class="cursor-glow" id="cursorGlow"></div>
+  <header class="shell topbar">
+    <a class="brand" href="#top" aria-label="Ali Hosseini home">AH<span>®</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#approach">Approach</a><a href="#about">About</a><a class="nav-cta" href="#contact">Let's talk ↗</a></nav>
   </header>
-
-  <main>
-    <section class="wrap hero">
-      <div>
-        <div class="eyebrow"><i class="dot"></i> Product · Data · AI</div>
-        <h1>Ali <span>Hosseini</span></h1>
-        <p class="role">Technical Product Manager</p>
-        <p class="intro">I work at the intersection of product strategy, data platforms, artificial intelligence, and enterprise software — translating complex business needs into useful, scalable digital products.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#work">Explore selected work</a>
-          <a class="btn" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GitHub Profile ↗</a>
-          <a class="btn" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        </div>
+  <main id="top">
+    <section class="shell hero">
+      <div class="hero-copy">
+        <div class="hero-kicker"><i class="live-dot"></i> Independent thinking · Product leadership</div>
+        <h1>Making<br><span class="line2">complexity</span><span class="accent"> useful.</span></h1>
+        <p class="hero-role">Ali Hosseini — Technical Product Manager</p>
+        <p class="hero-intro">I turn complex data, AI and enterprise challenges into products people can understand, trust and use. Working across strategy, systems thinking and execution.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore selected work <span class="arrow">↘</span></a><a class="button" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div>
       </div>
-      <aside class="hero-card">
-        <div class="monogram">AH</div>
-        <div class="small">Focus areas</div>
-        <strong>Building products from complex systems</strong>
-        <p>Data intelligence · AI-powered workflows · Knowledge representation · Product analytics · Enterprise platforms</p>
-      </aside>
-    </section>
-
-    <section class="section" id="work">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="kicker">01 / Selected work</div><h2>Products & experiments</h2></div>
-          <p class="section-desc">A selection of product initiatives across data, AI, analytics, and enterprise software. Descriptions focus on the intended product value and avoid claiming unverified implementation details.</p>
-        </div>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button class="filter active" data-filter="all">All</button>
-          <button class="filter" data-filter="data">Data & AI</button>
-          <button class="filter" data-filter="analytics">Analytics</button>
-          <button class="filter" data-filter="enterprise">Enterprise</button>
-        </div>
-        <div class="grid" id="projectGrid">
-          <article class="project" data-category="data">
-            <div class="project-top"><span class="category">Data intelligence</span><span class="status">Product initiative</span></div>
-            <h3>Kavosh</h3>
-            <p>A unified data analytics platform designed to help organizations connect, explore, and analyze data through independent but connected analytical tools and workflows.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">Data Platforms</span><span class="tag">Analytics</span><span class="tag">Knowledge Graphs</span></div><span class="status">Repository link pending</span></div>
-          </article>
-          <article class="project" data-category="data">
-            <div class="project-top"><span class="category">Database intelligence</span><span class="status">Public repository</span></div>
-            <h3>AskDB</h3>
-            <p>An AI-powered database interaction concept that lets users work with structured data through natural language, with a focus on translating questions into SQL and making data exploration more accessible.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">LLMs</span><span class="tag">Text-to-SQL</span><span class="tag">Databases</span></div><a class="text-link" href="https://github.com/PMwithAlix/AskDB" target="_blank" rel="noreferrer">View repository ↗</a></div>
-          </article>
-          <article class="project" data-category="data">
-            <div class="project-top"><span class="category">Information retrieval</span><span class="status">Public repository</span></div>
-            <h3>Semantic Search</h3>
-            <p>A semantic retrieval project exploring how embeddings and vector search can find contextually relevant information beyond exact keyword matching.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">Embeddings</span><span class="tag">Vector Search</span><span class="tag">NLP</span></div><a class="text-link" href="https://github.com/PMwithAlix/semantic-search" target="_blank" rel="noreferrer">View repository ↗</a></div>
-          </article>
-          <article class="project" data-category="data">
-            <div class="project-top"><span class="category">Knowledge representation</span><span class="status">Repository link pending</span></div>
-            <h3>Ontology Generator</h3>
-            <p>A project focused on ontology generation and structured representation of domain knowledge, supporting clearer relationships between concepts and data entities.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">Ontologies</span><span class="tag">Knowledge Modeling</span></div><span class="status">Repository link pending</span></div>
-          </article>
-          <article class="project" data-category="analytics">
-            <div class="project-top"><span class="category">Product analytics</span><span class="status">Private repository</span></div>
-            <h3>Smart Agile</h3>
-            <p>A Jira data analytics and team management platform that turns delivery data into actionable insights, compliance reporting, and workflow automation for project and team operations.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">Jira</span><span class="tag">Metrics & KPIs</span><span class="tag">Team Analytics</span></div><a class="text-link" href="https://github.com/PMwithAlix/smart-agile-jira" target="_blank" rel="noreferrer">View repository ↗</a></div>
-          </article>
-          <article class="project" data-category="enterprise">
-            <div class="project-top"><span class="category">Labor market intelligence</span><span class="status">Live</span></div>
-            <h3>LaborIQ</h3>
-            <p>A labor market intelligence platform for collecting, analyzing, and delivering insights from labor-market data to support informed workforce and market decisions.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">Labor Market Data</span><span class="tag">Intelligence</span></div><span style="display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end"><a class="text-link" href="http://87.107.166.59:2222/" target="_blank" rel="noreferrer">View live ↗</a><a class="text-link" href="https://github.com/PMwithAlix/laboriq" target="_blank" rel="noreferrer">Repository ↗</a></span></div>
-          </article>
-          <article class="project" data-category="enterprise">
-            <div class="project-top"><span class="category">Legal technology</span><span class="status">Private repository</span></div>
-            <h3>LegalTech Platform</h3>
-            <p>A legal technology platform initiative focused on organizing legal workflows and enabling technology-supported legal services. Further capabilities are intentionally not specified until verified against the implementation.</p>
-            <div class="project-foot"><div class="tags"><span class="tag">LegalTech</span><span class="tag">Workflow Design</span></div><a class="text-link" href="https://github.com/PMwithAlix/LegalTech-Platform" target="_blank" rel="noreferrer">View repository ↗</a></div>
-          </article>
-        </div>
+      <div class="hero-art" aria-label="Interactive three-dimensional data constellation">
+        <div class="art-coordinate">SYSTEM / 001<br>DATA → STRUCTURE → INTELLIGENCE<br>40° 42' 46.08" N</div>
+        <canvas id="orbital"></canvas>
+        <div class="art-caption"><span>Fig 01 — An evolving system</span><span>Move pointer to explore</span></div>
       </div>
     </section>
-
-    <section class="section" id="other">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="kicker">02 / More work</div><h2>Other projects</h2></div>
-          <p class="section-desc">Additional repositories and product experiments. Some are exploratory, private, or have not yet been documented in detail.</p>
-        </div>
-        <div class="other-grid">
-          <a class="other" href="https://github.com/PMwithAlix/employee-meal-management" target="_blank" rel="noreferrer"><strong>Employee Meal Management ↗</strong><span>Meal planning & reservations · Public</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/pahoush-bot" target="_blank" rel="noreferrer"><strong>Pahoush Bot ↗</strong><span>Intelligent analysis of team interactions and automatic report generation with AI · Private</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/bale-timework" target="_blank" rel="noreferrer"><strong>Bale Timework ↗</strong><span>Attendance tracking and work-hours monitoring · Private</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/pingprice" target="_blank" rel="noreferrer"><strong>PingPrice ↗</strong><span>Price monitoring · Private</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/nasimode" target="_blank" rel="noreferrer"><strong>Nasimode ↗</strong><span>E-commerce · Private</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/arcopal-jafari" target="_blank" rel="noreferrer"><strong>Arcopal Jafari ↗</strong><span>E-commerce · Private</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/miniappfortest" target="_blank" rel="noreferrer"><strong>Mini App ↗</strong><span>Mini App · Public</span></a>
-          <a class="other" href="https://github.com/PMwithAlix/gomarket" target="_blank" rel="noreferrer"><strong>GoMarket ↗</strong><span>Repository · Public</span></a>
-        </div>
-        <p class="note">Repository visibility reflects the GitHub account listing checked while preparing this page. Private repository links are only accessible to authorized viewers.</p>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>PRODUCT STRATEGY <b>✳</b></span><span>DATA INTELLIGENCE <b>✳</b></span><span>AI SYSTEMS <b>✳</b></span><span>ENTERPRISE SOFTWARE <b>✳</b></span><span>PRODUCT ANALYTICS <b>✳</b></span><span>KNOWLEDGE SYSTEMS <b>✳</b></span><span>PRODUCT STRATEGY <b>✳</b></span><span>DATA INTELLIGENCE <b>✳</b></span><span>AI SYSTEMS <b>✳</b></span><span>ENTERPRISE SOFTWARE <b>✳</b></span><span>PRODUCT ANALYTICS <b>✳</b></span><span>KNOWLEDGE SYSTEMS <b>✳</b></span></div></div>
+    <section class="section" id="work"><div class="shell">
+      <div class="section-head reveal"><div><div class="section-index">01 / Selected work</div><h2 class="section-title">A few systems.<br><em>A lot of thinking.</em></h2></div><p class="section-desc">Product work across enterprise data, operational platforms, analytics and applied AI. Each project starts with a real problem, then moves through the constraints that shape a useful solution.</p></div>
+      <div class="work-tools reveal"><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="data">Data & AI</button><button class="filter" data-filter="enterprise">Enterprise</button><button class="filter" data-filter="analytics">Analytics</button></div><span class="work-count" id="workCount">04 / FEATURED PROJECTS</span></div>
+      <div class="project-grid">
+        <article class="project reveal" data-category="data" style="--glow:rgba(117,227,209,.13)"><div class="project-top"><span class="project-label">01 / Data intelligence</span><span class="project-state">Enterprise · Product work</span></div><div class="project-art art-kavosh"><div class="data-plane"><i></i><i></i><i></i><i></i></div></div><h3>Kavosh</h3><p>Enterprise data intelligence: connecting large-scale data processing, ETL, text and graph analysis. Product architecture work included separating organization-owned Datasets from collaborative Work Profiles, with explicit access boundaries.</p><div class="project-foot"><div class="tags"><span class="tag">Data platforms</span><span class="tag">Architecture</span><span class="tag">Graph analysis</span></div><span class="project-link">DAPA GROUP / 2023—NOW</span></div></article>
+        <article class="project reveal" data-category="enterprise" style="--glow:rgba(213,251,98,.13)"><div class="project-top"><span class="project-label">02 / Operational product</span><span class="project-state">Product · Live system</span></div><div class="project-art art-khaan"><div class="meal-orbit"><div class="meal-core"></div><div class="meal-node"></div></div></div><h3>Khaan</h3><p>An employee meal platform spanning menu operations, employee ordering, HR and support workflows, role-based access, configurable deadlines and building-level reporting.</p><div class="project-foot"><div class="tags"><span class="tag">B2B workflows</span><span class="tag">RBAC</span><span class="tag">Operations</span></div><a class="project-link" href="https://github.com/PMwithAlix/employee-meal-management" target="_blank" rel="noreferrer">EXPLORE REPO ↗</a></div></article>
+        <article class="project reveal" data-category="analytics" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">03 / Product analytics</span><span class="project-state">Public repository</span></div><div class="project-art art-agile"><div class="agile-bars"><i style="--h:35%"></i><i style="--h:57%"></i><i style="--h:44%"></i><i style="--h:78%"></i><i style="--h:63%"></i><i style="--h:94%"></i><i style="--h:72%"></i><i style="--h:100%"></i></div><div class="agile-axis"></div></div><h3>Smart Agile</h3><p>A Jira-backed analytics platform for team and project visibility, issue workflows, worklog compliance and participation analysis. It keeps raw evidence, defined metrics, KPIs and interpretation distinct.</p><div class="project-foot"><div class="tags"><span class="tag">Jira</span><span class="tag">Metrics</span><span class="tag">PostgreSQL</span></div><a class="project-link" href="https://github.com/PMwithAlix/smart-agile-jira" target="_blank" rel="noreferrer">EXPLORE REPO ↗</a></div></article>
+        <article class="project reveal" data-category="data" style="--glow:rgba(255,166,112,.12)"><div class="project-top"><span class="project-label">04 / Legal intelligence</span><span class="project-state">In development</span></div><div class="project-art art-legal"><div class="legal-network"><i></i><i></i><i></i><i></i></div></div><h3>LegalTech Platform</h3><p>An Iran-focused legal assistance initiative designed around curated legal sources, traceable retrieval, cited answers and explicit uncertainty. The architecture separates PostgreSQL as the source of truth from Qdrant retrieval indexes.</p><div class="project-foot"><div class="tags"><span class="tag">RAG</span><span class="tag">Knowledge systems</span><span class="tag">MCP</span></div><a class="project-link" href="https://github.com/PMwithAlix/LegalTech-Platform" target="_blank" rel="noreferrer">EXPLORE REPO ↗</a></div></article>
       </div>
-    </section>
-
-    <section class="section" id="approach">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="kicker">03 / Product approach</div><h2>How I think about products</h2></div>
-          <p class="section-desc">A product mindset grounded in user problems, technical feasibility, and measurable value.</p>
-        </div>
-        <div class="approach">
-          <div class="principle"><b>Understand the system</b><p>Explore the users, workflows, data, and technical constraints before defining a solution.</p></div>
-          <div class="principle"><b>Connect product and technology</b><p>Translate business needs into clear product capabilities and architecture-aware requirements.</p></div>
-          <div class="principle"><b>Focus on meaningful outcomes</b><p>Prioritize usability, adoption, operational impact, and measurable product value.</p></div>
-        </div>
+    </div></section>
+    <section class="section" id="other"><div class="shell"><div class="section-head reveal"><div><div class="section-index">02 / Beyond the spotlight</div><h2 class="section-title">More things<br><em>put into motion.</em></h2></div><p class="section-desc">A broader collection of experiments and products across automation, commerce and digital workflows.</p></div>
+      <div class="other-grid reveal">
+        <a class="other" href="https://github.com/PMwithAlix/pahoush-bot" target="_blank" rel="noreferrer"><strong>Pahoush Bot ↗</strong><span>Bale group operations · Automation</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/nasimode" target="_blank" rel="noreferrer"><strong>Nasimode ↗</strong><span>Commerce · Next.js</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/arcopal-jafari" target="_blank" rel="noreferrer"><strong>Arcopal Jafari ↗</strong><span>Commerce · Tableware</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/miniappfortest" target="_blank" rel="noreferrer"><strong>Bale Mini App ↗</strong><span>WebApp · Product experiment</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/AskDB" target="_blank" rel="noreferrer"><strong>AskDB ↗</strong><span>AI · Text-to-SQL</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/semantic-search" target="_blank" rel="noreferrer"><strong>Semantic Search ↗</strong><span>Embeddings · Retrieval</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/laboriq" target="_blank" rel="noreferrer"><strong>LaborIQ ↗</strong><span>Market intelligence</span></a>
+        <a class="other" href="https://github.com/PMwithAlix/pingprice" target="_blank" rel="noreferrer"><strong>PingPrice ↗</strong><span>Price monitoring</span></a>
       </div>
-    </section>
+    </div></section>
+    <section class="section" id="approach"><div class="shell"><div class="section-head reveal"><div><div class="section-index">03 / How I work</div><h2 class="section-title">Clarity is a<br><em>competitive advantage.</em></h2></div><p class="section-desc">The work is not just choosing features. It is understanding the system well enough to make the right trade-offs visible.</p></div>
+      <div class="approach-layout reveal"><p class="approach-intro">I connect the dots between <em>people, business and technology</em> — then help teams move from ambiguity to deliberate execution.</p><div class="principles">
+        <div class="principle"><span class="principle-num">01</span><div><h3>Understand before solving</h3><p>Map users, workflows, incentives, data and constraints before committing to a solution.</p></div></div>
+        <div class="principle"><span class="principle-num">02</span><div><h3>Model the real system</h3><p>Make entities, boundaries, permissions, dependencies and failure modes explicit.</p></div></div>
+        <div class="principle"><span class="principle-num">03</span><div><h3>Make evidence useful</h3><p>Translate data into trustworthy measures and decisions without hiding uncertainty.</p></div></div>
+        <div class="principle"><span class="principle-num">04</span><div><h3>Deliver in learning loops</h3><p>Prioritize focused increments, validate assumptions and keep outcomes visible.</p></div></div>
+      </div></div>
+    </div></section>
+    <section class="section" id="about"><div class="shell about"><div class="reveal"><div class="section-index">04 / The person behind the systems</div><h2>Product is where<br><span>people meet</span><br>systems.</h2></div><div class="about-copy reveal"><p>I’m Ali Hosseini, a strategy-minded Technical Product Manager working across data platforms, AI systems and enterprise software.</p><p>Since 2023, I have worked at Dapa Group on Kavosh, an enterprise data-intelligence platform. My work connects product strategy, analytical workspace design, data architecture and cross-functional delivery.</p><p>I’m currently pursuing an MBA in Strategy at Islamic Azad University, Tehran Central. I’m interested in difficult product problems where technical depth and clear product judgment matter equally.</p><div class="experience-line"><time>2023 — NOW</time><div><strong>Dapa Group</strong><small>Technical Product Management · Kavosh / Data Intelligence</small></div></div><div class="experience-line"><time>IN PROGRESS</time><div><strong>MBA · Strategy</strong><small>Islamic Azad University, Tehran Central</small></div></div></div></div></section>
+    <section class="contact" id="contact"><div class="shell"><div class="section-index">05 / Start a conversation</div><h2 class="reveal">Have a good<br><span>problem?</span></h2><div class="contact-bottom"><p>I’m always interested in thoughtful conversations about product, data, AI and the systems behind meaningful work.</p><div class="contact-links"><a class="button primary" href="mailto:hello@pmwithalix.com">Send an email ↗</a><a class="button" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="button" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></div></section>
   </main>
-
-  <footer>
-    <div class="wrap footer-row">
-      <span>© <span id="year"></span> Ali Hosseini. Built for clarity and impact.</span>
-      <span><a class="text-link" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GitHub</a> · <a class="text-link" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LinkedIn</a></span>
-    </div>
-  </footer>
+  <footer class="shell footer"><span>© <span id="year"></span> Ali Hosseini · Built with intent.</span><span>PRODUCT / DATA / INTELLIGENCE</span><a href="#top">BACK TO TOP ↑</a></footer>
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const buttons = document.querySelectorAll(".filter");
-    const cards = document.querySelectorAll(".project");
-    buttons.forEach(button => button.addEventListener("click", () => {
-      buttons.forEach(item => item.classList.toggle("active", item === button));
-      const filter = button.dataset.filter;
-      cards.forEach(card => card.hidden = filter !== "all" && card.dataset.category !== filter);
-    }));
+    document.getElementById("year").textContent=new Date().getFullYear();
+    const progress=document.getElementById("progress");
+    const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%"};
+    addEventListener("scroll",updateProgress,{passive:true});updateProgress();
+    const buttons=[...document.querySelectorAll(".filter")],cards=[...document.querySelectorAll(".project")],count=document.getElementById("workCount");
+    buttons.forEach(button=>button.addEventListener("click",()=>{buttons.forEach(b=>b.classList.toggle("active",b===button));const filter=button.dataset.filter;let n=0;cards.forEach(card=>{const show=filter==="all"||card.dataset.category===filter;card.hidden=!show;if(show)n++});count.textContent=String(n).padStart(2,"0")+" / PROJECTS SHOWN"}));
+    const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
+    const glow=document.getElementById("cursorGlow");addEventListener("pointermove",e=>{glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px"},{passive:true});
+    document.querySelectorAll(".project").forEach(card=>{card.addEventListener("pointermove",e=>{const r=card.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;card.style.setProperty("--mx",x+"px");card.style.setProperty("--my",y+"px");if(matchMedia("(hover:hover) and (pointer:fine)").matches){const rx=(y/r.height-.5)*-2.2,ry=(x/r.width-.5)*2.2;card.style.transform="perspective(900px) rotateX("+rx+"deg) rotateY("+ry+"deg) translateY(-3px)"}});card.addEventListener("pointerleave",()=>card.style.transform="")});
+    // A restrained procedural Three.js sculpture; CSS remains the fallback if WebGL/CDN is unavailable.
+    (async()=>{const canvas=document.getElementById("orbital");if(!canvas||matchMedia("(prefers-reduced-motion: reduce)").matches)return;try{
+      const THREE=await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js");
+      const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(0,0,8.2);
+      const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setClearColor(0x000000,0);
+      const group=new THREE.Group();scene.add(group);
+      const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.05,2),new THREE.MeshPhysicalMaterial({color:0xb8e6a1,metalness:.62,roughness:.22,wireframe:true,transparent:true,opacity:.72}));group.add(core);
+      const shell=new THREE.Mesh(new THREE.IcosahedronGeometry(1.27,1),new THREE.MeshBasicMaterial({color:0xd5fb62,wireframe:true,transparent:true,opacity:.13}));group.add(shell);
+      const ringMat=new THREE.MeshBasicMaterial({color:0x75e3d1,transparent:true,opacity:.43});
+      for(let i=0;i<3;i++){const ring=new THREE.Mesh(new THREE.TorusGeometry(1.8+i*.19,.003,8,180),ringMat);ring.rotation.set(.7+i*.52,.3+i*.55,.2+i*.4);group.add(ring)}
+      const count=780,positions=new Float32Array(count*3),colors=new Float32Array(count*3);for(let i=0;i<count;i++){const radius=1.5+Math.random()*1.7,theta=Math.random()*Math.PI*2,phi=Math.acos(2*Math.random()-1);positions[i*3]=radius*Math.sin(phi)*Math.cos(theta);positions[i*3+1]=radius*Math.sin(phi)*Math.sin(theta);positions[i*3+2]=radius*Math.cos(phi);const c=new THREE.Color().setHSL(.23+Math.random()*.23,.55,.55+Math.random()*.25);colors.set([c.r,c.g,c.b],i*3)}
+      const geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.BufferAttribute(positions,3));geo.setAttribute("color",new THREE.BufferAttribute(colors,3));const points=new THREE.Points(geo,new THREE.PointsMaterial({size:.018,vertexColors:true,transparent:true,opacity:.82, sizeAttenuation:true}));group.add(points);
+      const linePositions=[];for(let i=0;i<90;i++){const a=Math.floor(Math.random()*count),b=Math.floor(Math.random()*count);linePositions.push(positions[a*3],positions[a*3+1],positions[a*3+2],positions[b*3],positions[b*3+1],positions[b*3+2])}const lineGeo=new THREE.BufferGeometry();lineGeo.setAttribute("position",new THREE.Float32BufferAttribute(linePositions,3));group.add(new THREE.LineSegments(lineGeo,new THREE.LineBasicMaterial({color:0x75e3d1,transparent:true,opacity:.12})));
+      scene.add(new THREE.AmbientLight(0xffffff,.8));const light=new THREE.PointLight(0xd5fb62,24,12);light.position.set(3,2,4);scene.add(light);
+      let targetX=0,targetY=0;addEventListener("pointermove",e=>{targetY=(e.clientX/innerWidth-.5)*.45;targetX=(e.clientY/innerHeight-.5)*.3},{passive:true});
+      const resize=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};new ResizeObserver(resize).observe(canvas);resize();
+      let frame=0;const animate=()=>{frame=requestAnimationFrame(animate);group.rotation.y+=(targetY+Math.sin(performance.now()*.00022)*.08-group.rotation.y)*.018;group.rotation.x+=(targetX+Math.cos(performance.now()*.00018)*.04-group.rotation.x)*.018;core.rotation.x+=.0014;core.rotation.y+=.001;points.rotation.y-=.00035;renderer.render(scene,camera)};animate();
+      document.addEventListener("visibilitychange",()=>{if(document.hidden)cancelAnimationFrame(frame);else animate()});
+    }catch(error){canvas.setAttribute("aria-label","Abstract data sculpture unavailable; decorative fallback active");console.info("3D scene fallback:",error)}})();
   </script>
 </body>
 </html>
