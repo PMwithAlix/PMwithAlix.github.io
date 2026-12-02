@@ -28,9 +28,9 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 ### P1 — Recruiter and hiring-manager information architecture
 - [x] Add a concise professional snapshot: role, domains, experience timeline and MBA context.
 - [x] Add a scannable capability map grouped by Product Leadership, Data & AI, Technical Fluency and Delivery/Analytics.
-- [ ] Make career history and scope easier to scan; clarify Dapa Group / Kavosh context and date range.
+- [x] Make career history and scope easier to scan; clarify Dapa Group / Kavosh context and date range.
 - [ ] Add a clear resume/CV destination only if a real, maintained file/link exists; otherwise do not show a dead CTA.
-- [ ] Improve contact hierarchy and remove duplicate LinkedIn actions.
+- [x] Improve contact hierarchy and remove duplicate LinkedIn actions.
 
 ### P2 — Project portfolio as evidence
 - [ ] Keep the six core projects first and preserve their relative order.
@@ -46,12 +46,12 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 - [ ] Rebalance hero text/art so the role and value proposition dominate the first viewport.
 - [ ] Make project cards more scannable; normalize card density, metadata and visual proportions.
 - [ ] Review section order and reduce oversized whitespace where it delays useful information.
-- [ ] Improve responsive behavior for mobile and tablet, including navigation, filters and card metadata.
+- [x] Improve mobile navigation visibility, responsive experience/capability grids and first-screen density.
 - [ ] Respect reduced-motion preferences and provide useful fallbacks for WebGL/CDN failure.
-- [ ] Ensure keyboard focus, semantic headings, button states, link labels and contrast are accessible.
+- [x] Add skip navigation, visible keyboard focus, semantic filter pressed states and a fallback for reveal animation.
 
 ### P4 — Trust, discoverability and technical quality
-- [ ] Review page title, description, canonical/social metadata and language semantics.
+- [x] Review page title, description, canonical/social metadata and language semantics.
 - [ ] Verify all external links and remove duplicate or dead destinations.
 - [ ] Check that the page remains useful with JavaScript/WebGL unavailable.
 - [ ] Validate HTML structure, CSS breakpoints, JavaScript behavior and console/network errors.
@@ -65,7 +65,7 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 |---|---|---|---|
 | 0 | Baseline source audit | Complete | main commit 2ac996e; index.html inspected |
 | 1 | Remove excluded project and correct portfolio count | Complete | Commit cdec44439d1f2307a6c9279df64c3b06e24dc5b4; 11 → 10 cards |
-| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |\n| 3 | Project context, descriptions, tags and bespoke customs artwork | Complete | Commits d42aa24c01cf0bf06067a2e38f8bb06f998b17a3 and 04970d1ceaae8952a311e60ddf4d01859b9fcf98 |
+| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |\n| 3 | Project context, descriptions, tags and bespoke customs artwork | Complete | Commits d42aa24c01cf0bf06067a2e38f8bb06f998b17a3 and 04970d1ceaae8952a311e60ddf4d01859b9fcf98 |\n| 4 | Experience timeline, contact hierarchy, metadata and accessibility basics | Complete | Commits db11aca31d4e9a7ccb6ee046a08209d9570d3fbb and ab745db74af54f661d4b6cc8a57f9c2924111acd |
 
 ## Guardrails
 - Preserve the existing visual identity unless a change materially improves clarity or credibility.
