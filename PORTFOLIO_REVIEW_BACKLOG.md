@@ -35,12 +35,12 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 ### P2 — Project portfolio as evidence
 - [ ] Keep the six core projects first and preserve their relative order.
 - [ ] Keep exactly 10 featured projects after removing Customs Assessment System.
-- [ ] Give every project consistent, accurate metadata: domain, lifecycle/status, role/contribution only where known, and technology/product tags.
-- [ ] Rewrite descriptions to communicate problem, users/context, product/system approach and verified scope—not generic product summaries.
+- [x] Give every project clearer, more accurate context labels and product-specific technology tags; do not imply unverified role ownership.
+- [x] Rewrite project descriptions to communicate system context and product approach more precisely; keep unverified outcomes out.
 - [ ] Add case-study detail only where evidence exists; do not imply quantified outcomes without a source.
-- [ ] Refine EPL artwork to a recognizable, restrained single-window/trade-facilitation visual without misusing official marks.
-- [ ] Refine Customs Logistics artwork to clearly show trucks/trailers passing through a customs checkpoint/inspection gate.
-- [ ] Ensure Smart Seal tags accurately represent RFID, IoT, tracking and traceability capabilities.
+- [x] Refine EPL artwork into a restrained single-window/trade-facilitation visual using a custom identity treatment, not a copied official mark.
+- [x] Refine Customs Logistics artwork to show freight trucks, a customs-control canopy, inspection lane and barrier.
+- [x] Ensure Smart Seal tags represent IoT, RFID readers at checkpoints, asset tracking and traceability.
 
 ### P3 — Visual hierarchy and interaction
 - [ ] Rebalance hero text/art so the role and value proposition dominate the first viewport.
@@ -65,7 +65,7 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 |---|---|---|---|
 | 0 | Baseline source audit | Complete | main commit 2ac996e; index.html inspected |
 | 1 | Remove excluded project and correct portfolio count | Complete | Commit cdec44439d1f2307a6c9279df64c3b06e24dc5b4; 11 → 10 cards |
-| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |
+| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |\n| 3 | Project context, descriptions, tags and bespoke customs artwork | Complete | Commits d42aa24c01cf0bf06067a2e38f8bb06f998b17a3 and 04970d1ceaae8952a311e60ddf4d01859b9fcf98 |
 
 ## Guardrails
 - Preserve the existing visual identity unless a change materially improves clarity or credibility.
