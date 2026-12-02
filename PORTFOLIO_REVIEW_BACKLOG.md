@@ -20,14 +20,14 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 
 ### P0 — Content accuracy and positioning
 - [x] Remove Customs Assessment System from featured work; set the count to 10 and renumber remaining cards.
-- [ ] Define a concise, differentiated positioning statement for Technical Product Management across Data, AI and enterprise platforms.
-- [ ] Make the first screen answer role, domain strengths, experience context and next action without relying on decorative animation.
+- [x] Define a concise, differentiated positioning statement for Technical Product Management across Data, AI and enterprise platforms.
+- [x] Make the first screen answer role, domain strengths, experience context and next action without relying on decorative animation.
 - [ ] Distinguish professional/production work, independent initiatives, experiments and work in development.
 - [ ] Audit every statement for unsupported metrics, ambiguous ownership, inflated status or claims that cannot be defended in an interview.
 
 ### P1 — Recruiter and hiring-manager information architecture
-- [ ] Add a concise professional snapshot: role, domains, experience timeline and MBA context.
-- [ ] Add a scannable capability map grouped by Product Leadership, Data & AI, Technical Fluency and Delivery/Analytics.
+- [x] Add a concise professional snapshot: role, domains, experience timeline and MBA context.
+- [x] Add a scannable capability map grouped by Product Leadership, Data & AI, Technical Fluency and Delivery/Analytics.
 - [ ] Make career history and scope easier to scan; clarify Dapa Group / Kavosh context and date range.
 - [ ] Add a clear resume/CV destination only if a real, maintained file/link exists; otherwise do not show a dead CTA.
 - [ ] Improve contact hierarchy and remove duplicate LinkedIn actions.
@@ -65,7 +65,7 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 |---|---|---|---|
 | 0 | Baseline source audit | Complete | main commit 2ac996e; index.html inspected |
 | 1 | Remove excluded project and correct portfolio count | Complete | Commit cdec44439d1f2307a6c9279df64c3b06e24dc5b4; 11 → 10 cards |
-| 2+ | Execute one checklist item at a time | Pending | Update this log as work is completed |
+| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |
 
 ## Guardrails
 - Preserve the existing visual identity unless a change materially improves clarity or credibility.
