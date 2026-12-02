@@ -19,7 +19,7 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 ## Ordered checklist
 
 ### P0 — Content accuracy and positioning
-- [ ] Remove Customs Assessment System from featured work; set the count to 10 and renumber remaining cards.
+- [x] Remove Customs Assessment System from featured work; set the count to 10 and renumber remaining cards.
 - [ ] Define a concise, differentiated positioning statement for Technical Product Management across Data, AI and enterprise platforms.
 - [ ] Make the first screen answer role, domain strengths, experience context and next action without relying on decorative animation.
 - [ ] Distinguish professional/production work, independent initiatives, experiments and work in development.
@@ -64,7 +64,7 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 | Step | Scope | Status | Evidence |
 |---|---|---|---|
 | 0 | Baseline source audit | Complete | main commit 2ac996e; index.html inspected |
-| 1 | Backlog and definition of done | In progress | This file |
+| 1 | Remove excluded project and correct portfolio count | Complete | Commit cdec44439d1f2307a6c9279df64c3b06e24dc5b4; 11 → 10 cards |
 | 2+ | Execute one checklist item at a time | Pending | Update this log as work is completed |
 
 ## Guardrails
