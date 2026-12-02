@@ -59,13 +59,13 @@ No fabricated KPIs, team sizes, budgets, customer counts, ownership claims, or s
 - [x] Confirmed this is a single-file static site with no package.json/build/test scripts; ran source-level checks instead.
 - [ ] Final rendered visual review from recruiter and technical product perspectives (pending browser screenshot validation).
 
-## Execution log
+## Pull request\n\n- Draft PR: https://github.com/PMwithAlix/PMwithAlix.github.io/pull/4\n- Branch: `feat/portfolio-recruiter-product-leadership`\n- Merge/deploy: intentionally not performed; browser visual QA remains pending.\n\n## Execution log
 
 | Step | Scope | Status | Evidence |
 |---|---|---|---|
 | 0 | Baseline source audit | Complete | main commit 2ac996e; index.html inspected |
 | 1 | Remove excluded project and correct portfolio count | Complete | Commit cdec44439d1f2307a6c9279df64c3b06e24dc5b4; 11 → 10 cards |
-| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |\n| 3 | Project context, descriptions, tags and bespoke customs artwork | Complete | Commits d42aa24c01cf0bf06067a2e38f8bb06f998b17a3 and 04970d1ceaae8952a311e60ddf4d01859b9fcf98 |\n| 4 | Experience timeline, contact hierarchy, metadata and accessibility basics | Complete | Commits db11aca31d4e9a7ccb6ee046a08209d9570d3fbb and ab745db74af54f661d4b6cc8a57f9c2924111acd |\n| 5 | Source-level QA and trust cleanup | Complete | Commit 77113ae372a50472328ff5a4f3a7a1e076257fca; final static checks passed on blob cfce8bb86e1c3b386f3b10c7d3f260dcb9d3d8f7 |
+| 2 | Positioning, professional snapshot and capability map | Complete | Commit 9ef6c9a58bd20d2af1f92ab71811e95025e27c85 |\n| 3 | Project context, descriptions, tags and bespoke customs artwork | Complete | Commits d42aa24c01cf0bf06067a2e38f8bb06f998b17a3 and 04970d1ceaae8952a311e60ddf4d01859b9fcf98 |\n| 4 | Experience timeline, contact hierarchy, metadata and accessibility basics | Complete | Commits db11aca31d4e9a7ccb6ee046a08209d9570d3fbb and ab745db74af54f661d4b6cc8a57f9c2924111acd |\n| 5 | Source-level QA and trust cleanup | Complete | Commit 77113ae372a50472328ff5a4f3a7a1e076257fca; final static checks passed on blob cfce8bb86e1c3b386f3b10c7d3f260dcb9d3d8f7 |\n| 6 | Reviewable draft PR | Complete | PR #4 opened; visual browser QA is explicitly pending |
 
 ## Guardrails
 - Preserve the existing visual identity unless a change materially improves clarity or credibility.
