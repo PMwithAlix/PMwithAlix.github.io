@@ -139,6 +139,27 @@ html[lang="fa"] .case-note{border-left:0;border-right:2px solid var(--acid)}
 @media(max-width:600px){.nav{gap:10px}.nav a:nth-child(2){display:none}.project:nth-child(n){grid-column:span 12!important}.proof-strip{grid-template-columns:repeat(2,1fr)}.capability-grid{grid-template-columns:1fr 1fr}.experience-item{grid-template-columns:1fr;gap:7px}.project{padding:19px}.project p{min-height:0}.hero{padding-top:50px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
+<style>
+/* Persian typography corrections: prevent compressed line boxes and low-contrast outlined glyphs. */
+html[lang="fa"] .hero h1{
+  font-family:"IRANSans","IRANSansX",Tahoma,sans-serif!important;
+  font-size:clamp(46px,7vw,92px);
+  line-height:1.42;
+  letter-spacing:0;
+  font-weight:700;
+}
+html[lang="fa"] .hero h1 .line2{
+  color:var(--ink);
+  -webkit-text-stroke:0;
+}
+html[lang="fa"] .section-title,
+html[lang="fa"] .project h3{
+  line-height:1.4;
+  letter-spacing:0;
+}
+html[lang="fa"] .hero-role{line-height:1.8}
+html[lang="fa"] .hero-intro{line-height:2}
+</style>
 </head>
 <body id="top">
 <a class="skip-link" href="#main-content"><span class="lang-en">Skip to content</span><span class="lang-fa">رفتن به محتوای اصلی</span></a>
