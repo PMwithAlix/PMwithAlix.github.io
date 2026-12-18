@@ -42,14 +42,13 @@ Hero positioning → collaborator path → Contact → LinkedIn / GitHub profile
 
 The page remains a single-page experience. Project stories expand inline; no separate case-study pages are introduced.
 
-## Typography delivery note — asset required
+## Typography delivery
 
-The CSS now prioritizes `IRANSans` and `IRANSansX` for Persian. No IranSans webfont file or license metadata existed in the repository at review time. Therefore:
-- Visitors who already have a compatible IranSans font installed will see it.
-- Other visitors will fall back to Tahoma until a properly licensed WOFF2 asset is supplied and committed under the site's assets directory.
-- Do not copy a font file from an unverified third-party host or redistribute a proprietary font without its required web license.
-
-To finish universal IranSans delivery, provide the licensed regular and bold (or variable) WOFF2 files and the applicable license code/notice. Then self-host them and add the corresponding `@font-face` rules.
+- Added three self-hosted IranSans FaNum font weights to `assets/fonts/`: Regular (400), Medium (500), and Bold (700).
+- Source files were copied from the user's own `PMwithAlix/smart-agile-jira` repository, under `docs/گزارش عملکرد شش ماهه نخست 1405/fonts/`.
+- Added local `@font-face` rules with `font-display: swap`; Persian UI typography now resolves to these local assets before the Tahoma fallback.
+- The files are TTF rather than WOFF2. This is a working local-font integration; a later optimization may subset/convert them to WOFF2 if a trusted conversion workflow is available.
+- The source repository did not include a separate font license file next to these assets. Their provenance is the user's own project, but the original font redistribution terms have not been independently established. Keep the files within the user's own portfolio repository and verify the source project's font license before public distribution.
 
 ## Content and trust guardrails retained
 
