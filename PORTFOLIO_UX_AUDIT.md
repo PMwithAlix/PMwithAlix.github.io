@@ -1,66 +1,69 @@
-# Portfolio UX Review — Visitor Journeys & Persian Typography
+# Portfolio UX Audit & Resolution Log
 
 **Repository:** `PMwithAlix/PMwithAlix.github.io`  
-**Base:** `main`  
 **Branch:** `feat/portfolio-ux-journey-iransans`  
-**Scope:** Single-page bilingual portfolio; recruiter, hiring-manager, product/technology-leader and collaborator journeys.
+**PR:** #7 — OPEN / DRAFT  
+**Scope:** Complete single-page bilingual portfolio review: positioning, content hierarchy, visitor journeys, project cards, Persian typography, responsive behavior, accessibility, motion, metadata and interaction states.
 
-## Review objective
+## Audit findings and resolutions
 
-A visitor should be able to answer, without hunting:
-1. Who is Ali and what kind of product problems does he lead?
-2. Which projects prove that experience?
-3. What did he personally own, decide and deliver?
-4. What is live, in use, internal, experimental or still in development?
-5. What is the next useful action for this visitor?
-
-## Findings and changes
-
-| Priority | Finding | Change |
+| Priority | Finding | Resolution |
 |---|---|---|
-| P0 | The page asked visitors to read broad capability claims before seeing concrete work. | Moved Selected Work directly after the hero/proof area; capabilities now follow project evidence. |
-| P0 | Visitor types had no explicit route through the page. | Added three in-page paths: Hiring teams → project evidence; Product & tech leaders → working approach; Collaborators → contact. |
-| P0 | A public revenue-multiple claim was present without an approved, verifiable source. | Removed the 24× revenue claim in both languages. |
-| P1 | The section numbering duplicated 04 and did not reflect the final page sequence. | Renumbered the seven sections sequentially. |
-| P1 | Exploratory cards linked directly to source repositories despite the portfolio's no-repository-links constraint. | Removed those repository links while preserving project names and technical descriptions. |
-| P1 | Keyboard users had no skip link or visible focus treatment, and the page lacked a main landmark. | Added a skip link, `main` landmark and visible focus states. |
-| P1 | Project filters communicated selection visually but not through pressed-state semantics. | Added and dynamically updates `aria-pressed`. |
-| P1 | Reveal animation could hide content when JavaScript did not initialize. | Added a no-JavaScript visible-content fallback. |
-| P1 | Navigation disappeared into the page during long scrolls. | Made the header sticky with a translucent background and adjusted anchor offsets. |
-| P2 | Persian typography still depended on Vazirmatn. | Replaced the Persian font stack with IRANSans / IRANSansX first, with Tahoma fallback; applied it to body copy, headings, controls and cards. |
+| P0 | A malformed quote in the Google Fonts stylesheet link could cause the browser to misparse the rest of the document head and prevent the English display fonts from loading. | Corrected the closing quote and verified the resulting link markup. |
+| P1 | Persian hero text used an outlined display treatment and compressed Latin-oriented line heights. | Removed outlined Persian glyphs; set IranSans-specific type scale and line-height for hero, section headings, project titles, About and Contact headings. |
+| P1 | Several Persian labels inherited the Latin monospace face from their parent elements. | Added explicit Persian font rules for section indices, project labels/statuses, timeline status, ticker, project links, footer and result count. |
+| P1 | Persian copy was not consistently localized in the project metadata and proof details. | Localized section labels, project category/status labels, case metrics, ticker, project links and the experience timeline status. |
+| P1 | Selected products Pahoush Bot and Bale Timework were duplicated in the technical-explorations section, and their cards displayed false arrow affordances. | Removed the duplicate cards; the section now contains only Semantic Search and AskDB prototypes, with explicit prototype status and no fake link affordance. |
+| P1 | The final odd-numbered project card was left as a half-width orphan. | Made the last card full-width with a centered content measure on desktop and tablet. |
+| P1 | Pahoush Bot and Bale Timework reused unrelated artwork from LegalTech and Smart Agile. | Added distinct conversation-flow and time-dial artwork for those products. |
+| P1 | The LaborIQ card lacked the previously requested live-product link. | Restored the live LaborIQ URL on its project card. |
+| P1 | Project filters updated visually but their result count was not announced to assistive technology. | Added a polite live status to the project count and dynamic accessible labels for navigation and filters in both languages. |
+| P1 | Reveal animations could leave content hidden in browsers without IntersectionObserver. | Added a visible-content fallback when IntersectionObserver is unavailable. |
+| P1 | Decorative canvas, ticker, cursor effects and project artwork added noise to screen-reader navigation. | Marked decorative elements as hidden from assistive technology. |
+| P1 | Reduced-motion handling shortened animations but did not fully disable every continuous animation. | Disabled animations and transitions under `prefers-reduced-motion: reduce`; the canvas animation is also skipped. |
+| P2 | Hero visual depended entirely on a third-party WebGL module loading. | Added a CSS orbital fallback so the hero retains a visual anchor when WebGL or the module CDN is unavailable. |
+| P2 | The document lacked canonical and social-sharing metadata and did not prioritize the local Persian font files. | Added canonical, Open Graph, Twitter summary metadata and local regular/bold font preloads. |
 
-## Visitor journeys
+## Current information architecture
 
-### 1. Recruiter / hiring manager
-Hero positioning → Selected Work → open a project story → review role, decisions, scope and evidence → About / experience → Contact.
+1. Hero and proof points
+2. Selected Work — seven detailed projects, each with an inline story
+3. Product Capabilities
+4. Technical Explorations — Semantic Search and AskDB prototypes only
+5. Enterprise Product Domains
+6. How I Work
+7. About / experience
+8. Contact
 
-### 2. Product / engineering / data leader
-Hero positioning → How I Work → relevant project story (Kavosh, Smart Agile, LaborIQ or enterprise systems) → inspect architecture/product decisions → Contact.
+The site remains a single page. No separate case-study pages were added. Existing project facts and status boundaries remain intact; no unverified revenue or time-savings claims were introduced.
 
-### 3. Potential collaborator
-Hero positioning → collaborator path → Contact → LinkedIn / GitHub profile.
+## Typography assets
 
-The page remains a single-page experience. Project stories expand inline; no separate case-study pages are introduced.
+- Local IranSans FaNum Regular (400), Medium (500) and Bold (700) files are stored under `assets/fonts/`.
+- Source: the user's own `PMwithAlix/smart-agile-jira` repository, `docs/گزارش عملکرد شش ماهه نخست 1405/fonts/`.
+- TTF assets are preloaded where appropriate and declared with `font-display: swap`.
+- The source project did not include a separate license notice beside the font files. The source provenance is known, but public redistribution rights have not been independently confirmed. The assets have not been converted/subsetted to WOFF2.
 
-## Typography delivery
+## Validation performed
 
-- Added three self-hosted IranSans FaNum font weights to `assets/fonts/`: Regular (400), Medium (500), and Bold (700).
-- Source files were copied from the user's own `PMwithAlix/smart-agile-jira` repository, under `docs/گزارش عملکرد شش ماهه نخست 1405/fonts/`.
-- Added local `@font-face` rules with `font-display: swap`; Persian UI typography now resolves to these local assets before the Tahoma fallback.
-- The files are TTF rather than WOFF2. This is a working local-font integration; a later optimization may subset/convert them to WOFF2 if a trusted conversion workflow is available.
-- The source repository did not include a separate font license file next to these assets. Their provenance is the user's own project, but the original font redistribution terms have not been independently established. Keep the files within the user's own portfolio repository and verify the source project's font license before public distribution.
+- JavaScript syntax compilation: PASS.
+- Seven selected-work cards and seven native `details` stories: PASS.
+- Seven sequential section indices: PASS.
+- Duplicate HTML IDs: none.
+- Broken internal anchor targets: none.
+- Malformed quoted `href`, `src`, `rel`, `id`, `class` or `aria-*` attributes detected by static scan: none.
+- CSS brace balance across all style blocks: PASS.
+- All seven project-art containers are marked decorative for assistive technology: PASS.
+- Experiment section contains only Semantic Search and AskDB; no duplicate Pahoush Bot or Bale Timework cards: PASS.
+- LaborIQ live-product link present: PASS.
+- IntersectionObserver fallback and reduced-motion handling: PASS.
+- PR-specific CI/workflow runs: none reported for the current HEAD.
+- Rendered browser screenshot review at desktop, tablet and mobile widths: **not completed**. Responsive rules were reviewed statically; pixel-level visual acceptance is not claimed.
 
-## Content and trust guardrails retained
+## Remaining acceptance items
 
-- No unverified LaborIQ IP:port demo link.
-- No repository links in exploratory project cards.
-- No quantified revenue result without approved evidence.
-- Planned LegalTech and future Smart Agile capabilities remain clearly distinguished from current use.
-- LaborIQ's data-source boundary remains JobVision only.
-- Existing project scope and user-provided usage figures were not expanded.
+1. Review the rendered page in a real browser at desktop, tablet and narrow mobile widths, in both Persian and English.
+2. Confirm the font's public redistribution terms before merging/deploying the self-hosted TTF assets.
+3. Consider WOFF2 conversion/subsetting after the licensed asset question is resolved.
 
-## Validation
-
-- Static source checks: section order and numbering, project-card count, internal anchor targets, duplicate IDs, filter state attributes, no repository links in the exploration cards, removed 24× statement, and script structure.
-- Browser screenshot review at desktop/tablet/mobile: **not completed** in this pass. Responsive CSS was inspected, but visual acceptance must not be claimed without rendered browser evidence.
-- IranSans universal rendering: **pending licensed WOFF2 asset and license metadata**.
+**Release state:** Draft only. No merge or deployment performed.
