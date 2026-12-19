@@ -89,3 +89,14 @@ The site remains a single page. No separate case-study pages were added. Existin
 - Static checks: seven project cards and seven case-study details; section IDs and internal links; duplicate IDs; script syntax; CSS brace balance; resume and social-image paths.
 - Browser screenshot review and manual assistive-technology testing must be recorded separately; static checks do not claim those tests.
 - IranSans redistribution licensing remains an outstanding release check.
+
+
+## 2026-12-19 — Final approved CTA and asset verification
+
+- Added the approved three-part hero journey: View Projects, Download CV, and Professional Contact.
+- The Professional Contact CTA is intentionally rendered as a visibly inactive, non-link element with an accessible disabled state. It has no `mailto:` target and will remain inactive until the user supplies/ confirms an email address; no address was fabricated.
+- Verified that `assets/documents/Ali-Hosseini-CV.pdf` is byte-identical at the Git object level to the approved source `PMwithAlix/resume` → `feat/resume-product-leadership-refresh/Ali_Hosseini-PM.pdf` (matching blob SHA and size: 1,285,210 bytes).
+- Static verification on the implementation branch: seven project cards; seven inline `<details>` case studies; project order preserved; Product Leadership section contains all four capability areas and all four working principles; bilingual labels retained; PDF path referenced by both hero and contact sections.
+- Existing visual identity, dark palette, typography, bilingual single-page structure and all seven projects remain intact.
+- Browser screenshot review at desktop/tablet/mobile and keyboard/screen-reader manual testing remain outstanding; no visual acceptance is claimed from static inspection alone.
+- Release remains Draft; no merge or deployment performed.
