@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Ali Hosseini — Technical Product Management</title>
+<desc id="desc">Portfolio covering product strategy, data intelligence, AI products and enterprise systems.</desc>
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#75e3d1" stop-opacity=".24"/><stop offset="1" stop-color="#07090d" stop-opacity="0"/></radialGradient><linearGradient id="accent"><stop stop-color="#d5fb62"/><stop offset="1" stop-color="#75e3d1"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#07090d"/><circle cx="940" cy="300" r="330" fill="url(#glow)"/>
+<g fill="none" stroke="#75e3d1" stroke-opacity=".28"><circle cx="930" cy="300" r="210"/><circle cx="930" cy="300" r="170"/><circle cx="930" cy="300" r="130"/><ellipse cx="930" cy="300" rx="240" ry="92" transform="rotate(-28 930 300)"/><ellipse cx="930" cy="300" rx="240" ry="92" transform="rotate(42 930 300)"/></g>
+<circle cx="930" cy="300" r="8" fill="#d5fb62"/><circle cx="1095" cy="180" r="5" fill="#75e3d1"/><circle cx="800" cy="450" r="5" fill="#a995ff"/>
+<text x="88" y="126" fill="#d5fb62" font-family="DM Mono,monospace" font-size="18" letter-spacing="5">PORTFOLIO / 2026</text>
+<text x="84" y="275" fill="#f2f4ef" font-family="Manrope,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-4">ALI HOSSEINI</text>
+<rect x="88" y="315" width="90" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="88" y="380" fill="#f2f4ef" font-family="DM Sans,Arial,sans-serif" font-size="31" font-weight="600">Technical Product Management</text>
+<text x="88" y="430" fill="#929ba7" font-family="DM Sans,Arial,sans-serif" font-size="23">Product strategy · Data intelligence · AI systems</text>
+<text x="88" y="560" fill="#75e3d1" font-family="DM Mono,monospace" font-size="15" letter-spacing="3">PMWITHALIX.GITHUB.IO</text>
+</svg>

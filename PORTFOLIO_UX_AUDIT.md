@@ -67,3 +67,25 @@ The site remains a single page. No separate case-study pages were added. Existin
 3. Consider WOFF2 conversion/subsetting after the licensed asset question is resolved.
 
 **Release state:** Draft only. No merge or deployment performed.
+
+ 
+## 2026-12-19 — Approved UX overhaul implementation
+
+**Base:** `main@f797f2f446e01fd4870a57ab2e9bb9f980a258e0`  
+**Working branch:** `feat/portfolio-ux-overhaul`  
+**Approval:** User approved the complete scope; preserve current visual identity; preserve all seven projects; provide a downloadable CV; do not activate an email CTA until an address is confirmed.
+
+### Implemented in this branch
+- Replaced the mobile-hidden secondary navigation item with an accessible collapsible mobile navigation.
+- Consolidated Product Capabilities and How I Work into one Product Leadership section; all four capability cards and all four working principles are retained.
+- Updated the hero and contact areas with a downloadable CV link.
+- Added a branded SVG Open Graph / Twitter share image and corresponding metadata.
+- Added a CSS orbital visual fallback behind the Three.js canvas.
+- Added ticker pause-on-hover/focus behavior and reduced-motion handling for pointer decoration.
+- Preserved the existing color palette, typography, bilingual content, one-page architecture, project order and all seven case studies.
+- No email address was invented or added.
+
+### Validation scope
+- Static checks: seven project cards and seven case-study details; section IDs and internal links; duplicate IDs; script syntax; CSS brace balance; resume and social-image paths.
+- Browser screenshot review and manual assistive-technology testing must be recorded separately; static checks do not claim those tests.
+- IranSans redistribution licensing remains an outstanding release check.
