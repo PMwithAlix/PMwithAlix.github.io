@@ -1,453 +1,2014 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07090d">
-  <meta name="description" content="Ali Hosseini — bilingual portfolio of Technical Product Management, data intelligence, AI products and enterprise platforms.">
-  <title>Ali Hosseini — Technical Product Manager | Data & AI</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#F7FAFA">
+  <meta name="description" content="Ali Hosseini — Technical Product Manager | Data Intelligence, AI Systems & Enterprise Platforms. Bilingual portfolio aligned with executive hiring and product leadership standards.">
+  <title>Ali Hosseini — Technical Product Manager | Data &amp; AI</title>
   <link rel="canonical" href="https://pmwithalix.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ali Hosseini — Technical Product Manager | Data & AI">
+  <meta property="og:title" content="Ali Hosseini — Technical Product Manager | Data &amp; AI">
   <meta property="og:description" content="Technical product leadership across data intelligence, AI products and enterprise platforms.">
   <meta property="og:url" content="https://pmwithalix.github.io/">
-  <meta property="og:image" content="https://pmwithalix.github.io/assets/images/og-portfolio.svg">
-  <meta property="og:image:type" content="image/svg+xml">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://pmwithalix.github.io/assets/images/og-portfolio.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preload" href="./assets/fonts/IRANSansFaNum-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="./assets/fonts/IRANSansFaNum-Bold.ttf" as="font" type="font/ttf" crossorigin>
   <style>
-    :root{color-scheme:dark;--bg:#07090d;--panel:#10151d;--panel2:#151c26;--ink:#f2f4ef;--muted:#929ba7;--line:rgba(222,232,241,.13);--acid:#d5fb62;--cyan:#75e3d1;--violet:#a995ff;--mono:"DM Mono",monospace;--sans:"DM Sans",sans-serif;--display:Manrope,sans-serif;--max:1240px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
-    a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(var(--max),calc(100% - 64px));margin:auto}.mono,.eyebrow,.section-index,.meta,.project-label,.nav-status{font-family:var(--mono);text-transform:uppercase;letter-spacing:.11em}.eyebrow{font-size:10px;color:var(--acid);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:22px;height:1px;background:var(--acid)}.muted{color:var(--muted)}
-    .topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:20}.brand{font:800 17px var(--display);letter-spacing:-.08em}.brand span{color:var(--acid)}.nav{display:flex;align-items:center;gap:32px;font-size:12px;color:#aab2bd}.nav a{transition:color .2s}.nav a:hover{color:var(--acid)}.nav-cta{border:1px solid var(--line);padding:9px 14px;color:var(--ink)!important}.nav-cta:hover{border-color:var(--acid)}
-    .hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;position:relative;padding:70px 0 80px}.hero:after{content:"";position:absolute;width:60vw;height:60vw;max-width:850px;max-height:850px;right:-20vw;top:-18vw;background:radial-gradient(circle,rgba(117,227,209,.10),rgba(117,227,209,0) 66%);pointer-events:none}.hero-copy{position:relative;z-index:3;padding:30px 0}.hero-kicker{display:flex;gap:12px;align-items:center;color:var(--muted);font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.live-dot{width:7px;height:7px;border-radius:50%;background:var(--acid);box-shadow:0 0 15px var(--acid)}h1{font:800 clamp(64px,9vw,126px)/.91 var(--display);letter-spacing:-.095em;margin:34px 0 26px;max-width:760px}h1 .line2{display:block;color:transparent;-webkit-text-stroke:1px rgba(242,244,239,.68)}h1 .accent{color:var(--acid);-webkit-text-stroke:0}.hero-role{font:600 clamp(17px,2vw,22px) var(--display);letter-spacing:-.04em;margin:0 0 16px}.hero-intro{max-width:520px;color:#a4adb8;font-size:15px;line-height:1.9;margin:0}.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;gap:20px;padding:13px 17px;border:1px solid var(--line);font-size:11px;font-weight:700;letter-spacing:.04em;transition:transform .25s,border-color .25s,background .25s}.button.primary{background:var(--acid);color:#11160a;border-color:var(--acid)}.button:hover{transform:translateY(-3px);border-color:var(--acid)}.button .arrow{font-size:16px}
-    .hero-art{height:570px;position:relative;z-index:2;isolation:isolate}.hero-art:before{content:"";position:absolute;inset:12% 4%;background:radial-gradient(ellipse,rgba(213,251,98,.07),transparent 63%);filter:blur(16px)}#orbital{width:100%;height:100%;display:block;position:relative;z-index:1}.art-caption{position:absolute;bottom:32px;left:8%;right:8%;display:flex;justify-content:space-between;color:#76808d;font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;z-index:2}.art-coordinate{position:absolute;top:11%;right:5%;font:9px var(--mono);color:#7b8592;line-height:1.8;text-align:right;z-index:2}
-    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:#0b0f14}.ticker-track{display:flex;width:max-content;animation:marquee 36s linear infinite;padding:15px 0;gap:34px;color:#818b97;font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase}.ticker-track b{color:var(--acid);font-weight:400}@keyframes marquee{to{transform:translateX(-50%)}}
-    .section{padding:112px 0;border-bottom:1px solid var(--line);position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.section-index{color:var(--acid);font-size:10px}.section-title{font:700 clamp(38px,5vw,64px)/1.02 var(--display);letter-spacing:-.075em;margin:15px 0 0}.section-title em{font-style:normal;color:#79838f}.section-desc{max-width:380px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
-    .work-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:#9da7b3;padding:8px 13px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.07em;cursor:pointer;transition:.2s}.filter:hover,.filter.active{color:var(--acid);border-color:rgba(213,251,98,.6);background:rgba(213,251,98,.06)}.work-count{font:10px var(--mono);color:#818b97}
-    .project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}.project{--glow:rgba(213,251,98,.12);min-height:355px;grid-column:span 6;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#141b24,#0c1118 72%);padding:25px;display:flex;flex-direction:column;isolation:isolate;transform-style:preserve-3d;transition:border-color .3s,transform .3s,box-shadow .3s}.project:nth-child(1),.project:nth-child(4){grid-column:span 7}.project:nth-child(2),.project:nth-child(3){grid-column:span 5}.project:hover{border-color:rgba(213,251,98,.42);box-shadow:0 24px 70px rgba(0,0,0,.24),inset 0 0 80px var(--glow)}.project[hidden]{display:none}.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,80%) var(--my,10%),var(--glow),transparent 42%);opacity:.8;z-index:-1;pointer-events:none}.project-top{display:flex;justify-content:space-between;gap:14px;align-items:center;position:relative;z-index:2}.project-label{font-size:9px;color:var(--acid)}.project-state{font:9px var(--mono);color:#8c96a3;border:1px solid var(--line);padding:5px 8px}.project-art{height:150px;position:relative;margin:18px -2px 20px;overflow:hidden;display:flex;align-items:center;justify-content:center}.project h3{font:700 clamp(24px,3vw,34px)/1.05 var(--display);letter-spacing:-.06em;margin:0 0 11px;position:relative;z-index:2}.project p{max-width:590px;color:#9ca6b2;font-size:12px;line-height:1.8;margin:0 0 22px;position:relative;z-index:2}.project-foot{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:15px;position:relative;z-index:2}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font:9px var(--mono);color:#b4bdc8;border:1px solid rgba(220,230,240,.12);padding:5px 7px;white-space:nowrap;line-height:1.35}.project-link{font:10px var(--mono);color:var(--acid);white-space:nowrap}.project-link:hover{text-decoration:underline;text-underline-offset:4px}
-    /* Bespoke CSS artwork for each case study */
-    .art-kavosh{background:radial-gradient(ellipse,rgba(117,227,209,.1),transparent 65%)}.data-plane{width:230px;height:125px;position:relative;transform:rotateX(58deg) rotateZ(-28deg);transform-style:preserve-3d}.data-plane i{position:absolute;width:100%;height:100%;border:1px solid rgba(117,227,209,.4);background:linear-gradient(135deg,rgba(117,227,209,.08),transparent);transform:translateZ(var(--z));box-shadow:0 0 20px rgba(117,227,209,.04)}.data-plane i:nth-child(1){--z:0px}.data-plane i:nth-child(2){--z:15px}.data-plane i:nth-child(3){--z:30px}.data-plane i:nth-child(4){--z:45px}.data-plane:after{content:"";position:absolute;inset:15px;background:repeating-linear-gradient(90deg,transparent 0 24px,rgba(117,227,209,.25) 25px 26px),repeating-linear-gradient(0deg,transparent 0 24px,rgba(117,227,209,.25) 25px 26px);transform:translateZ(54px)}
-    .art-agile{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.agile-bars{display:flex;align-items:end;gap:8px;height:105px;transform:skewY(-8deg)}.agile-bars i{display:block;width:17px;height:var(--h);border:1px solid rgba(169,149,255,.7);background:linear-gradient(0deg,rgba(169,149,255,.35),rgba(169,149,255,.02));box-shadow:0 0 18px rgba(169,149,255,.08)}.agile-axis{position:absolute;width:250px;height:1px;background:rgba(169,149,255,.5);transform:rotate(-8deg);bottom:33px}
-    .art-legal{background:radial-gradient(ellipse,rgba(255,166,112,.1),transparent 68%)}.legal-network{position:relative;width:230px;height:130px}.legal-network:before{content:"";position:absolute;inset:0;background:linear-gradient(28deg,transparent 49.6%,rgba(255,166,112,.35) 50%,transparent 50.4%),linear-gradient(150deg,transparent 49.6%,rgba(255,166,112,.3) 50%,transparent 50.4%),linear-gradient(90deg,transparent 49.6%,rgba(255,166,112,.25) 50%,transparent 50.4%)}.legal-network i{position:absolute;width:12px;height:12px;border:1px solid #ffb78d;background:#171b20;border-radius:50%;box-shadow:0 0 18px rgba(255,166,112,.3)}.legal-network i:nth-child(1){left:calc(50% - 6px);top:0}.legal-network i:nth-child(2){left:12px;top:57px}.legal-network i:nth-child(3){right:12px;top:57px}.legal-network i:nth-child(4){left:calc(50% - 6px);bottom:0}
+    @font-face {
+      font-family: "IRANSans";
+      src: url("./assets/fonts/IRANSansFaNum-Regular.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IRANSans";
+      src: url("./assets/fonts/IRANSansFaNum-Medium.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IRANSans";
+      src: url("./assets/fonts/IRANSansFaNum-Bold.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+    }
 
-    .art-semantic{background:radial-gradient(ellipse,rgba(117,227,209,.12),transparent 68%)}.semantic-rings{width:142px;height:142px;border:1px solid rgba(117,227,209,.55);border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:0 0 35px rgba(117,227,209,.08)}.semantic-rings i{position:absolute;border:1px solid rgba(117,227,209,.35);border-radius:50%;inset:18px}.semantic-rings i:nth-child(2){inset:37px}.semantic-rings i:nth-child(3){inset:57px}.semantic-rings b{width:9px;height:9px;background:var(--cyan);border-radius:50%;box-shadow:0 0 22px var(--cyan);position:absolute;top:17px;right:28px}
-    .art-askdb{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.askdb-visual{width:230px;height:115px;position:relative;display:flex;align-items:center;justify-content:center;gap:12px}.askdb-visual span,.askdb-visual b{font:10px var(--mono);letter-spacing:.12em;color:#d4caff;border:1px solid rgba(169,149,255,.55);padding:10px 12px;background:rgba(169,149,255,.08)}.askdb-visual b{color:var(--acid);border-color:rgba(213,251,98,.5)}.askdb-visual i{position:absolute;width:18px;height:1px;background:rgba(169,149,255,.6);left:calc(50% - 9px)}.askdb-visual i:nth-of-type(1){top:25px;transform:rotate(25deg)}.askdb-visual i:nth-of-type(2){top:50%;transform:rotate(0)}.askdb-visual i:nth-of-type(3){bottom:25px;transform:rotate(-25deg)}
-    .art-laboriq{background:radial-gradient(ellipse,rgba(213,251,98,.10),transparent 68%)}
-    .project-art.art-epl,.project-art.art-logistics{display:block;height:156px;margin:14px -25px 16px;background:#070b10}
-    .project-art.art-epl svg,.project-art.art-logistics svg{width:100%;height:100%;display:block}
-    .epl-doc{animation:epl-run 3.8s linear infinite}
-    .epl-doc.d2{animation-duration:5s;animation-delay:-1.6s}
-    .epl-doc.d3{animation-duration:4.4s;animation-delay:-2.4s}
-    @keyframes epl-run{from{transform:translate(0,0)}to{transform:translate(34px,-28px)}}
-    .truck-drift{animation:truck-drift 6.8s ease-in-out infinite alternate}
-    .truck-drift.alt{animation-duration:8.6s;animation-delay:-2.2s}
-    .truck-drift.far{animation-duration:10s;animation-delay:-4s}
-    @keyframes truck-drift{from{transform:translateX(-5px)}to{transform:translateX(10px)}}
-    .art-customs-assessment{background:radial-gradient(ellipse,rgba(169,149,255,.13),transparent 68%)}.assessment-doc{width:86px;height:112px;border:1px solid rgba(169,149,255,.65);background:linear-gradient(145deg,rgba(169,149,255,.12),rgba(169,149,255,.02));position:relative;padding:28px 14px;box-shadow:15px 10px 0 -7px rgba(169,149,255,.12),30px 20px 0 -14px rgba(169,149,255,.10)}.assessment-doc i{display:block;height:1px;background:rgba(210,201,255,.55);margin:0 0 11px}.assessment-doc b{position:absolute;right:-20px;bottom:8px;width:29px;height:29px;border:1px solid var(--acid);border-radius:50%;display:grid;place-items:center;color:var(--acid);font:14px var(--mono);background:#10151d}
-    .art-moneasy-wallet{background:radial-gradient(ellipse,rgba(169,149,255,.15),transparent 68%)}.wallet-card{width:142px;height:88px;border:1px solid rgba(169,149,255,.7);border-radius:12px;background:linear-gradient(135deg,rgba(169,149,255,.2),rgba(169,149,255,.04));position:relative;padding:15px;box-shadow:0 12px 35px rgba(0,0,0,.2)}.wallet-card i{display:block;width:24px;height:17px;border:1px solid rgba(213,251,98,.7);border-radius:4px}.wallet-card b{position:absolute;right:14px;top:15px;font:10px var(--mono);letter-spacing:.1em;color:var(--acid)}.wallet-card em{position:absolute;bottom:13px;left:15px;font:8px var(--mono);font-style:normal;letter-spacing:.18em;color:rgba(255,255,255,.7)}
-    .art-customs-seal{background:radial-gradient(ellipse,rgba(213,251,98,.10),transparent 68%)}.seal-radar{width:126px;height:126px;border:1px solid rgba(213,251,98,.55);border-radius:50%;position:relative;display:grid;place-items:center;background:repeating-radial-gradient(circle,transparent 0 19px,rgba(213,251,98,.12) 20px 21px)}.seal-radar:before{content:"";position:absolute;width:1px;height:100%;background:rgba(213,251,98,.2);transform:rotate(45deg)}.seal-radar i{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--acid);box-shadow:0 0 12px var(--acid)}.seal-radar i:nth-child(1){top:20px;left:37px}.seal-radar i:nth-child(2){right:17px;top:54px}.seal-radar i:nth-child(3){bottom:19px;left:53px}.seal-radar b{font:9px var(--mono);color:var(--acid);letter-spacing:.08em;background:#11170e;padding:5px 7px;border:1px solid rgba(213,251,98,.35)}
-.laboriq-radar{width:145px;height:145px;border:1px solid rgba(213,251,98,.45);border-radius:50%;position:relative;background:linear-gradient(90deg,transparent 49.5%,rgba(213,251,98,.2) 50%,transparent 50.5%),linear-gradient(0deg,transparent 49.5%,rgba(213,251,98,.2) 50%,transparent 50.5%)}.laboriq-radar:before,.laboriq-radar:after{content:"";position:absolute;inset:24px;border:1px solid rgba(213,251,98,.25);border-radius:50%}.laboriq-radar:after{inset:49px}.laboriq-radar i{position:absolute;width:7px;height:7px;background:var(--acid);border-radius:50%;box-shadow:0 0 14px var(--acid)}.laboriq-radar i:nth-child(1){top:22px;left:45px}.laboriq-radar i:nth-child(2){top:53px;right:19px}.laboriq-radar i:nth-child(3){bottom:25px;left:35px}.laboriq-radar i:nth-child(4){bottom:47px;right:43px}.laboriq-radar b{position:absolute;inset:30px 15px 25px 35px;border:1px solid rgba(213,251,98,.55);clip-path:polygon(25% 0,100% 35%,75% 100%,0 65%);background:rgba(213,251,98,.08)}
-    .other-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.other{min-height:115px;padding:17px;border:1px solid var(--line);background:#0d1219;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.other:hover{border-color:rgba(213,251,98,.5);transform:translateY(-3px)}.other strong{font:600 13px var(--display)}.other span{font:9px var(--mono);color:#828d99;text-transform:uppercase;letter-spacing:.08em}.note{font-size:11px;color:#75808c;margin-top:18px}
-    .approach-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.approach-intro{font:500 clamp(23px,3vw,35px)/1.35 var(--display);letter-spacing:-.05em;max-width:390px}.approach-intro em{color:var(--acid);font-style:normal}.principles{border-top:1px solid var(--line)}.principle{display:grid;grid-template-columns:50px 1fr;gap:20px;padding:23px 0;border-bottom:1px solid var(--line)}.principle-num{font:10px var(--mono);color:var(--acid);padding-top:5px}.principle h3{font:600 17px var(--display);margin:0 0 5px}.principle p{font-size:12px;color:var(--muted);margin:0;max-width:540px}
-    .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about h2{font:700 clamp(44px,6vw,76px)/.98 var(--display);letter-spacing:-.08em;margin:20px 0}.about h2 span{color:var(--acid)}.about-copy{padding-top:30px;color:#a1abb7;font-size:14px;line-height:1.95}.about-copy p{margin:0 0 20px}.experience-line{display:flex;gap:20px;border-top:1px solid var(--line);padding:17px 0;margin-top:28px}.experience-line time{font:10px var(--mono);color:var(--acid);min-width:100px}.experience-line strong{display:block;color:var(--ink);font:600 14px var(--display)}.experience-line small{color:var(--muted);font-size:11px}
-    .contact{padding:110px 0 70px;position:relative;overflow:hidden}.contact:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;border:1px solid rgba(213,251,98,.13);right:-180px;top:0;box-shadow:0 0 0 55px rgba(213,251,98,.018),0 0 0 110px rgba(213,251,98,.014)}.contact h2{font:800 clamp(58px,10vw,128px)/.9 var(--display);letter-spacing:-.09em;margin:24px 0 32px;position:relative}.contact h2 span{color:var(--acid)}.contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:25px;position:relative}.contact-bottom p{max-width:350px;color:var(--muted);font-size:13px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.footer{border-top:1px solid var(--line);padding:22px 0 30px;color:#78838f;font:9px var(--mono);text-transform:uppercase;letter-spacing:.1em;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer a:hover{color:var(--acid)}
-    .scroll-progress{position:fixed;top:0;left:0;height:2px;background:var(--acid);width:0;z-index:100;box-shadow:0 0 12px var(--acid)}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.cursor-glow{position:fixed;pointer-events:none;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(213,251,98,.045),transparent 68%);transform:translate(-50%,-50%);z-index:1;mix-blend-mode:screen}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding:75px 0 30px}.hero-copy{padding:20px 0 0}.hero-art{height:440px;margin-top:-10px}.hero:after{right:-40vw;top:0}.section{padding:82px 0}.section-head{align-items:start;flex-direction:column;gap:18px}.project:nth-child(n){grid-column:span 6}.approach-layout{grid-template-columns:1fr;gap:35px}.about{gap:35px}.other-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:600px){.project-art.art-epl,.project-art.art-logistics{height:128px;margin:12px -20px 14px}.shell{width:calc(100% - 34px)}.topbar{height:66px}.nav{gap:14px;font-size:10px}.nav a:nth-child(2){display:none}.nav-cta{padding:7px 9px}.hero{padding-top:55px}h1{font-size:clamp(59px,16vw,88px);margin:27px 0 20px}.hero-art{height:340px;margin:0 -25px}.art-caption{bottom:15px;font-size:8px}.section{padding:68px 0}.section-title{font-size:42px}.work-tools{align-items:start;flex-direction:column}.project-grid{display:block}.project{min-height:340px;margin-bottom:12px;padding:20px}.project-art{height:125px}.project h3{font-size:27px}.project-foot{align-items:start;flex-direction:column}.other-grid{grid-template-columns:1fr 1fr}.other{min-height:108px;padding:13px}.about{grid-template-columns:1fr;gap:5px}.about-copy{padding-top:0}.contact{padding:80px 0 50px}.contact h2{font-size:clamp(58px,15vw,88px)}.contact-bottom{align-items:start;flex-direction:column}.footer{font-size:8px}.cursor-glow{display:none}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-  @media(max-width:760px){.case-study-invite .shell{grid-template-columns:1fr!important}}
+    /* Unified Design System — Matched to CV Brand Palette (#123f49 / #0b8b83) */
+    :root,
+    html[data-theme="light"] {
+      color-scheme: light;
+      --bg: #F7FAFA;
+      --surface-1: #FFFFFF;
+      --surface-2: #F0F5F5;
+      --surface-3: #E4EEEE;
+      --border: #DCE5E7;
+      --border-strong: #B8CBCE;
+      --text-primary: #172B35;
+      --text-secondary: #435A63;
+      --text-tertiary: #60717A;
+      --brand: #123F49;
+      --brand-hover: #1D5961;
+      --accent: #0B8B83;
+      --accent-soft: rgba(11, 139, 131, 0.09);
+      --accent-border: rgba(11, 139, 131, 0.28);
+      --accent-text: #086963;
+      --emerald: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.10);
+      --emerald-text: #047857;
+      --amber: #D97706;
+      --amber-soft: rgba(217, 119, 6, 0.10);
+      --amber-text: #B45309;
+      --header-bg: rgba(247, 250, 250, 0.88);
+      --shadow-sm: 0 1px 2px rgba(18, 63, 73, 0.04);
+      --shadow-md: 0 8px 24px rgba(18, 63, 73, 0.07);
+      --shadow-lg: 0 20px 50px rgba(18, 63, 73, 0.14);
+      --callout-text: #123F49;
+      --backdrop: rgba(18, 63, 73, 0.45);
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0D1619;
+      --surface-1: #122024;
+      --surface-2: #182A30;
+      --surface-3: #1F353C;
+      --border: rgba(168, 227, 220, 0.11);
+      --border-strong: rgba(168, 227, 220, 0.22);
+      --text-primary: #F0F7F7;
+      --text-secondary: #B4CACD;
+      --text-tertiary: #7E9A9E;
+      --brand: #A8E3DC;
+      --brand-hover: #C8EFEA;
+      --accent: #2DD4BF;
+      --accent-soft: rgba(45, 212, 191, 0.11);
+      --accent-border: rgba(45, 212, 191, 0.30);
+      --accent-text: #7BE8DA;
+      --emerald: #10B981;
+      --emerald-soft: rgba(16, 185, 129, 0.13);
+      --emerald-text: #6EE7B7;
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.13);
+      --amber-text: #FCD34D;
+      --header-bg: rgba(13, 22, 25, 0.86);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.32);
+      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+      --callout-text: #E2F5F3;
+      --backdrop: rgba(6, 11, 13, 0.72);
+    }
+
+    :root {
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-fa: "IRANSans", "IRANSansX", Tahoma, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      --radius-sm: 7px;
+      --radius-md: 11px;
+      --radius-lg: 16px;
+      --max-w: 1140px;
+      --header-h: 66px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Reset & Base */
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 24px);
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.22s ease, color 0.22s ease;
+    }
+    html[lang="fa"] body {
+      font-family: var(--font-fa);
+      direction: rtl;
+      line-height: 1.9;
+    }
+    html[lang="fa"] h1,
+    html[lang="fa"] h2,
+    html[lang="fa"] h3,
+    html[lang="fa"] h4,
+    html[lang="fa"] .btn,
+    html[lang="fa"] .filter-btn,
+    html[lang="fa"] .badge,
+    html[lang="fa"] .kpi-label,
+    html[lang="fa"] .nav-link,
+    html[lang="fa"] .section-eyebrow,
+    html[lang="fa"] .hero-meta-title {
+      font-family: var(--font-fa);
+      letter-spacing: 0 !important;
+    }
+
+    .lang-fa { display: none; }
+    html[lang="fa"] .lang-en { display: none !important; }
+    html[lang="fa"] .lang-fa { display: inline; }
+    .lang-fa-block { display: none; }
+    html[lang="fa"] .lang-en-block { display: none !important; }
+    html[lang="fa"] .lang-fa-block { display: block; }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; }
+
+    /* Accessibility: Skip Link & Focus */
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      inset-inline-start: 12px;
+      z-index: 300;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--brand);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 600;
+      transform: translateY(-200%);
+      transition: transform 0.15s ease;
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    :where(a, button, [tabindex]):focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: min(var(--max-w), calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    /* Sticky Global Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--header-h);
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      color: var(--text-primary);
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      background: var(--brand);
+      color: var(--bg);
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .nav-link {
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+    .nav-link:hover {
+      color: var(--text-primary);
+      background: var(--surface-2);
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .icon-btn,
+    .lang-btn {
+      height: 34px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-1);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+    .lang-btn { font-family: var(--font-mono); min-width: 40px; }
+    .icon-btn { width: 34px; padding: 0; }
+    .icon-btn:hover,
+    .lang-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+      background: var(--surface-2);
+    }
+    .icon-btn svg { width: 16px; height: 16px; }
+    html[data-theme="light"] .icon-sun { display: none; }
+    html[data-theme="dark"] .icon-moon { display: none; }
+
+    .menu-toggle {
+      display: none;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-1);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      align-items: center;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: var(--bg);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-primary:hover {
+      background: var(--brand-hover);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+    .btn-secondary {
+      background: var(--surface-1);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-2);
+      border-color: var(--accent);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-secondary);
+      padding-inline: 10px;
+      font-weight: 500;
+    }
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      background: var(--surface-2);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 76px 0 60px;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(900px 360px at 85% -10%, var(--accent-soft), transparent 65%),
+        radial-gradient(700px 300px at 10% 0%, var(--accent-soft), transparent 60%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 44px;
+      align-items: end;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 3px var(--emerald-soft);
+    }
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(34px, 4.8vw, 54px);
+      line-height: 1.09;
+      letter-spacing: -0.035em;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    html[lang="fa"] .hero h1 {
+      font-size: clamp(30px, 4.2vw, 46px);
+      line-height: 1.38;
+    }
+    .hero-subtitle {
+      margin: 0 0 28px;
+      max-width: 640px;
+      font-size: 16.5px;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+    html[lang="fa"] .hero-subtitle {
+      font-size: 15.5px;
+      line-height: 1.95;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-meta-card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+    .hero-meta-title {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-text);
+      margin: 0 0 14px;
+      font-weight: 600;
+    }
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .meta-row:first-of-type { border-top: 0; padding-top: 0; }
+    .meta-row span { color: var(--text-tertiary); }
+    .meta-row strong { color: var(--text-primary); font-weight: 600; text-align: end; }
+
+    /* KPI Proof Strip */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 44px;
+    }
+    .kpi-card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-value {
+      font-size: clamp(24px, 2.8vw, 31px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--brand);
+      line-height: 1.2;
+      margin-bottom: 5px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-label {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Sections */
+    .section {
+      padding: 74px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-text);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .section-title {
+      margin: 0;
+      font-size: clamp(26px, 3.3vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+    html[lang="fa"] .section-title { line-height: 1.4; }
+    .section-desc {
+      margin: 8px 0 0;
+      max-width: 620px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    /* Filters */
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-1);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+      background: var(--surface-2);
+    }
+    .filter-btn.active {
+      background: var(--brand);
+      color: var(--bg);
+      border-color: var(--brand);
+    }
+    .work-count {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-tertiary);
+    }
+
+    /* Project Cards Grid */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .project-card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s var(--ease);
+    }
+    .project-card:hover {
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+    .project-card[hidden] { display: none; }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .badge.live {
+      color: var(--emerald-text);
+      background: var(--emerald-soft);
+      border-color: rgba(16, 185, 129, 0.28);
+    }
+    .badge.dev {
+      color: var(--amber-text);
+      background: var(--amber-soft);
+      border-color: rgba(245, 158, 11, 0.28);
+    }
+    .card-org {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-tertiary);
+      white-space: nowrap;
+    }
+    .project-card h3 {
+      margin: 0;
+      font-size: 19.5px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .project-card .card-summary {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .card-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 2px;
+    }
+    .metric-chip {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      font-size: 11.5px;
+      color: var(--text-tertiary);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 5px;
+    }
+    .open-drawer-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: 0;
+      padding: 6px 0;
+      color: var(--brand);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.15s ease;
+    }
+    .open-drawer-btn:hover { color: var(--accent); }
+
+    .evidence-note {
+      margin-top: 20px;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-inline-start: 3px solid var(--accent);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Capabilities & Principles */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+    .cap-card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .cap-card h3 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brand);
+    }
+    .cap-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.68;
+    }
+    .principles-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .principle-item {
+      display: flex;
+      gap: 14px;
+      padding: 18px 20px;
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+    .principle-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent-text);
+      font-weight: 600;
+      padding-top: 2px;
+      flex-shrink: 0;
+    }
+    .principle-item h4 {
+      margin: 0 0 4px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .principle-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    /* Compact Secondary Grids */
+    .compact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .compact-grid.two-col {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .compact-card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .compact-card strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+    .compact-card span {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    /* About & Timeline */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .about-copy p {
+      margin: 0 0 16px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+    .edu-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .timeline {
+      border-top: 1px solid var(--border);
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent-text);
+      padding-top: 3px;
+    }
+    .timeline-item h3 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .timeline-item p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Contact & Footer */
+    .contact-section {
+      padding: 74px 0 60px;
+    }
+    .contact-box {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-md);
+    }
+    .contact-box h2 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+    }
+    .contact-box p {
+      margin: 0 0 12px;
+      max-width: 520px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+    .contact-direct {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+    .contact-direct a:hover { color: var(--accent-text); }
+    .contact-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--text-tertiary);
+    }
+    .site-footer a:hover { color: var(--text-primary); }
+
+    /* Case Study Side Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: var(--backdrop);
+      backdrop-filter: blur(4px);
+      display: flex;
+      justify-content: flex-end;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .drawer-panel {
+      width: min(640px, 100vw);
+      height: 100%;
+      background: var(--surface-1);
+      border-inline-start: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.28s var(--ease);
+    }
+    html[dir="rtl"] .drawer-panel {
+      transform: translateX(-100%);
+    }
+    .drawer-backdrop.is-open .drawer-panel {
+      transform: translateX(0);
+    }
+    .drawer-header {
+      padding: 22px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+    .drawer-title {
+      margin: 8px 0 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .drawer-close {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .drawer-close:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+    .drawer-body {
+      padding: 24px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .drawer-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .drawer-section {
+      margin-bottom: 22px;
+    }
+    .drawer-section h4 {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-text);
+      font-weight: 600;
+    }
+    html[lang="fa"] .drawer-section h4 {
+      font-family: var(--font-fa);
+      letter-spacing: 0;
+      font-size: 13.5px;
+    }
+    .drawer-section p {
+      margin: 0 0 10px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+      line-height: 1.75;
+    }
+    .drawer-section ul {
+      margin: 0;
+      padding-inline-start: 18px;
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+    .drawer-section li { margin-bottom: 7px; }
+    .drawer-callout {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--callout-text);
+      font-size: 13.5px;
+      line-height: 1.7;
+      margin-top: 12px;
+    }
+    .drawer-footer {
+      padding: 16px 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .about-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+    @media (max-width: 760px) {
+      .container { width: calc(100% - 32px); }
+      .menu-toggle { display: inline-flex; }
+      .nav-desktop {
+        display: none;
+        position: absolute;
+        top: var(--header-h);
+        inset-inline: 16px;
+        background: var(--surface-1);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        padding: 10px;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: var(--shadow-lg);
+      }
+      .nav-desktop.is-open { display: flex; }
+      .nav-link { padding: 10px 12px; }
+      .project-grid { grid-template-columns: 1fr; }
+      .principles-list { grid-template-columns: 1fr; }
+      .compact-grid, .compact-grid.two-col { grid-template-columns: 1fr; }
+      .hero { padding: 52px 0 44px; }
+      .section { padding: 54px 0; }
+      .contact-box { padding: 28px 22px; }
+    }
+    @media (max-width: 520px) {
+      .kpi-strip { grid-template-columns: 1fr; }
+      .cap-grid { grid-template-columns: 1fr; }
+      .timeline-item { grid-template-columns: 1fr; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
-
-<style>
-@font-face{font-family:"IRANSans";src:url("./assets/fonts/IRANSansFaNum-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:"IRANSans";src:url("./assets/fonts/IRANSansFaNum-Medium.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
-@font-face{font-family:"IRANSans";src:url("./assets/fonts/IRANSansFaNum-Bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
-:root{--max:1180px}
-.skip-link{position:fixed;top:10px;left:10px;z-index:200;transform:translateY(-160%);padding:10px 14px;background:var(--acid);color:#10150a;font-weight:700}
-.skip-link:focus{transform:translateY(0)}
-.topbar{position:sticky;top:0;background:rgba(7,9,13,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-html{scroll-padding-top:104px}
-html:not(.js) .reveal{opacity:1;transform:none}
-:where(a,button,summary,[tabindex]):focus-visible{outline:2px solid var(--acid);outline-offset:4px}
-.audience-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;position:relative;z-index:3}
-.audience-paths a{display:flex;flex-direction:column;gap:6px;min-height:82px;padding:12px;border:1px solid var(--line);background:rgba(16,21,29,.72);transition:border-color .2s,transform .2s}
-.audience-paths a:hover{border-color:rgba(213,251,98,.6);transform:translateY(-2px)}
-.audience-paths b{font:600 12px var(--display);color:var(--ink)}
-.audience-paths a>span{font-size:10px;color:var(--muted)}
-html[lang="fa"] .audience-paths{text-align:right;direction:rtl}
-html[lang="fa"] .audience-paths b,html[lang="fa"] .audience-paths a>span{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif}
-html[lang="fa"] body{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif}
-html[lang="fa"] h1,html[lang="fa"] h2,html[lang="fa"] h3,html[lang="fa"] h4,html[lang="fa"] .section-title,html[lang="fa"] .hero-role,html[lang="fa"] .approach-intro,html[lang="fa"] .brand,html[lang="fa"] .capability b,html[lang="fa"] .experience-item h3{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif}
-html[lang="fa"] button,html[lang="fa"] summary,html[lang="fa"] .project-details,html[lang="fa"] .capability,html[lang="fa"] .about-copy,html[lang="fa"] .section-desc,html[lang="fa"] .hero-intro,html[lang="fa"] .contact-bottom p{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif}
-html[lang="fa"] .section-index,html[lang="fa"] .project-label,html[lang="fa"] .project-state,html[lang="fa"] .tag{font-family:"DM Mono","IRANSans","IRANSansX",Tahoma,sans-serif}
-.project-details summary{min-height:36px}
-.project-details summary:focus-visible{outline-offset:5px}
-.project{scroll-margin-top:110px}
-.section{scroll-margin-top:100px}
-.case-detail{overflow-wrap:anywhere}
-@media(max-width:900px){.audience-paths{grid-template-columns:repeat(3,minmax(0,1fr))}.audience-paths a{min-height:94px}}
-@media(max-width:600px){.audience-paths{grid-template-columns:1fr;gap:6px;margin-top:16px}.audience-paths a{min-height:0;padding:10px 12px;display:grid;grid-template-columns:1fr auto;align-items:center}.audience-paths a>span{text-align:end}.topbar{z-index:50}.nav{gap:8px;font-size:9px}.nav a:nth-child(2){display:none}.nav-cta{padding:7px 8px}.lang-switch{padding:7px 8px}.hero{padding-bottom:22px}}
-</style>
-
-<style>
-:root{--max:1180px}
-.lang-fa{display:none}
-html[lang="fa"] .lang-en{display:none!important}
-html[lang="fa"] .lang-fa{display:initial}
-html[lang="fa"] body,html[lang="fa"] button,html[lang="fa"] input,html[lang="fa"] textarea{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif}
-html[lang="fa"] .section-title,html[lang="fa"] h1,html[lang="fa"] h2,html[lang="fa"] h3{letter-spacing:0}
-html[lang="fa"] .eyebrow,html[lang="fa"] .section-index,html[lang="fa"] .project-label,html[lang="fa"] .project-state,html[lang="fa"] .tag,html[lang="fa"] .meta{letter-spacing:0}
-html[lang="fa"] body{direction:rtl}
-html[lang="fa"] .topbar,html[lang="fa"] .nav,html[lang="fa"] .hero-actions,html[lang="fa"] .section-head,html[lang="fa"] .project-top,html[lang="fa"] .project-foot,html[lang="fa"] .contact-bottom,html[lang="fa"] .footer{direction:rtl}
-html[lang="fa"] .skip-link{left:auto;right:10px}
-html[lang="fa"] .hero-copy,html[lang="fa"] .section-head,html[lang="fa"] .project,html[lang="fa"] .about-copy,html[lang="fa"] .principle,html[lang="fa"] .case-detail{text-align:right}
-.lang-switch{border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 11px;font:10px var(--mono);cursor:pointer}
-.lang-switch:hover{border-color:var(--acid);color:var(--acid)}
-.hero{min-height:590px}
-.hero h1{max-width:820px}
-.hero-intro{max-width:680px}
-.proof-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
-.proof{background:#0b1017;padding:22px}
-.proof strong{display:block;font:700 clamp(25px,3vw,38px) var(--display);color:var(--acid);letter-spacing:-.06em}
-.proof span{font-size:11px;color:var(--muted)}
-.capability-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.capability{border:1px solid var(--line);background:#0d1219;padding:20px;min-height:150px}
-.capability b{display:block;font:600 16px var(--display);margin-bottom:10px}
-.capability p{font-size:12px;color:var(--muted);margin:0;line-height:1.8}
-.project-grid{gap:16px}
-.project{grid-column:span 6!important;min-height:0;padding:24px}
-.project-art{height:94px;margin:12px 0}
-.project h3{font-size:27px}
-.project p{min-height:62px}
-.project-details{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
-.project-details summary{cursor:pointer;list-style:none;color:var(--acid);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
-.project-details summary::-webkit-details-marker{display:none}
-.project-details summary:after{content:"＋";font-size:17px}
-.project-details[open] summary:after{content:"−"}
-.case-detail{padding-top:17px;color:#aab3be;font-size:12px;line-height:1.85}
-.case-detail h4{font:600 13px var(--display);color:var(--ink);margin:18px 0 5px}
-.case-detail p{min-height:0;max-width:none;margin:0 0 9px}
-.case-detail ul{padding-inline-start:19px;margin:6px 0 12px}
-.case-detail li{margin:4px 0}
-.case-metrics{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.case-metrics span{border:1px solid var(--line);padding:6px 8px;font:9px var(--mono);color:var(--cyan)}
-.case-note{border-left:2px solid var(--acid);padding:10px 13px;background:rgba(213,251,98,.045);margin-top:13px}
-html[lang="fa"] .case-note{border-left:0;border-right:2px solid var(--acid)}
-.project[hidden]{display:none}
-.filter{border-radius:2px}
-.experience-list{border-top:1px solid var(--line)}
-.experience-item{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.experience-item time{font:10px var(--mono);color:var(--acid)}
-.experience-item h3{font:600 17px var(--display);margin:0 0 4px}
-.experience-item p{font-size:12px;color:var(--muted);margin:0}
-.portfolio-note{font-size:11px;color:#77828f;margin-top:18px}
-@media(max-width:900px){.proof-strip{grid-template-columns:repeat(2,1fr)}.capability-grid{grid-template-columns:repeat(2,1fr)}.project:nth-child(n){grid-column:span 6!important}}
-@media(max-width:600px){.nav{gap:10px}.nav a:nth-child(2){display:none}.project:nth-child(n){grid-column:span 12!important}.proof-strip{grid-template-columns:repeat(2,1fr)}.capability-grid{grid-template-columns:1fr 1fr}.experience-item{grid-template-columns:1fr;gap:7px}.project{padding:19px}.project p{min-height:0}.hero{padding-top:50px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
-</style>
-<style>
-/* Persian typography corrections: prevent compressed line boxes and low-contrast outlined glyphs. */
-html[lang="fa"] .hero h1{
-  font-family:"IRANSans","IRANSansX",Tahoma,sans-serif!important;
-  font-size:clamp(46px,7vw,92px);
-  line-height:1.42;
-  letter-spacing:0;
-  font-weight:700;
-}
-html[lang="fa"] .hero h1 .line2{
-  color:var(--ink);
-  -webkit-text-stroke:0;
-}
-html[lang="fa"] .section-title,
-html[lang="fa"] .project h3{
-  line-height:1.4;
-  letter-spacing:0;
-}
-html[lang="fa"] .hero-role{line-height:1.8}
-html[lang="fa"] .hero-intro{line-height:2}
-</style>
-<style>
-/* Site-wide Persian typography and responsive composition */
-html[lang="fa"]{
-  font-synthesis:none;
-  text-rendering:optimizeLegibility;
-  font-kerning:normal;
-}
-html[lang="fa"] body,
-html[lang="fa"] button,
-html[lang="fa"] input,
-html[lang="fa"] textarea,
-html[lang="fa"] select,
-html[lang="fa"] summary{
-  font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;
-}
-html[lang="fa"] h1,
-html[lang="fa"] h2,
-html[lang="fa"] h3,
-html[lang="fa"] h4,
-html[lang="fa"] .section-title,
-html[lang="fa"] .hero-role,
-html[lang="fa"] .approach-intro,
-html[lang="fa"] .brand,
-html[lang="fa"] .capability b,
-html[lang="fa"] .experience-item h3,
-html[lang="fa"] .other strong{
-  font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;
-  letter-spacing:0;
-}
-html[lang="fa"] .hero h1{
-  font-size:clamp(54px,7vw,92px);
-  line-height:1.42;
-  font-weight:700;
-  letter-spacing:0;
-  margin-block:28px 24px;
-}
-html[lang="fa"] .hero h1 .line2{
-  color:var(--ink);
-  -webkit-text-stroke:0;
-}
-html[lang="fa"] .section-title{
-  font-size:clamp(34px,4.7vw,58px);
-  line-height:1.55;
-}
-html[lang="fa"] .project h3{font-size:clamp(22px,2.4vw,30px);line-height:1.5}
-html[lang="fa"] .about h2{font-size:clamp(40px,5.5vw,70px);line-height:1.48;letter-spacing:0}
-html[lang="fa"] .contact h2{font-size:clamp(44px,8vw,100px);line-height:1.48;letter-spacing:0}
-html[lang="fa"] .hero-role,
-html[lang="fa"] .hero-intro,
-html[lang="fa"] .section-desc,
-html[lang="fa"] .capability p,
-html[lang="fa"] .project p,
-html[lang="fa"] .case-detail,
-html[lang="fa"] .case-detail p,
-html[lang="fa"] .case-detail li,
-html[lang="fa"] .principle p,
-html[lang="fa"] .about-copy,
-html[lang="fa"] .experience-item p,
-html[lang="fa"] .contact-bottom p,
-html[lang="fa"] .proof span{
-  line-height:2;
-}
-html[lang="fa"] .approach-intro{line-height:1.8}
-html[lang="fa"] .project-details summary{
-  font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;
-  font-size:11px;
-  line-height:1.9;
-  letter-spacing:0;
-  text-transform:none;
-}
-html[lang="fa"] .case-detail h4,
-html[lang="fa"] .capability b,
-html[lang="fa"] .principle h3{line-height:1.8}
-html[lang="fa"] .case-metrics span{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;font-size:10px;line-height:1.8;letter-spacing:0}
-html[lang="fa"] .filter{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;font-size:11px;letter-spacing:0;text-transform:none;line-height:1.8}
-html[lang="fa"] .nav{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;letter-spacing:0;line-height:1.8}
-html[lang="fa"] .button{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;letter-spacing:0;line-height:1.8}
-html[lang="fa"] .portfolio-note{line-height:2}
-html[lang="fa"] .case-note{border-left:0;border-right:2px solid var(--acid);line-height:2}
-html[lang="fa"] .hero-copy,
-html[lang="fa"] .section-head,
-html[lang="fa"] .project,
-html[lang="fa"] .about-copy,
-html[lang="fa"] .principle,
-html[lang="fa"] .case-detail{text-align:right}
-.project:last-child:nth-child(odd){grid-column:span 12}
-.project:last-child:nth-child(odd)>*{max-width:760px;width:100%;margin-inline:auto}
-#experiments .other-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
-#enterprise-domains .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.art-pahoush{background:radial-gradient(ellipse,rgba(117,227,209,.13),transparent 68%)}
-.chat-flow{width:230px;height:110px;display:flex;align-items:center;justify-content:center;gap:12px;position:relative}
-.chat-flow i{display:block;width:40px;height:30px;border:1px solid rgba(117,227,209,.65);border-radius:12px 12px 12px 3px;background:rgba(117,227,209,.08);position:relative}
-.chat-flow i:nth-child(2){transform:translateY(-20px);border-color:rgba(169,149,255,.7);background:rgba(169,149,255,.1)}
-.chat-flow i:nth-child(3){transform:translateY(17px)}
-.chat-flow b{font:700 10px var(--mono);color:var(--acid);border:1px solid rgba(213,251,98,.5);border-radius:50%;width:35px;height:35px;display:grid;place-items:center}
-.art-timework{background:radial-gradient(ellipse,rgba(117,227,209,.13),transparent 68%)}
-.time-dial{width:94px;height:94px;border:1px solid rgba(117,227,209,.65);border-radius:50%;position:relative;display:grid;place-items:center;background:repeating-conic-gradient(from 0deg,rgba(117,227,209,.35) 0deg 1deg,transparent 1deg 30deg)}
-.time-dial:before{content:"";position:absolute;width:2px;height:28px;background:var(--cyan);top:18px;left:45px;transform-origin:bottom;transform:rotate(28deg)}
-.time-dial:after{content:"";position:absolute;width:25px;height:2px;background:var(--acid);top:45px;left:45px;transform-origin:left;transform:rotate(-18deg)}
-.time-dial i{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--acid);z-index:1}
-.time-dial b{position:absolute;bottom:-22px;font:9px var(--mono);color:var(--cyan);letter-spacing:.1em}
-@media(max-width:900px){
-  .project:last-child:nth-child(odd){grid-column:span 12}
-  .project:last-child:nth-child(odd)>*{max-width:760px;width:100%;margin-inline:auto}
-  #enterprise-domains .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:600px){
-  html[lang="fa"] .hero h1{font-size:clamp(42px,12vw,66px);line-height:1.5;margin-block:22px}
-  html[lang="fa"] .section-title{font-size:clamp(32px,9vw,42px);line-height:1.55}
-  html[lang="fa"] .about h2{font-size:clamp(40px,12vw,52px)}
-  html[lang="fa"] .contact h2{font-size:clamp(42px,12vw,62px)}
-  .project:last-child:nth-child(odd){grid-column:span 12}
-  #enterprise-domains .other-grid{grid-template-columns:1fr}
-  #experiments .other-grid{grid-template-columns:1fr 1fr}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
-  .reveal{opacity:1!important;transform:none!important}
-}
-/* Persian labels must not inherit the Latin monospace display face. */
-html[lang="fa"] .experience-item time .lang-fa,
-html[lang="fa"] .hero-kicker .lang-fa,
-html[lang="fa"] .section-index .lang-fa,
-html[lang="fa"] .project-label .lang-fa,
-html[lang="fa"] .project-state .lang-fa,
-html[lang="fa"] .project-link .lang-fa,
-html[lang="fa"] .ticker-track .lang-fa,
-html[lang="fa"] .other span .lang-fa,
-html[lang="fa"] .footer .lang-fa{
-  font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;
-  font-size:inherit;
-  font-weight:500;
-  letter-spacing:0;
-  text-transform:none;
-}
-html[lang="fa"] .hero-kicker .lang-fa,
-html[lang="fa"] .section-index .lang-fa,
-html[lang="fa"] .experience-item time .lang-fa{font-size:11px}
-html[lang="fa"] .ticker-track .lang-fa{font-size:12px}
-html[lang="fa"] .work-count{font-family:"IRANSans","IRANSansX",Tahoma,sans-serif;font-size:11px;letter-spacing:0}
-.hero-art:after{content:"";position:absolute;z-index:0;inset:19% 16%;border:1px solid rgba(117,227,209,.24);border-radius:50%;transform:rotate(-28deg) scaleY(.55);box-shadow:0 0 0 24px rgba(117,227,209,.025),0 0 0 48px rgba(213,251,98,.018);pointer-events:none}
-</style>
-<style>
-/* Portfolio UX overhaul — focused refinements layered on the existing visual system. */
-.menu-toggle{display:none;align-items:center;justify-content:center;min-height:40px;padding:8px 12px;border:1px solid var(--line);background:transparent;color:var(--ink);font:10px var(--mono);letter-spacing:.1em;cursor:pointer}
-.menu-toggle:hover,.menu-toggle:focus-visible{border-color:var(--acid);color:var(--acid)}
-.work-model{margin-top:68px;padding-top:54px;border-top:1px solid var(--line)}
-.work-model .section-title{font-size:clamp(30px,4vw,48px)}
-.work-model .section-head{margin-bottom:30px}
-.work-model .approach-layout{gap:54px}
-.hero-art:after{content:"";position:absolute;z-index:0;left:15%;top:10%;width:70%;aspect-ratio:1;border:1px solid rgba(117,227,209,.17);border-radius:50%;background:radial-gradient(circle,rgba(213,251,98,.045),transparent 58%);box-shadow:inset 0 0 0 28px rgba(117,227,209,.018),inset 0 0 0 58px rgba(169,149,255,.025),0 0 70px rgba(117,227,209,.04);pointer-events:none}
-#orbital{z-index:1}
-.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
-.resume-cta{border-color:rgba(213,251,98,.45)}
-.contact-cta[aria-disabled="true"]{opacity:.48;cursor:not-allowed;pointer-events:none;transform:none;border-style:dashed}
-.contact-links .button{white-space:nowrap}
-@media(max-width:760px){
-  .topbar{position:sticky;top:0;z-index:60}
-  .menu-toggle{display:inline-flex}
-  .nav{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;width:min(360px,calc(100vw - 34px));margin-left:auto;padding:12px;flex-direction:column;align-items:stretch;gap:4px;background:rgba(16,21,29,.98);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.38);backdrop-filter:blur(16px);font-size:12px}
-  .nav.is-open{display:flex}
-  .nav a{display:flex!important;align-items:center;min-height:42px;padding:10px 12px}
-  .nav .nav-cta{justify-content:center}
-  .nav .lang-switch{align-self:flex-start;margin:5px 0 0}
-  .work-model{margin-top:48px;padding-top:38px}
-  .work-model .approach-layout{gap:28px}
-}
-@media(prefers-reduced-motion:reduce){
-  .hero-art:after{box-shadow:none}
-  .cursor-glow{display:none!important}
-}
-</style>
 </head>
 <body id="top">
-<a class="skip-link" href="#main-content"><span class="lang-en">Skip to content</span><span class="lang-fa">رفتن به محتوای اصلی</span></a>
-<div class="scroll-progress" id="progress" aria-hidden="true"></div><div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
-<div class="shell">
-<header class="topbar" id="site-header"><a class="brand" href="#top" aria-label="Ali Hosseini home">AH<span>®</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation"><span class="lang-en">MENU</span><span class="lang-fa">منو</span></button><nav class="nav" id="primary-navigation" aria-label="Primary navigation"><a href="#work"><span class="lang-en">SELECTED WORK</span><span class="lang-fa">پروژه‌ها</span></a><a href="#capabilities"><span class="lang-en">PRODUCT LEADERSHIP</span><span class="lang-fa">رهبری محصول</span></a><a href="#about"><span class="lang-en">ABOUT</span><span class="lang-fa">درباره من</span></a><a class="nav-cta" href="#contact"><span class="lang-en">CONTACT ↗</span><span class="lang-fa">ارتباط ↗</span></a><button class="lang-switch" id="languageToggle" type="button" aria-label="Switch language">FA / EN</button></nav></header>
-<main id="main-content">
-<section class="hero">
-<div class="hero-copy"><div class="hero-kicker"><span class="live-dot"></span><span class="lang-en">PRODUCT LEADERSHIP · DATA · AI</span><span class="lang-fa">مدیریت محصول · داده · هوش مصنوعی</span></div>
-<h1><span class="lang-en">Making<br><span class="line2">complexity</span><span class="accent"> useful.</span></span><span class="lang-fa">تبدیل<br><span class="line2">پیچیدگی</span><span class="accent"> به ارزش.</span></span></h1>
-<p class="hero-role"><span class="lang-en">Technical / Data & AI Product Manager</span><span class="lang-fa">مدیر محصول فنی، داده و هوش مصنوعی</span></p>
-<p class="hero-intro"><span class="lang-en">I shape products where business needs meet complex technology. My work spans product strategy, data platforms, AI-enabled systems and enterprise workflows—turning ambiguity into clear decisions, aligned teams and products people can use.</span><span class="lang-fa">در نقطه اتصال نیاز کسب‌وکار و فناوری‌های پیچیده، محصول را از مسئله تا اجرا هدایت می‌کنم. تجربه‌ام در استراتژی محصول، پلتفرم‌های داده، سامانه‌های هوشمند و فرایندهای سازمانی است؛ با تمرکز بر تبدیل ابهام به تصمیم روشن، هم‌راستایی تیم‌ها و محصولی قابل استفاده.</span></p>
-<div class="hero-actions"><a class="button primary" href="#work"><span class="lang-en">EXPLORE SELECTED WORK</span><span class="lang-fa">مشاهده پروژه‌ها</span><span class="arrow">↘</span></a><a class="button resume-cta" href="./assets/documents/Ali-Hosseini-CV.pdf" download><span class="lang-en">DOWNLOAD CV</span><span class="lang-fa">دریافت رزومه</span><span class="arrow">↓</span></a><span class="button contact-cta" aria-disabled="true" title="Email contact will be enabled when an address is provided."><span class="lang-en">PROFESSIONAL CONTACT</span><span class="lang-fa">تماس حرفه‌ای</span></span><a class="button" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a class="button" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
-<div class="proof-strip">
-<div class="proof"><strong>124K+</strong><span class="lang-en">Job listings structured in LaborIQ</span><span class="lang-fa">آگهی شغلی ساختاریافته در LaborIQ</span></div>
-<div class="proof"><strong>95</strong><span class="lang-en">Customs offices reached by digital wallet</span><span class="lang-fa">گمرک تحت پوشش کیف پول دیجیتال</span></div>
-<div class="proof"><strong>~50</strong><span class="lang-en">Users per internal product</span><span class="lang-fa">کاربر در هر محصول داخلی</span></div>
-<div class="proof"><strong>~20</strong><span class="lang-en">Core technical team in product scope</span><span class="lang-fa">عضو تیم فنی مستقیم در محدوده محصول</span></div>
-</div><div class="audience-paths" aria-label="Choose your path through the portfolio"><a href="#work"><b><span class="lang-en">Hiring teams</span><span class="lang-fa">مدیران استخدام</span></b><span><span class="lang-en">Projects, scope & evidence ↘</span><span class="lang-fa">پروژه‌ها، دامنه و شواهد ↘</span></span></a><a href="#capabilities"><b><span class="lang-en">Product & tech leaders</span><span class="lang-fa">مدیران محصول و فناوری</span></b><span><span class="lang-en">Capabilities & working model ↘</span><span class="lang-fa">توانمندی‌ها و شیوه کار ↘</span></span></a><a href="#contact"><b><span class="lang-en">Potential collaborators</span><span class="lang-fa">همکاران و شرکای بالقوه</span></b><span><span class="lang-en">Start a conversation ↘</span><span class="lang-fa">شروع گفتگو ↘</span></span></a></div></div>
-<div class="hero-art" id="heroVisual" aria-label="Abstract orbital data visualization"><canvas id="orbital" aria-hidden="true"></canvas><div class="art-coordinate">PRODUCT SYSTEMS<br>DATA / AI / DELIVERY<br>IRAN · GLOBAL</div><div class="art-caption"><span>STRATEGY × SYSTEMS</span><span>FROM AMBIGUITY TO OUTCOME</span></div></div>
-</section>
-<div class="ticker" aria-hidden="true"><div class="ticker-track"><span><span class="lang-en">PRODUCT STRATEGY</span><span class="lang-fa">استراتژی محصول</span> <b>✳</b></span><span><span class="lang-en">DATA INTELLIGENCE</span><span class="lang-fa">هوشمندی داده</span> <b>✳</b></span><span><span class="lang-en">AI PRODUCTS</span><span class="lang-fa">محصولات هوش مصنوعی</span> <b>✳</b></span><span><span class="lang-en">ENTERPRISE SYSTEMS</span><span class="lang-fa">سامانه‌های سازمانی</span> <b>✳</b></span><span><span class="lang-en">ZERO-TO-ONE</span><span class="lang-fa">از صفر تا یک</span> <b>✳</b></span><span><span class="lang-en">CROSS-FUNCTIONAL LEADERSHIP</span><span class="lang-fa">رهبری چندتخصصی</span> <b>✳</b></span><span><span class="lang-en">PRODUCT STRATEGY</span><span class="lang-fa">استراتژی محصول</span> <b>✳</b></span><span><span class="lang-en">DATA INTELLIGENCE</span><span class="lang-fa">هوشمندی داده</span> <b>✳</b></span><span><span class="lang-en">AI PRODUCTS</span><span class="lang-fa">محصولات هوش مصنوعی</span> <b>✳</b></span><span><span class="lang-en">ENTERPRISE SYSTEMS</span><span class="lang-fa">سامانه‌های سازمانی</span> <b>✳</b></span><span><span class="lang-en">ZERO-TO-ONE</span><span class="lang-fa">از صفر تا یک</span> <b>✳</b></span><span><span class="lang-en">CROSS-FUNCTIONAL LEADERSHIP</span><span class="lang-fa">رهبری چندتخصصی</span> <b>✳</b></span></div></div>
-<section class="section" id="work"><div class="section-head reveal"><div><div class="section-index">01 / <span class="lang-en">SELECTED WORK</span><span class="lang-fa">پروژه‌های منتخب</span></div><h2 class="section-title"><span class="lang-en">Products, platforms<br><em>and decisions.</em></span><span class="lang-fa">محصولات، پلتفرم‌ها<br><em>و تصمیم‌ها</em></span></h2></div><p class="section-desc"><span class="lang-en">Explore a focused selection of organizational products and independent builds. Open any project to see the problem, my role, key decisions, execution and evidence.</span><span class="lang-fa">مجموعه‌ای از محصولات سازمانی و پروژه‌های مستقل. برای مشاهده مسئله، نقش من، تصمیم‌های کلیدی، اجرا و شواهد هر پروژه، جزئیات آن را باز کنید.</span></p></div>
-<div class="work-tools"><div class="filters" id="project-filters" role="group" aria-label="Project filters"><button class="filter active" data-filter="all" aria-pressed="true"><span class="lang-en">ALL</span><span class="lang-fa">همه</span></button><button class="filter" data-filter="enterprise" aria-pressed="false"><span class="lang-en">ENTERPRISE</span><span class="lang-fa">سازمانی</span></button><button class="filter" data-filter="data" aria-pressed="false"><span class="lang-en">DATA & AI</span><span class="lang-fa">داده و هوش مصنوعی</span></button><button class="filter" data-filter="internal" aria-pressed="false"><span class="lang-en">INTERNAL TOOLS</span><span class="lang-fa">ابزارهای داخلی</span></button><button class="filter" data-filter="venture" aria-pressed="false"><span class="lang-en">VENTURES</span><span class="lang-fa">پروژه‌های مستقل</span></button></div><span class="work-count" id="workCount" role="status" aria-live="polite" aria-atomic="true">07 / PROJECTS SHOWN</span></div>
-<div class="project-grid">
-<article class="project reveal" data-category="data" style="--glow:rgba(117,227,209,.13)"><div class="project-top"><span class="project-label">01 / <span class="lang-en">ENTERPRISE DATA</span><span class="lang-fa">داده سازمانی</span></span><span class="project-state"><span class="lang-en">2023—PRESENT</span><span class="lang-fa">از ۲۰۲۳ تاکنون</span></span></div><div class="project-art art-kavosh" aria-hidden="true"><div class="data-plane"><i></i><i></i><i></i><i></i></div></div><h3>Kavosh — Data Intelligence</h3><p><span class="lang-en">Turning reactive, source-specific data work into a reusable enterprise data-intelligence platform.</span><span class="lang-fa">تبدیل توسعه واکنشی و وابسته به منابع داده به یک پلتفرم عمومی و قابل‌گسترش هوشمندی داده سازمانی.</span></p><div class="project-foot"><div class="tags"><span class="tag">DATA PRODUCT</span><span class="tag">ROADMAP</span><span class="tag">ARCHITECTURE</span></div><span class="project-link">DAPA GROUP</span></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><div class="case-metrics"><span><span class="lang-en">~20 CORE TECH TEAM</span><span class="lang-fa">حدود ۲۰ نفر در تیم فنی</span></span><span><span class="lang-en">~70 BROADER ORG INFLUENCE</span><span class="lang-fa">دامنه اثرگذاری در سازمان: حدود ۷۰ نفر</span></span></div><h4><span class="lang-en">Problem & context</span><span class="lang-fa">مسئله و زمینه</span></h4><p><span class="lang-en">Delivery was largely reactive: backlog and roadmap were not sufficiently structured, and new data sources often required source-specific handling or hardcoded changes. The platform risked becoming harder to extend with every new dataset.</span><span class="lang-fa">توسعه عمدتاً واکنشی بود؛ بک‌لاگ و نقشه راه ساختار کافی نداشتند و ورود منابع جدید داده معمولاً به هندل اختصاصی یا تغییرات Hardcode نیاز پیدا می‌کرد. در نتیجه توسعه‌پذیری سیستم با هر منبع جدید دشوارتر می‌شد.</span></p><h4><span class="lang-en">My role</span><span class="lang-fa">نقش من</span></h4><p><span class="lang-en">Data Product Manager. I shaped product direction, benchmarked competing approaches, contributed to architecture decisions and coordinated with technical leads and experienced engineers.</span><span class="lang-fa">مدیر محصول داده؛ تعیین مسیر محصول، بررسی و مقایسه راهکارهای رقبا، مشارکت در تصمیم‌های معماری و هماهنگی با لیدهای فنی و مهندسان باتجربه.</span></p><h4><span class="lang-en">Key decisions & execution</span><span class="lang-fa">تصمیم‌های کلیدی و اجرا</span></h4><ul><li><span class="lang-en">Move from one-off source handling toward a general, reusable architecture.</span><span class="lang-fa">حرکت از پردازش اختصاصی هر منبع به سمت معماری عمومی و قابل استفاده مجدد.</span></li><li><span class="lang-en">Make a prioritized backlog and roadmap the shared delivery baseline.</span><span class="lang-fa">تبدیل بک‌لاگ اولویت‌بندی‌شده و نقشه راه به مبنای مشترک تحویل.</span></li><li><span class="lang-en">Translate architecture direction into product requirements and coordinated implementation.</span><span class="lang-fa">تبدیل جهت‌گیری معماری به نیازمندی محصول و پیشبرد هماهنگ پیاده‌سازی.</span></li></ul><h4><span class="lang-en">Outcome & evidence</span><span class="lang-fa">نتیجه و شواهد</span></h4><p><span class="lang-en">The roadmap and backlog became the operating baseline; the reusable architecture was implemented and used with new datasets. New data could be supported without a major redesign of the core service. Managers and the product operator accepted the direction.</span><span class="lang-fa">نقشه راه و بک‌لاگ مبنای کار تیم شدند؛ معماری عمومی پیاده‌سازی شد و برای داده‌های جدید به کار رفت. پشتیبانی از داده جدید بدون بازطراحی اساسی سرویس ممکن شد و مسیر انتخاب‌شده مورد پذیرش مدیران و بهره‌بردار قرار گرفت.</span></p><div class="case-note"><span class="lang-en">Product lesson: scalability is also a product and operating-model decision—not only a technical property.</span><span class="lang-fa">درس محصول: مقیاس‌پذیری فقط ویژگی فنی نیست؛ به مدل محصول و شیوه اداره توسعه نیز وابسته است.</span></div></div></details></article>
-<article class="project reveal" data-category="enterprise" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">02 / <span class="lang-en">FINTECH · B2G</span><span class="lang-fa">فناوری مالی · دولت</span></span><span class="project-state"><span class="lang-en">NATIONAL ROLLOUT</span><span class="lang-fa">استقرار سراسری</span></span></div><div class="project-art art-moneasy-wallet" aria-hidden="true"><div class="wallet-card"><i></i><b>MON</b><em>PAY</em></div></div><h3>MonEasy — Customs Digital Wallet</h3><p><span class="lang-en">Scaling digital payments for customs services across a nationwide public-sector network.</span><span class="lang-fa">گسترش پرداخت دیجیتال خدمات گمرکی در شبکه‌ای سراسری از واحدهای اجرایی.</span></p><div class="project-foot"><div class="tags"><span class="tag">FINTECH</span><span class="tag">B2G</span><span class="tag">PAYMENTS</span></div><span class="project-link">IAIS · 2021—2023</span></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><div class="case-metrics"><span><span class="lang-en">1 → 95 CUSTOMS OFFICES</span><span class="lang-fa">گسترش از ۱ به ۹۵ گمرک</span></span><span><span class="lang-en">1 → 3 PAYMENT SERVICES</span><span class="lang-fa">افزایش خدمات پرداخت از ۱ به ۳</span></span></div><h4><span class="lang-en">Problem & objective</span><span class="lang-fa">مسئله و هدف</span></h4><p><span class="lang-en">Fragmented and manual payment touchpoints created friction in customs operations. The product objective was to digitize payments for operational services and expand adoption across a nationwide network.</span><span class="lang-fa">نقاط دریافت وجه پراکنده و فرایندهای دستی در عملیات گمرکی اصطکاک ایجاد می‌کردند. هدف محصول، دیجیتالی‌کردن پرداخت خدمات عملیاتی و گسترش استفاده در شبکه سراسری گمرک بود.</span></p><h4><span class="lang-en">My role & execution</span><span class="lang-fa">نقش من و اجرا</span></h4><p><span class="lang-en">As Product Manager, I translated operational needs into product priorities and coordinated delivery with technical teams and stakeholders as the platform expanded to more offices and service types.</span><span class="lang-fa">به‌عنوان مدیر محصول، نیازهای عملیاتی را به اولویت‌های محصول تبدیل کردم و هم‌زمان با گسترش سامانه به واحدها و خدمات بیشتر، تحویل را با تیم فنی و ذی‌نفعان هماهنگ کردم.</span></p><h4><span class="lang-en">Outcome</span><span class="lang-fa">نتیجه</span></h4><p><span class="lang-en">The rollout expanded from one customs office to 95; supported payment service categories grew from one to three. Revenue impact is not included here because a verifiable public measurement has not been approved.</span><span class="lang-fa">دامنه استقرار از یک گمرک به ۹۵ گمرک رسید و دسته خدمات پرداخت از یک به سه افزایش یافت. اثر درآمدی در این روایت درج نشده است؛ زیرا رقم قابل استناد برای انتشار عمومی تأیید نشده است.</span></p></div></details></article>
-<article class="project reveal" data-category="internal" style="--glow:rgba(255,166,112,.12)"><div class="project-top"><span class="project-label">03 / <span class="lang-en">AI WORKPLACE INTELLIGENCE</span><span class="lang-fa">هوشمندی محیط کار با هوش مصنوعی</span></span><span class="project-state"><span class="lang-en">IN ORGANIZATIONAL USE</span><span class="lang-fa">در حال استفاده سازمانی</span></span></div><div class="project-art art-pahoush" aria-hidden="true"><div class="chat-flow"><i></i><i></i><i></i><b>AI</b></div></div><h3>Pahoush Bot</h3><p><span class="lang-en">Turning long-running group conversations into searchable context, summaries and follow-up intelligence.</span><span class="lang-fa">تبدیل گفتگوهای طولانی گروه‌ها به خلاصه، زمینه قابل جست‌وجو و اطلاعات پیگیری‌پذیر.</span></p><div class="project-foot"><div class="tags"><span class="tag">LLM</span><span class="tag">CONVERSATION ANALYTICS</span><span class="tag">AUTOMATION</span></div><span class="project-link"><span class="lang-en">INTERNAL PRODUCT</span><span class="lang-fa">محصول داخلی</span></span></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><div class="case-metrics"><span><span class="lang-en">~50 ORGANIZATIONAL USERS</span><span class="lang-fa">حدود ۵۰ کاربر سازمانی</span></span><span><span class="lang-en">12 INTERNAL GROUPS</span><span class="lang-fa">۱۲ گروه داخلی</span></span><span><span class="lang-en">SCHEDULED + ON-DEMAND</span><span class="lang-fa">زمان‌بندی‌شده و درخواستی</span></span></div><h4><span class="lang-en">Problem</span><span class="lang-fa">مسئله</span></h4><p><span class="lang-en">Important context, decisions and follow-ups are scattered across group conversations. Reviewing the full history manually is costly and makes it hard to recover what matters.</span><span class="lang-fa">اطلاعات مهم، تصمیم‌ها و پیگیری‌ها در گفتگوهای گروهی پراکنده‌اند. مرور دستی تاریخچه کامل زمان‌بر است و بازیابی نکات مهم را دشوار می‌کند.</span></p><h4><span class="lang-en">Product & current capabilities</span><span class="lang-fa">محصول و قابلیت‌های فعلی</span></h4><ul><li><span class="lang-en">Conversation summaries and key topics.</span><span class="lang-fa">خلاصه گفتگوها و موضوعات مهم.</span></li><li><span class="lang-en">Extraction of decisions and follow-up items.</span><span class="lang-fa">استخراج تصمیم‌ها و موارد نیازمند پیگیری.</span></li><li><span class="lang-en">Scheduled and on-demand reports; review of AI requests and responses.</span><span class="lang-fa">گزارش زمان‌بندی‌شده و درخواستی؛ ثبت و بررسی درخواست‌ها و پاسخ‌های هوش مصنوعی.</span></li></ul><h4><span class="lang-en">Adoption</span><span class="lang-fa">میزان استفاده</span></h4><p><span class="lang-en">Used by around 50 people across 12 organizational groups, with several additional external groups using it free of charge.</span><span class="lang-fa">حدود ۵۰ نفر در ۱۲ گروه سازمانی از آن استفاده می‌کنند و چند گروه خارج از سازمان نیز به‌صورت رایگان از آن بهره می‌برند.</span></p><div class="case-note"><span class="lang-en">Product lesson: AI creates value when it is embedded in an existing workflow and produces something people can act on.</span><span class="lang-fa">درس محصول: هوش مصنوعی زمانی ارزش می‌سازد که در جریان کاری واقعی قرار بگیرد و خروجی قابل اقدام تولید کند.</span></div></div></details></article>
-<article class="project reveal" data-category="internal" style="--glow:rgba(169,149,255,.13)"><div class="project-top"><span class="project-label">04 / <span class="lang-en">WORKFLOW AUTOMATION</span><span class="lang-fa">خودکارسازی جریان کار</span></span><span class="project-state"><span class="lang-en">2 TEAMS · IN USE</span><span class="lang-fa">در حال استفاده در ۲ تیم</span></span></div><div class="project-art art-timework" aria-hidden="true"><div class="time-dial"><i></i><b>08:00</b></div></div><h3>Bale Timework</h3><p><span class="lang-en">Structuring work sessions, monthly hours, leave and operational reminders for internal teams.</span><span class="lang-fa">سامان‌دهی جلسات کاری، ساعات موظفی، مرخصی و یادآوری‌های عملیاتی برای تیم‌های داخلی.</span></p><div class="project-foot"><div class="tags"><span class="tag">WORKFLOW DESIGN</span><span class="tag">TIME TRACKING</span><span class="tag">RELIABILITY</span></div><span class="project-link"><span class="lang-en">INTERNAL TOOL</span><span class="lang-fa">ابزار داخلی</span></span></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><div class="case-metrics"><span><span class="lang-en">~50 USERS</span><span class="lang-fa">حدود ۵۰ کاربر</span></span><span><span class="lang-en">2 TEAMS</span><span class="lang-fa">۲ تیم</span></span></div><h4><span class="lang-en">Problem & approach</span><span class="lang-fa">مسئله و رویکرد</span></h4><p><span class="lang-en">Work-session tracking and monthly working-hour administration involve recurring updates and follow-ups. The internal product organizes these activities in a shared workflow instead of fragmented manual handling.</span><span class="lang-fa">ثبت جلسات کاری و مدیریت ساعات ماهانه به پیگیری‌های تکراری نیاز دارد. این ابزار فعالیت‌ها را در یک جریان کاری مشترک سامان‌دهی می‌کند تا وابسته به پیگیری‌های دستی و پراکنده نباشند.</span></p><h4><span class="lang-en">Core workflows</span><span class="lang-fa">جریان‌های اصلی</span></h4><ul><li><span class="lang-en">Register and calculate work sessions and activity time.</span><span class="lang-fa">ثبت و محاسبه جلسات کاری و زمان فعالیت.</span></li><li><span class="lang-en">Track monthly required hours and leave.</span><span class="lang-fa">پیگیری ساعات موظفی ماهانه و مرخصی.</span></li><li><span class="lang-en">Remind users about open sessions and retry pending message delivery.</span><span class="lang-fa">یادآوری جلسات باز و تلاش مجدد برای ارسال پیام‌های معوق.</span></li></ul><h4><span class="lang-en">Adoption & evidence</span><span class="lang-fa">استفاده و شواهد</span></h4><p><span class="lang-en">In use by approximately 50 people across two teams. I do not claim quantified time savings because that impact has not been measured.</span><span class="lang-fa">حدود ۵۰ نفر در دو تیم از آن استفاده می‌کنند. چون میزان صرفه‌جویی زمانی اندازه‌گیری نشده، ادعای عددی درباره کاهش زمان ندارم.</span></p></div></details></article>
-<article class="project reveal" data-category="data" style="--glow:rgba(213,251,98,.12)"><div class="project-top"><span class="project-label">05 / <span class="lang-en">LABOR-MARKET INTELLIGENCE</span><span class="lang-fa">هوشمندی بازار کار</span></span><span class="project-state"><span class="lang-en">PUBLIC ACCESS</span><span class="lang-fa">دسترسی عمومی</span></span></div><div class="project-art art-laboriq" aria-hidden="true"><div class="laboriq-radar"><i></i><i></i><i></i><i></i><b></b></div></div><h3>LaborIQ</h3><p><span class="lang-en">Turning real job-market signals into salary, skills, employer and career insights.</span><span class="lang-fa">تبدیل داده واقعی آگهی‌های شغلی به بینش درباره حقوق، مهارت‌ها، کارفرمایان و مسیر شغلی.</span></p><div class="project-foot"><div class="tags"><span class="tag">MARKET INTELLIGENCE</span><span class="tag">DATA ANALYTICS</span><span class="tag">CAREER INSIGHT</span></div><a class="project-link" href="http://87.107.166.59:2222/" target="_blank" rel="noopener noreferrer"><span class="lang-en">VIEW LIVE PRODUCT ↗</span><span class="lang-fa">مشاهده محصول ↗</span></a></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><div class="case-metrics"><span><span class="lang-en">124K+ LISTINGS</span><span class="lang-fa">بیش از ۱۲۴ هزار آگهی</span></span><span><span class="lang-en">6 MONTHS</span><span class="lang-fa">طی ۶ ماه</span></span><span><span class="lang-en">1 SOURCE · JOBVISION</span><span class="lang-fa">یک منبع · جاب‌ویژن</span></span></div><h4><span class="lang-en">Problem & objective</span><span class="lang-fa">مسئله و هدف</span></h4><p><span class="lang-en">Career decisions are often made with incomplete or anecdotal information. I built LaborIQ to make Iranian labor-market signals more accessible for job seekers, career explorers and HR users.</span><span class="lang-fa">تصمیم‌های شغلی اغلب بر پایه اطلاعات ناقص یا تجربه‌های محدود گرفته می‌شوند. LaborIQ را برای دسترس‌پذیرکردن داده‌های بازار کار ایران برای جویندگان کار، افراد در حال انتخاب مسیر شغلی و کاربران منابع انسانی ساختم.</span></p><h4><span class="lang-en">Data foundation</span><span class="lang-fa">زیرساخت داده</span></h4><p><span class="lang-en">Collected and structured more than 124,000 job listings over six months from one source: JobVision. Fields include job title, employer, salary, skills, city and work arrangement.</span><span class="lang-fa">بیش از ۱۲۴ هزار آگهی طی شش ماه از یک منبع، جاب‌ویژن، جمع‌آوری و ساختاریافته شده‌اند. داده‌ها شامل عنوان شغلی، شرکت، حقوق، مهارت‌ها، شهر و نوع همکاری هستند.</span></p><h4><span class="lang-en">Product capabilities</span><span class="lang-fa">قابلیت‌های محصول</span></h4><ul><li><span class="lang-en">Salary distributions and benchmarking by role and location.</span><span class="lang-fa">توزیع و مقایسه حقوق بر اساس شغل و موقعیت جغرافیایی.</span></li><li><span class="lang-en">Demand signals for skills, languages and employers.</span><span class="lang-fa">تحلیل تقاضا برای مهارت‌ها، زبان‌ها و کارفرمایان.</span></li><li><span class="lang-en">Geographic and hiring trend analysis with advanced search and exports.</span><span class="lang-fa">تحلیل جغرافیایی و روند استخدام همراه با جست‌وجوی پیشرفته و خروجی داده.</span></li></ul><div class="case-note"><span class="lang-en">Coverage boundary: current analytics are based on JobVision only; this is not a census of the entire labor market.</span><span class="lang-fa">محدودیت پوشش: تحلیل فعلی فقط بر داده‌های جاب‌ویژن متکی است و نماینده تمام بازار کار نیست.</span></div></div></details></article>
-<article class="project reveal" data-category="internal" style="--glow:rgba(169,149,255,.15)"><div class="project-top"><span class="project-label">06 / <span class="lang-en">TEAM INTELLIGENCE</span><span class="lang-fa">هوشمندی تیم</span></span><span class="project-state"><span class="lang-en">2 TEAM LEADS</span><span class="lang-fa">استفاده توسط ۲ لید تیم</span></span></div><div class="project-art art-agile" aria-hidden="true"><div class="agile-bars"><i style="--h:25%"></i><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:76%"></i><i style="--h:90%"></i></div><div class="agile-axis"></div></div><h3>Smart Agile</h3><p><span class="lang-en">A Jira-focused team intelligence tool that turns activity signals into operational visibility for team leads.</span><span class="lang-fa">ابزار هوشمندی تیم مبتنی بر Jira که شاخص‌های فعالیت را به دید عملیاتی برای لیدهای تیم تبدیل می‌کند.</span></p><div class="project-foot"><div class="tags"><span class="tag">JIRA ANALYTICS</span><span class="tag">PRODUCT METRICS</span><span class="tag">AI-ASSISTED BUILD</span></div><span class="project-link">INTERNAL PRODUCT</span></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><div class="case-metrics"><span><span class="lang-en">2 TEAM LEADS USING IT</span><span class="lang-fa">استفاده توسط ۲ لید تیم</span></span><span><span class="lang-en">~4 HRS / LEAD / WEEK BEFORE</span><span class="lang-fa">حدود ۴ ساعت بررسی هفتگی برای هر لید، پیش از ابزار</span></span><span><span class="lang-en">~3 HRS / WEEK PERSONAL REVIEW BEFORE</span><span class="lang-fa">حدود ۳ ساعت بررسی دستی هفتگی، پیش از ابزار</span></span></div><h4><span class="lang-en">Problem</span><span class="lang-fa">مسئله</span></h4><p><span class="lang-en">Team leads spent recurring time checking interactions and activity in Jira. I also spent around three hours each week reviewing Jira manually. The information existed, but turning it into a consistent view required repeated inspection.</span><span class="lang-fa">لیدهای تیم برای بررسی تعاملات و فعالیت‌ها در Jira زمان تکراری صرف می‌کردند. خودم نیز حدود سه ساعت در هفته Jira را دستی بررسی می‌کردم. داده وجود داشت، اما تبدیل آن به تصویری منسجم به بررسی مداوم نیاز داشت.</span></p><h4><span class="lang-en">My role & build approach</span><span class="lang-fa">نقش من و شیوه ساخت</span></h4><p><span class="lang-en">I designed the product and architecture, compared data-ingestion approaches, structured modules and guided AI-assisted implementation. I directed prompts, code structure and tests, then reviewed the outputs.</span><span class="lang-fa">طراحی محصول و معماری، بررسی روش‌های دریافت داده، ساختاردهی ماژول‌ها و هدایت پیاده‌سازی با کمک هوش مصنوعی را برعهده داشتم. پرامپت‌ها، ساختار کد و تست‌ها را هدایت و خروجی‌ها را بازبینی کردم.</span></p><h4><span class="lang-en">Current capabilities & boundaries</span><span class="lang-fa">قابلیت‌های فعلی و مرزها</span></h4><p><span class="lang-en">Current indicators include mentions, unanswered mentions, average response time and worklogs, with on-demand and scheduled reporting. The product is currently Jira-focused. AI-generated narrative analysis, automated alerts and integrations with other platforms are future directions.</span><span class="lang-fa">شاخص‌های فعلی شامل تعداد منشن، منشن‌های بی‌پاسخ، میانگین زمان پاسخ و Worklog است؛ گزارش‌ها به‌صورت درخواستی و زمان‌بندی‌شده ارائه می‌شوند. محصول فعلاً متمرکز بر Jira است و تحلیل متنی هوش مصنوعی، هشدار خودکار و اتصال به پلتفرم‌های دیگر در برنامه آینده قرار دارند.</span></p><div class="case-note"><span class="lang-en">The figures describe previous manual workload—not measured time saved or productivity uplift.</span><span class="lang-fa">این اعداد بیانگر حجم کار دستی قبلی هستند، نه میزان صرفه‌جویی یا افزایش بهره‌وری اندازه‌گیری‌شده.</span></div></div></details></article>
-<article class="project reveal" data-category="venture" style="--glow:rgba(255,166,112,.12)"><div class="project-top"><span class="project-label">07 / <span class="lang-en">LEGAL AI · PERSONAL VENTURE</span><span class="lang-fa">هوش مصنوعی حقوقی · محصول مستقل</span></span><span class="project-state"><span class="lang-en">IN DEVELOPMENT</span><span class="lang-fa">در حال توسعه</span></span></div><div class="project-art art-legal" aria-hidden="true"><div class="legal-network"><i></i><i></i><i></i><i></i></div></div><h3>LegalTech Platform</h3><p><span class="lang-en">Designing a trustworthy legal-information experience grounded in sources, citations and explicit uncertainty.</span><span class="lang-fa">طراحی تجربه‌ای قابل اعتماد برای اطلاعات حقوقی، متکی بر منابع، استناد و بیان شفاف عدم قطعیت.</span></p><div class="project-foot"><div class="tags"><span class="tag">LEGAL AI</span><span class="tag">RAG</span><span class="tag">KNOWLEDGE SYSTEMS</span></div><span class="project-link"><span class="lang-en">PRE-LAUNCH</span><span class="lang-fa">پیش از عرضه</span></span></div>
-<details class="project-details"><summary><span class="lang-en">VIEW PRODUCT STORY</span><span class="lang-fa">مشاهده روایت محصول</span></summary><div class="case-detail"><h4><span class="lang-en">Problem & product principles</span><span class="lang-fa">مسئله و اصول محصول</span></h4><p><span class="lang-en">Legal information is difficult to navigate, and unsupported AI answers can create serious misunderstandings. The product is designed for Iranian public users, with source-grounded answers, citations and explicit uncertainty.</span><span class="lang-fa">دسترسی و فهم اطلاعات حقوقی دشوار است و پاسخ‌های بدون پشتوانه هوش مصنوعی می‌توانند برداشت‌های نادرست جدی ایجاد کنند. محصول برای کاربران عمومی ایران و با پاسخ مبتنی بر منبع، استناد و بیان صریح عدم قطعیت طراحی می‌شود.</span></p><h4><span class="lang-en">My ownership</span><span class="lang-fa">مسئولیت‌های من</span></h4><p><span class="lang-en">End-to-end product ownership across problem definition, market needs, business model, user journey, architecture direction, AI/RAG knowledge design, PRD, development coordination, QA and launch preparation.</span><span class="lang-fa">مالکیت سرتاسری محصول از تعریف مسئله و نیاز بازار، مدل کسب‌وکار و سفر کاربر تا جهت‌گیری معماری، طراحی دانش و RAG، PRD، هماهنگی توسعه، QA و آماده‌سازی عرضه.</span></p><h4><span class="lang-en">Current status</span><span class="lang-fa">وضعیت فعلی</span></h4><p><span class="lang-en">In development and pre-launch. Public traction, production launch and validated revenue are not claimed.</span><span class="lang-fa">در مرحله توسعه و پیش از عرضه است؛ ادعایی درباره جذب کاربر عمومی، عرضه نهایی یا درآمد اعتبارسنجی‌شده مطرح نمی‌شود.</span></p></div></details></article>
-</div>
-<p class="portfolio-note"><span class="lang-en">Project status, metrics and scope are intentionally separated. Planned capabilities are not presented as shipped features; unmeasured impact is not presented as a quantified result.</span><span class="lang-fa">وضعیت، شاخص‌ها و محدوده هر پروژه با دقت تفکیک شده‌اند؛ قابلیت‌های آینده به‌عنوان قابلیت تحویل‌شده و اثر اندازه‌گیری‌نشده به‌عنوان نتیجه عددی معرفی نمی‌شود.</span></p>
-</section>
-<section class="section" id="capabilities"><div class="section-head reveal"><div><div class="section-index">02 / <span class="lang-en">PRODUCT LEADERSHIP</span><span class="lang-fa">رهبری محصول</span></div><h2 class="section-title"><span class="lang-en">Strategy, systems<br><em>and execution.</em></span><span class="lang-fa">استراتژی، سیستم<br><em>و اجرا</em></span></h2></div><p class="section-desc"><span class="lang-en">The capabilities and working principles I use to connect business goals, technical systems and measurable product outcomes.</span><span class="lang-fa">توانمندی‌ها و اصول کاری برای پیوند اهداف کسب‌وکار، سیستم‌های فنی و نتایج قابل ارزیابی محصول.</span></p></div>
-<div class="capability-grid reveal">
-<div class="capability"><b><span class="lang-en">Product Strategy & Discovery</span><span class="lang-fa">استراتژی و کشف محصول</span></b><p><span class="lang-en">Problem framing, market and competitor research, product vision, roadmaps, prioritization and MVP definition.</span><span class="lang-fa">صورت‌بندی مسئله، تحلیل بازار و رقبا، چشم‌انداز محصول، نقشه راه، اولویت‌بندی و تعریف MVP.</span></p></div>
-<div class="capability"><b><span class="lang-en">Technical Product Management</span><span class="lang-fa">مدیریت محصول فنی</span></b><p><span class="lang-en">Architecture-aware decisions, system boundaries, integrations, data flows, requirements and delivery trade-offs.</span><span class="lang-fa">تصمیم‌گیری با درک معماری، مرزبندی سیستم، یکپارچه‌سازی، جریان داده، نیازمندی‌ها و موازنه‌های اجرایی.</span></p></div>
-<div class="capability"><b><span class="lang-en">Data & AI Products</span><span class="lang-fa">محصولات داده و هوش مصنوعی</span></b><p><span class="lang-en">Data platforms, analytics, LLM applications, RAG, semantic search and evidence-grounded intelligence.</span><span class="lang-fa">پلتفرم داده، تحلیل، کاربردهای LLM، بازیابی دانش، جست‌وجوی معنایی و هوشمندی مبتنی بر شواهد.</span></p></div>
-<div class="capability"><b><span class="lang-en">Product Delivery & Leadership</span><span class="lang-fa">تحویل محصول و رهبری</span></b><p><span class="lang-en">Cross-functional alignment, backlog design, iterative delivery, QA collaboration and outcome review.</span><span class="lang-fa">هم‌راستاسازی تیم‌های مختلف، طراحی بک‌لاگ، تحویل تدریجی، همکاری با QA و ارزیابی خروجی.</span></p></div>
-</div><div class="work-model"><div class="section-head reveal"><div><div class="section-index"><span class="lang-en">WORKING PRINCIPLES</span><span class="lang-fa">اصول کاری</span></div><h2 class="section-title"><span class="lang-en">Clarity is a<br><em>competitive advantage.</em></span><span class="lang-fa">شفافیت، یک<br><em>مزیت رقابتی است.</em></span></h2></div><p class="section-desc"><span class="lang-en">The work is not just choosing features. It is understanding the system well enough to make trade-offs visible and help teams move with intent.</span><span class="lang-fa">کار مدیریت محصول فقط انتخاب قابلیت نیست؛ شناخت سیستم به‌اندازه‌ای است که موازنه‌ها روشن شوند و تیم‌ها آگاهانه حرکت کنند.</span></p></div><div class="approach-layout reveal"><p class="approach-intro"><span class="lang-en">I connect the dots between <em>people, business and technology</em>—then help teams move from ambiguity to deliberate execution.</span><span class="lang-fa">بین <em>افراد، کسب‌وکار و فناوری</em> ارتباط برقرار می‌کنم و تیم را از ابهام به اجرای هدفمند می‌رسانم.</span></p><div class="principles">
-<div class="principle"><span class="principle-num">01</span><div><h3><span class="lang-en">Discover the real problem</span><span class="lang-fa">کشف مسئله واقعی</span></h3><p><span class="lang-en">Map users, workflows, incentives, data and constraints before committing to a solution.</span><span class="lang-fa">شناخت کاربر، جریان کار، انگیزه‌ها، داده‌ها و محدودیت‌ها پیش از تعهد به راه‌حل.</span></p></div></div>
-<div class="principle"><span class="principle-num">02</span><div><h3><span class="lang-en">Model the system</span><span class="lang-fa">مدل‌سازی سیستم</span></h3><p><span class="lang-en">Make entities, boundaries, permissions, dependencies and failure modes explicit.</span><span class="lang-fa">شفاف‌کردن موجودیت‌ها، مرزها، دسترسی‌ها، وابستگی‌ها و حالت‌های شکست.</span></p></div></div>
-<div class="principle"><span class="principle-num">03</span><div><h3><span class="lang-en">Make evidence useful</span><span class="lang-fa">تبدیل شواهد به تصمیم</span></h3><p><span class="lang-en">Translate data into trustworthy measures and decisions without hiding uncertainty.</span><span class="lang-fa">تبدیل داده به شاخص و تصمیم قابل اعتماد، بدون پنهان‌کردن عدم قطعیت.</span></p></div></div>
-<div class="principle"><span class="principle-num">04</span><div><h3><span class="lang-en">Deliver in learning loops</span><span class="lang-fa">تحویل در چرخه‌های یادگیری</span></h3><p><span class="lang-en">Prioritize focused increments, validate assumptions and keep outcomes visible.</span><span class="lang-fa">اولویت‌بندی گام‌های متمرکز، اعتبارسنجی فرضیه‌ها و قابل مشاهده نگه‌داشتن نتایج.</span></p></div></div>
-</div></div></div></section>
-<section class="section" id="experiments"><div class="section-head reveal"><div><div class="section-index">03 / <span class="lang-en">TECHNICAL EXPLORATIONS</span><span class="lang-fa">آزمایش‌های فنی</span></div><h2 class="section-title"><span class="lang-en">Exploring the edges<br><em>of data & AI.</em></span><span class="lang-fa">آزمایش در مرزهای<br><em>داده و هوش مصنوعی</em></span></h2></div><p class="section-desc"><span class="lang-en">Smaller technical experiments that complement my product work and help test ideas around data access and retrieval.</span><span class="lang-fa">آزمایش‌های فنی کوچک‌تر که مکمل تجربه محصول هستند و ایده‌های دسترسی به داده و بازیابی اطلاعات را بررسی می‌کنند.</span></p></div><div class="other-grid reveal"><div class="other"><strong>Semantic Search</strong><span><span class="lang-en">PROTOTYPE · EMBEDDINGS · POSTGRESQL · PGVECTOR</span><span class="lang-fa">نمونه فنی · امبدینگ · PostgreSQL · pgvector</span></span></div><div class="other"><strong>AskDB</strong><span><span class="lang-en">TEXT-TO-SQL PROTOTYPE · NATURAL LANGUAGE</span><span class="lang-fa">نمونه اولیه تبدیل زبان طبیعی به SQL</span></span></div></div></section>
-<section class="section" id="enterprise-domains"><div class="section-head reveal"><div><div class="section-index">04 / <span class="lang-en">ENTERPRISE PRODUCT DOMAINS</span><span class="lang-fa">حوزه‌های محصول سازمانی</span></div><h2 class="section-title"><span class="lang-en">Beyond one product:<br><em>connected workflows.</em></span><span class="lang-fa">فراتر از یک محصول:<br><em>جریان‌های کاری به‌هم‌پیوسته</em></span></h2></div><p class="section-desc"><span class="lang-en">Additional customs and trade-facilitation domains from my 2020–2023 product experience.</span><span class="lang-fa">حوزه‌های تکمیلی گمرک و تسهیل تجارت از تجربه محصولی من در سال‌های ۲۰۲۰ تا ۲۰۲۳.</span></p></div><div class="other-grid reveal">
-<div class="other"><strong><span class="lang-en">Electronic Customs Declaration</span><span class="lang-fa">اظهار الکترونیکی گمرک</span></strong><span><span class="lang-en">Trade facilitation · Digital customs workflows</span><span class="lang-fa">تسهیل تجارت · فرایندهای دیجیتال گمرکی</span></span></div>
-<div class="other"><strong><span class="lang-en">Customs Logistics Management</span><span class="lang-fa">مدیریت لجستیک گمرکی</span></strong><span><span class="lang-en">Carrier operations · Cargo movement</span><span class="lang-fa">عملیات حمل‌کنندگان · جابه‌جایی محموله</span></span></div>
-<div class="other"><strong><span class="lang-en">Smart Seal Tracking</span><span class="lang-fa">رهگیری پلمب هوشمند</span></strong><span><span class="lang-en">RFID · Shipment traceability</span><span class="lang-fa">RFID · رهگیری و ردیابی محموله</span></span></div>
+  <a class="skip-link" href="#main-content">
+    <span class="lang-en">Skip to main content</span>
+    <span class="lang-fa">رفتن به محتوای اصلی</span>
+  </a>
 
-</div></section>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ali Hosseini Home">
+        <span class="brand-mark" aria-hidden="true">AH</span>
+        <span>
+          <span class="lang-en">Ali Hosseini</span>
+          <span class="lang-fa">علی حسینی</span>
+        </span>
+      </a>
 
-<section class="section" id="about"><div class="about"><div class="reveal"><div class="section-index">05 / <span class="lang-en">ABOUT</span><span class="lang-fa">درباره من</span></div><h2><span class="lang-en">Product is where<br><span>people meet</span><br>systems.</span><span class="lang-fa">محصول جایی است که<br><span>انسان و</span><br>سیستم به هم می‌رسند.</span></h2></div><div class="about-copy reveal"><p><span class="lang-en">I’m Ali Hosseini, a strategy-minded Technical Product Manager working across data platforms, AI systems and enterprise software.</span><span class="lang-fa">من علی حسینی هستم؛ مدیر محصول فنی با تمرکز بر استراتژی، پلتفرم‌های داده، سامانه‌های هوش مصنوعی و نرم‌افزارهای سازمانی.</span></p><p><span class="lang-en">Since 2023, I have worked at Dapa Group on Kavosh, an enterprise data-intelligence platform. My work connects product strategy, analytical workspace design, data architecture and cross-functional delivery.</span><span class="lang-fa">از سال ۲۰۲۳ در گروه دپا روی محصول کاوش فعالیت می‌کنم؛ پلتفرمی سازمانی در حوزه هوشمندی داده. حوزه کارم پیوند استراتژی محصول، طراحی فضای تحلیل، معماری داده و تحویل بین‌تیمی است.</span></p><p><span class="lang-en">From 2020 to 2023, I worked on digital products for Iran Customs Administration, including customs workflows, logistics management, smart-seal tracking and a nationwide digital wallet. Alongside organizational work, I build independent tools and AI-enabled products.</span><span class="lang-fa">از ۲۰۲۰ تا ۲۰۲۳ روی محصولات دیجیتال گمرک ایران، از جمله فرایندهای گمرکی، مدیریت لجستیک، رهگیری پلمب هوشمند و کیف پول دیجیتال سراسری کار کردم. در کنار تجربه سازمانی، ابزارها و محصولات مستقل مبتنی بر هوش مصنوعی نیز می‌سازم.</span></p><div class="experience-list"><div class="experience-item"><time>2023 — PRESENT</time><div><h3>Dapa Group · Kavosh</h3><p><span class="lang-en">Data Product Manager · Enterprise Data Intelligence</span><span class="lang-fa">مدیر محصول داده · هوشمندی داده سازمانی</span></p></div></div><div class="experience-item"><time>2020 — 2023</time><div><h3>IAIS · Customs Digital Products</h3><p><span class="lang-en">Product Management · Public-sector and operational platforms</span><span class="lang-fa">مدیریت محصول · پلتفرم‌های عمومی و عملیاتی</span></p></div></div><div class="experience-item"><time><span class="lang-en">IN PROGRESS</span><span class="lang-fa">در حال تحصیل</span></time><div><h3>MBA · Strategy</h3><p><span class="lang-en">Islamic Azad University, Tehran Central</span><span class="lang-fa">دانشگاه آزاد اسلامی، واحد تهران مرکزی</span></p></div></div></div></div></div></section>
-<section class="contact" id="contact"><div class="section-index">06 / <span class="lang-en">CONTACT</span><span class="lang-fa">ارتباط</span></div><h2 class="reveal"><span class="lang-en">Have a good<br><span>problem?</span></span><span class="lang-fa">مسئله‌ای مهم<br><span>برای حل‌کردن</span> دارید؟</span></h2><div class="contact-bottom"><p><span class="lang-en">I’m interested in thoughtful conversations about product leadership, data, AI and the systems behind meaningful work.</span><span class="lang-fa">برای گفتگوهای حرفه‌ای درباره مدیریت محصول، داده، هوش مصنوعی و سیستم‌هایی که ارزش واقعی ایجاد می‌کنند، مشتاقم.</span></p><div class="contact-links"><a class="button primary" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a class="button" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GITHUB ↗</a><a class="button" href="./assets/documents/Ali-Hosseini-CV.pdf" download><span class="lang-en">DOWNLOAD CV ↓</span><span class="lang-fa">دریافت رزومه ↓</span></a></div></div></section>
-</main>
-<footer class="footer"><span>© <span id="year"></span> ALI HOSSEINI</span><span><span class="lang-en">PRODUCT / DATA / INTELLIGENCE</span><span class="lang-fa">محصول / داده / هوشمندی</span></span><a href="#top"><span class="lang-en">BACK TO TOP ↑</span><span class="lang-fa">بازگشت به بالا ↑</span></a></footer>
-</div>
-<script>
-document.documentElement.classList.add("js");
-document.getElementById("year").textContent=new Date().getFullYear();
-const root=document.documentElement,langButton=document.getElementById("languageToggle");
-const nav=document.getElementById("primary-navigation"),menuToggle=document.getElementById("menuToggle"),filterGroup=document.getElementById("project-filters");
-function setLanguage(lang){
-  root.lang=lang;root.dir=lang==="fa"?"rtl":"ltr";document.body.setAttribute("lang",lang);
-  langButton.textContent=lang==="en"?"فارسی":"EN";
-  langButton.setAttribute("aria-label",lang==="en"?"Switch to Persian":"Switch to English");
-  if(menuToggle)menuToggle.setAttribute("aria-label",lang==="en"?"Open navigation":"باز کردن ناوبری");
-  if(nav)nav.setAttribute("aria-label",lang==="en"?"Primary navigation":"ناوبری اصلی");
-  if(filterGroup)filterGroup.setAttribute("aria-label",lang==="en"?"Project filters":"فیلتر پروژه‌ها");
-  document.title=lang==="en"?"Ali Hosseini — Technical Product Manager | Data & AI":"علی حسینی — مدیر محصول فنی، داده و هوش مصنوعی";
-  const description=document.querySelector('meta[name="description"]');
-  if(description)description.content=lang==="en"?"Ali Hosseini — Technical Product Management portfolio across data intelligence, AI products and enterprise platforms.":"علی حسینی؛ پورتفولیوی مدیریت محصول فنی، محصولات داده و هوش مصنوعی و پلتفرم‌های سازمانی.";
-  const ogTitle=document.querySelector('meta[property="og:title"]'),ogDescription=document.querySelector('meta[property="og:description"]');
-  if(ogTitle)ogTitle.content=document.title;
-  if(ogDescription)ogDescription.content=description?.content||"";
-  try{localStorage.setItem("portfolio-language",lang)}catch(e){}
-}
-let saved="en";try{saved=localStorage.getItem("portfolio-language")||"en"}catch(e){}setLanguage(saved==="fa"?"fa":"en");
-function closeNavigation(){if(!nav||!menuToggle)return;nav.classList.remove("is-open");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label",root.lang==="en"?"Open navigation":"باز کردن ناوبری")}
-if(menuToggle&&nav){menuToggle.addEventListener("click",()=>{const open=menuToggle.getAttribute("aria-expanded")!=="true";nav.classList.toggle("is-open",open);menuToggle.setAttribute("aria-expanded",String(open));menuToggle.setAttribute("aria-label",open?(root.lang==="en"?"Close navigation":"بستن ناوبری"):(root.lang==="en"?"Open navigation":"باز کردن ناوبری"))});nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeNavigation));document.addEventListener("keydown",event=>{if(event.key==="Escape")closeNavigation()});}
-langButton.addEventListener("click",()=>{setLanguage(root.lang==="en"?"fa":"en");closeNavigation()});
-const progress=document.getElementById("progress");const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%"};addEventListener("scroll",updateProgress,{passive:true});updateProgress();
-const buttons=[...document.querySelectorAll(".filter")],cards=[...document.querySelectorAll(".project")],count=document.getElementById("workCount");
-function updateCount(){const visible=cards.filter(c=>!c.hidden).length;count.textContent=String(visible).padStart(2,"0")+" / "+(root.lang==="fa"?"پروژه نمایش داده‌شده":"PROJECTS SHOWN")}
-buttons.forEach(button=>button.addEventListener("click",()=>{buttons.forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active))});const filter=button.dataset.filter;cards.forEach(card=>card.hidden=!(filter==="all"||card.dataset.category===filter));updateCount()}));langButton.addEventListener("click",updateCount);updateCount();
-if("IntersectionObserver" in window){
-  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target)}}),{threshold:.08});
-  document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
-}else{
-  document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
-}
-const glow=document.getElementById("cursorGlow");if(glow&&matchMedia("(pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion: reduce)").matches)addEventListener("pointermove",e=>{glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px"},{passive:true});
-document.querySelectorAll(".project").forEach(card=>{card.addEventListener("pointermove",e=>{const r=card.getBoundingClientRect();card.style.setProperty("--mx",(e.clientX-r.left)+"px");card.style.setProperty("--my",(e.clientY-r.top)+"px")})});
-(async()=>{const canvas=document.getElementById("orbital");if(!canvas||matchMedia("(prefers-reduced-motion: reduce)").matches)return;try{const THREE=await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js");const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.z=8.2;const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));const group=new THREE.Group();scene.add(group);group.add(new THREE.Mesh(new THREE.IcosahedronGeometry(1.05,2),new THREE.MeshPhysicalMaterial({color:0xb8e6a1,metalness:.62,roughness:.22,wireframe:true,transparent:true,opacity:.72})));group.add(new THREE.Mesh(new THREE.IcosahedronGeometry(1.27,1),new THREE.MeshBasicMaterial({color:0xd5fb62,wireframe:true,transparent:true,opacity:.13})));for(let i=0;i<3;i++){const ring=new THREE.Mesh(new THREE.TorusGeometry(1.8+i*.19,.003,8,150),new THREE.MeshBasicMaterial({color:0x75e3d1,transparent:true,opacity:.43}));ring.rotation.set(.7+i*.52,.3+i*.55,.2+i*.4);group.add(ring)}scene.add(new THREE.AmbientLight(0xffffff,.8));const light=new THREE.PointLight(0xd5fb62,24,12);light.position.set(3,2,4);scene.add(light);const resize=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};new ResizeObserver(resize).observe(canvas);resize();let frame;const animate=()=>{frame=requestAnimationFrame(animate);group.rotation.y+=.001;group.rotation.x+=.0004;renderer.render(scene,camera)};animate();document.addEventListener("visibilitychange",()=>{if(document.hidden)cancelAnimationFrame(frame);else animate()})}catch(e){const visual=document.getElementById("heroVisual");if(visual)visual.dataset.fallback="true";}})();
-</script></body></html>
+      <nav class="nav-desktop" id="primaryNav" aria-label="Primary navigation">
+        <a class="nav-link" href="#work">
+          <span class="lang-en">Case Studies</span>
+          <span class="lang-fa">مطالعات موردی</span>
+        </a>
+        <a class="nav-link" href="#capabilities">
+          <span class="lang-en">Leadership</span>
+          <span class="lang-fa">رهبری محصول</span>
+        </a>
+        <a class="nav-link" href="#about">
+          <span class="lang-en">About</span>
+          <span class="lang-fa">درباره من</span>
+        </a>
+        <a class="nav-link" href="#contact">
+          <span class="lang-en">Contact</span>
+          <span class="lang-fa">ارتباط</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">FA</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="primaryNav" aria-expanded="false">
+          <span class="lang-en">Menu</span>
+          <span class="lang-fa">منو</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="lang-en">Technical Product Manager · Data &amp; AI</span>
+              <span class="lang-fa">مدیر محصول فنی · داده و هوش مصنوعی</span>
+            </div>
+            <h1>
+              <span class="lang-en">Turning complex systems into clear, shipped products.</span>
+              <span class="lang-fa">تبدیل سیستم‌های پیچیده به محصولات شفاف و قابل اجرا.</span>
+            </h1>
+            <p class="hero-subtitle">
+              <span class="lang-en">Technical Product Manager with 6+ years of experience leading digital products, data intelligence, AI-enabled workflows, and enterprise platforms—bridging business strategy, architecture decisions, and cross-functional delivery.</span>
+              <span class="lang-fa">مدیر محصول فنی با بیش از ۶ سال تجربه در رهبری محصولات دیجیتال، هوشمندی داده، جریان‌های کاری هوشمند و پلتفرم‌های سازمانی؛ پیونددهنده استراتژی کسب‌وکار، تصمیم‌های معماری و تحویل چندتخصصی.</span>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">
+                <span class="lang-en">View Case Studies</span>
+                <span class="lang-fa">مشاهده مطالعات موردی</span>
+              </a>
+              <a class="btn btn-secondary" href="./assets/documents/Ali-Hosseini-CV.pdf" download>
+                <span class="lang-en">Download CV ↓</span>
+                <span class="lang-fa">دریافت رزومه ↓</span>
+              </a>
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+              <a class="btn btn-ghost" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+
+          <aside class="hero-meta-card" aria-label="Quick profile summary">
+            <h2 class="hero-meta-title">
+              <span class="lang-en">At a glance</span>
+              <span class="lang-fa">در یک نگاه</span>
+            </h2>
+            <div class="meta-row">
+              <span><span class="lang-en">Current Focus</span><span class="lang-fa">تمرکز فعلی</span></span>
+              <strong><span class="lang-en">Enterprise Data &amp; AI</span><span class="lang-fa">داده سازمانی و هوش مصنوعی</span></strong>
+            </div>
+            <div class="meta-row">
+              <span><span class="lang-en">Experience</span><span class="lang-fa">سابقه محصول</span></span>
+              <strong><span class="lang-en">6+ Years (2020 — Present)</span><span class="lang-fa">۶+ سال (از ۲۰۲۰ تاکنون)</span></strong>
+            </div>
+            <div class="meta-row">
+              <span><span class="lang-en">Domains</span><span class="lang-fa">حوزه‌ها</span></span>
+              <strong><span class="lang-en">Data · FinTech · B2G · LLM</span><span class="lang-fa">داده · فین‌تک · دولت · LLM</span></strong>
+            </div>
+            <div class="meta-row">
+              <span><span class="lang-en">Education</span><span class="lang-fa">تحصیلات</span></span>
+              <strong><span class="lang-en">MBA · LL.B. in Law</span><span class="lang-fa">MBA · کارشناسی حقوق</span></strong>
+            </div>
+          </aside>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-value">124K+</div>
+            <div class="kpi-label">
+              <span class="lang-en">Job listings structured in LaborIQ</span>
+              <span class="lang-fa">آگهی شغلی ساختاریافته در LaborIQ</span>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">95</div>
+            <div class="kpi-label">
+              <span class="lang-en">Customs offices reached by MonEasy</span>
+              <span class="lang-fa">گمرک تحت پوشش کیف پول MonEasy</span>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">70K</div>
+            <div class="kpi-label">
+              <span class="lang-en">Registered users (59K paying) at transition</span>
+              <span class="lang-fa">کاربر ثبت‌نامی (۵۹ هزار پرداخت‌کننده)</span>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">~20</div>
+            <div class="kpi-label">
+              <span class="lang-en">Core technical team (~70 org scope)</span>
+              <span class="lang-fa">عضو تیم فنی مستقیم (دامنه ~۷۰ نفر)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">01 / <span class="lang-en">Selected Work</span><span class="lang-fa">پروژه‌های منتخب</span></div>
+            <h2 class="section-title">
+              <span class="lang-en">Products, platforms &amp; decisions</span>
+              <span class="lang-fa">محصولات، پلتفرم‌ها و تصمیم‌ها</span>
+            </h2>
+            <p class="section-desc">
+              <span class="lang-en">Select any project to open the full case study drawer—covering problem context, my role, trade-offs, execution, and verified evidence.</span>
+              <span class="lang-fa">برای مطالعه کامل مسئله، نقش من، تصمیم‌های کلیدی، اجرا و شواهد هر پروژه، روی «مطالعه موردی» کلیک کنید.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-group" id="filterGroup" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">
+              <span class="lang-en">All</span><span class="lang-fa">همه</span>
+            </button>
+            <button class="filter-btn" data-filter="data" aria-pressed="false">
+              <span class="lang-en">Data &amp; AI</span><span class="lang-fa">داده و هوش مصنوعی</span>
+            </button>
+            <button class="filter-btn" data-filter="enterprise" aria-pressed="false">
+              <span class="lang-en">Enterprise</span><span class="lang-fa">سازمانی</span>
+            </button>
+            <button class="filter-btn" data-filter="internal" aria-pressed="false">
+              <span class="lang-en">Internal Tools</span><span class="lang-fa">ابزارهای داخلی</span>
+            </button>
+            <button class="filter-btn" data-filter="venture" aria-pressed="false">
+              <span class="lang-en">Ventures</span><span class="lang-fa">محصولات مستقل</span>
+            </button>
+          </div>
+          <span class="work-count" id="workCount" role="status" aria-live="polite">7 projects</span>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- 01 Kavosh -->
+          <article class="project-card" data-category="data" data-project-id="kavosh">
+            <div class="card-top">
+              <span class="badge live"><span class="lang-en">Enterprise Data</span><span class="lang-fa">داده سازمانی</span></span>
+              <span class="card-org">DAPA · 2023—PRESENT</span>
+            </div>
+            <h3>Kavosh — Data Intelligence</h3>
+            <p class="card-summary">
+              <span class="lang-en">Turning reactive, source-specific data work into a reusable enterprise data-intelligence platform with RAG, GraphRAG, and NL-to-SQL capabilities.</span>
+              <span class="lang-fa">تبدیل توسعه واکنشی و وابسته به منابع داده به یک پلتفرم عمومی هوشمندی داده سازمانی همراه با قابلیت‌های RAG، GraphRAG و تبدیل زبان طبیعی به SQL.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">~20 core tech team</span><span class="lang-fa">~۲۰ نفر تیم فنی</span></span>
+              <span class="metric-chip"><span class="lang-en">~70 org influence</span><span class="lang-fa">دامنه اثر: ~۷۰ نفر</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">Roadmap</span>
+                <span class="tag">RAG &amp; GraphRAG</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="kavosh">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 02 MonEasy -->
+          <article class="project-card" data-category="enterprise" data-project-id="moneasy">
+            <div class="card-top">
+              <span class="badge live"><span class="lang-en">National Rollout</span><span class="lang-fa">استقرار سراسری</span></span>
+              <span class="card-org">IAIS · 2021—2023</span>
+            </div>
+            <h3>MonEasy — Customs Digital Wallet</h3>
+            <p class="card-summary">
+              <span class="lang-en">Scaling digital payments for customs services across a nationwide public-sector network with ~70,000 registered users at transition.</span>
+              <span class="lang-fa">گسترش پرداخت دیجیتال خدمات گمرکی در شبکه سراسری با حدود ۷۰ هزار کاربر ثبت‌نامی (۵۹ هزار پرداخت‌کننده) در زمان تحویل.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">1 → 95 customs offices</span><span class="lang-fa">۱ تا ۹۵ گمرک</span></span>
+              <span class="metric-chip"><span class="lang-en">59K paying users</span><span class="lang-fa">۵۹ هزار پرداخت‌کننده</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">FinTech</span>
+                <span class="tag">B2G</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="moneasy">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 03 LaborIQ -->
+          <article class="project-card" data-category="data" data-project-id="laboriq">
+            <div class="card-top">
+              <span class="badge live"><span class="lang-en">Public Access</span><span class="lang-fa">دسترسی عمومی</span></span>
+              <span class="card-org"><span class="lang-en">Independent</span><span class="lang-fa">مستقل</span></span>
+            </div>
+            <h3>LaborIQ</h3>
+            <p class="card-summary">
+              <span class="lang-en">Turning real job-market signals into salary, skills, employer and career insights using JobVision as a single data source.</span>
+              <span class="lang-fa">تبدیل داده واقعی آگهی‌های شغلی جاب‌ویژن به بینش درباره حقوق، مهارت‌ها، کارفرمایان، روند استخدام و جغرافیا.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">124K+ listings</span><span class="lang-fa">+۱۲۴ هزار آگهی</span></span>
+              <span class="metric-chip"><span class="lang-en">6 months · JobVision</span><span class="lang-fa">۶ ماه · جاب‌ویژن</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">Analytics</span>
+                <span class="tag">Market Intel</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="laboriq">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 04 Pahoush Bot -->
+          <article class="project-card" data-category="internal" data-project-id="pahoush">
+            <div class="card-top">
+              <span class="badge live"><span class="lang-en">In Org Use</span><span class="lang-fa">در حال استفاده سازمانی</span></span>
+              <span class="card-org"><span class="lang-en">Internal Product</span><span class="lang-fa">محصول داخلی</span></span>
+            </div>
+            <h3>Pahoush Bot</h3>
+            <p class="card-summary">
+              <span class="lang-en">Turning long-running group conversations into searchable context, summaries, decisions and follow-up intelligence.</span>
+              <span class="lang-fa">تبدیل گفتگوهای طولانی گروه‌ها به خلاصه، زمینه قابل جست‌وجو، استخراج تصمیم‌ها و گزارش‌های زمان‌بندی‌شده.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">~50 org users</span><span class="lang-fa">~۵۰ کاربر سازمانی</span></span>
+              <span class="metric-chip"><span class="lang-en">12 internal groups</span><span class="lang-fa">۱۲ گروه داخلی</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">LLM</span>
+                <span class="tag">Automation</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="pahoush">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 05 Bale Timework -->
+          <article class="project-card" data-category="internal" data-project-id="timework">
+            <div class="card-top">
+              <span class="badge"><span class="lang-en">2 Teams · In Use</span><span class="lang-fa">۲ تیم · فعال</span></span>
+              <span class="card-org"><span class="lang-en">Internal Tool</span><span class="lang-fa">ابزار داخلی</span></span>
+            </div>
+            <h3>Bale Timework</h3>
+            <p class="card-summary">
+              <span class="lang-en">Structuring work sessions, monthly hours, leave handling and operational reminders for internal teams.</span>
+              <span class="lang-fa">سامان‌دهی جلسات کاری، ساعات موظفی ماهانه، مرخصی و یادآوری‌های عملیاتی برای تیم‌های داخلی.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">~50 users</span><span class="lang-fa">~۵۰ کاربر</span></span>
+              <span class="metric-chip"><span class="lang-en">2 teams</span><span class="lang-fa">۲ تیم</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">Workflow</span>
+                <span class="tag">Reliability</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="timework">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 06 Smart Agile -->
+          <article class="project-card" data-category="internal" data-project-id="agile">
+            <div class="card-top">
+              <span class="badge"><span class="lang-en">2 Team Leads</span><span class="lang-fa">۲ لید تیم</span></span>
+              <span class="card-org"><span class="lang-en">Internal Product</span><span class="lang-fa">محصول داخلی</span></span>
+            </div>
+            <h3>Smart Agile</h3>
+            <p class="card-summary">
+              <span class="lang-en">A Jira-focused team intelligence tool turning activity signals, mentions and worklogs into operational visibility for team leads.</span>
+              <span class="lang-fa">ابزار هوشمندی تیم مبتنی بر Jira که منشن‌ها، پاسخ‌دهی و worklogها را به دید عملیاتی برای لیدهای تیم تبدیل می‌کند.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">~4 hrs/wk lead review before</span><span class="lang-fa">~۴ ساعت بررسی قبلی لیدها</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">Jira Analytics</span>
+                <span class="tag">AI-Assisted</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="agile">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 07 LegalTech Platform -->
+          <article class="project-card" data-category="venture" data-project-id="legal">
+            <div class="card-top">
+              <span class="badge dev"><span class="lang-en">In Development</span><span class="lang-fa">در حال توسعه</span></span>
+              <span class="card-org"><span class="lang-en">Pre-Launch</span><span class="lang-fa">پیش از عرضه</span></span>
+            </div>
+            <h3>LegalTech Platform</h3>
+            <p class="card-summary">
+              <span class="lang-en">Designing a trustworthy legal-information experience grounded in sources, citations and explicit uncertainty.</span>
+              <span class="lang-fa">طراحی تجربه‌ای قابل اعتماد برای اطلاعات حقوقی، متکی بر منابع، استناد و بیان شفاف عدم قطعیت.</span>
+            </p>
+            <div class="card-metrics">
+              <span class="metric-chip"><span class="lang-en">RAG + Citations</span><span class="lang-fa">RAG و استناد به منبع</span></span>
+            </div>
+            <div class="card-footer">
+              <div class="tag-row">
+                <span class="tag">Legal AI</span>
+                <span class="tag">Knowledge Systems</span>
+              </div>
+              <button class="open-drawer-btn" type="button" data-open="legal">
+                <span class="lang-en">Read case study →</span>
+                <span class="lang-fa">مطالعه موردی ←</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="evidence-note">
+          <span class="lang-en">Evidence boundary: Project status, metrics, and scope are intentionally separated. Planned capabilities are not presented as shipped features, and unmeasured impact is not claimed as a quantified result.</span>
+          <span class="lang-fa">مرز شواهد: وضعیت، شاخص‌ها و محدوده هر پروژه با دقت تفکیک شده‌اند؛ قابلیت‌های آینده به‌عنوان قابلیت تحویل‌شده و اثر اندازه‌گیری‌نشده به‌عنوان نتیجه عددی معرفی نمی‌شود.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Capabilities & Principles -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">02 / <span class="lang-en">Product Leadership</span><span class="lang-fa">رهبری محصول</span></div>
+            <h2 class="section-title">
+              <span class="lang-en">Core competencies &amp; operating principles</span>
+              <span class="lang-fa">شایستگی‌های کلیدی و اصول کاری</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="cap-grid">
+          <div class="cap-card">
+            <h3><span class="lang-en">Product Management &amp; UX</span><span class="lang-fa">مدیریت محصول و UX</span></h3>
+            <p><span class="lang-en">Product Strategy · Discovery · Roadmaps · Prioritization · PRDs · KPIs · User Journeys · Workflow Design · UI/UX Principles.</span><span class="lang-fa">استراتژی محصول · کشف · نقشه راه · اولویت‌بندی · PRD · شاخص‌ها · سفر کاربر · طراحی جریان کار · اصول UI/UX.</span></p>
+          </div>
+          <div class="cap-card">
+            <h3><span class="lang-en">Data &amp; Analytics</span><span class="lang-fa">داده و تحلیل</span></h3>
+            <p><span class="lang-en">Product Analytics · SQL · BI · ETL/ELT · Data Pipelines · Graph Analytics.</span><span class="lang-fa">تحلیل محصول · SQL · هوش تجاری (BI) · پایپ‌لاین‌های داده (ETL/ELT) · تحلیل گراف.</span></p>
+          </div>
+          <div class="cap-card">
+            <h3><span class="lang-en">AI &amp; Intelligent Systems</span><span class="lang-fa">هوش مصنوعی و سیستم‌های هوشمند</span></h3>
+            <p><span class="lang-en">LLMs · RAG · GraphRAG · Semantic Search · Embeddings · AI Agents · Natural Language to SQL.</span><span class="lang-fa">مدل‌های زبانی (LLM) · RAG و GraphRAG · جست‌وجوی معنایی · امبدینگ · عامل‌های هوش مصنوعی · NL-to-SQL.</span></p>
+          </div>
+          <div class="cap-card">
+            <h3><span class="lang-en">Architecture &amp; Delivery</span><span class="lang-fa">معماری فنی و تحویل</span></h3>
+            <p><span class="lang-en">System &amp; API Architecture · PostgreSQL · Vector Databases · Agile/Scrum · Jira · Cross-functional Delivery.</span><span class="lang-fa">معماری سیستم و API · PostgreSQL · پایگاه‌داده‌های برداری · چابک/اسکرام · Jira · تحویل بین‌تیمی.</span></p>
+          </div>
+        </div>
+
+        <div class="principles-list">
+          <div class="principle-item">
+            <span class="principle-num">01</span>
+            <div>
+              <h4><span class="lang-en">Discover the real problem</span><span class="lang-fa">کشف مسئله واقعی</span></h4>
+              <p><span class="lang-en">Map users, workflows, incentives, data and constraints before committing to a solution.</span><span class="lang-fa">شناخت کاربر، جریان کار، انگیزه‌ها، داده‌ها و محدودیت‌ها پیش از تعهد به راه‌حل.</span></p>
+            </div>
+          </div>
+          <div class="principle-item">
+            <span class="principle-num">02</span>
+            <div>
+              <h4><span class="lang-en">Model the system</span><span class="lang-fa">مدل‌سازی سیستم</span></h4>
+              <p><span class="lang-en">Make entities, boundaries, permissions, dependencies and failure modes explicit.</span><span class="lang-fa">شفاف‌کردن موجودیت‌ها، مرزها، دسترسی‌ها، وابستگی‌ها و حالت‌های شکست.</span></p>
+            </div>
+          </div>
+          <div class="principle-item">
+            <span class="principle-num">03</span>
+            <div>
+              <h4><span class="lang-en">Make evidence useful</span><span class="lang-fa">تبدیل شواهد به تصمیم</span></h4>
+              <p><span class="lang-en">Translate data into trustworthy measures and decisions without hiding uncertainty.</span><span class="lang-fa">تبدیل داده به شاخص و تصمیم قابل اعتماد، بدون پنهان‌کردن عدم قطعیت.</span></p>
+            </div>
+          </div>
+          <div class="principle-item">
+            <span class="principle-num">04</span>
+            <div>
+              <h4><span class="lang-en">Deliver in learning loops</span><span class="lang-fa">تحویل در چرخه‌های یادگیری</span></h4>
+              <p><span class="lang-en">Prioritize focused increments, validate assumptions and keep outcomes visible.</span><span class="lang-fa">اولویت‌بندی گام‌های متمرکز، اعتبارسنجی فرضیه‌ها و قابل مشاهده نگه‌داشتن نتایج.</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Domains & Explorations -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">03 / <span class="lang-en">Domains &amp; Explorations</span><span class="lang-fa">حوزه‌ها و آزمایش‌های فنی</span></div>
+            <h2 class="section-title">
+              <span class="lang-en">Connected enterprise workflows &amp; prototypes</span>
+              <span class="lang-fa">جریان‌های کاری سازمانی و نمونه‌های فنی</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="compact-grid" style="margin-bottom: 14px;">
+          <div class="compact-card">
+            <strong><span class="lang-en">Electronic Customs Declaration (EPL)</span><span class="lang-fa">اظهار الکترونیکی گمرک (EPL)</span></strong>
+            <span><span class="lang-en">Trade facilitation · Digital customs workflows (2020–2021)</span><span class="lang-fa">تسهیل تجارت · فرایندهای دیجیتال گمرکی</span></span>
+          </div>
+          <div class="compact-card">
+            <strong><span class="lang-en">Customs Logistics Management</span><span class="lang-fa">مدیریت لجستیک گمرکی</span></strong>
+            <span><span class="lang-en">System Lead · Requirements through deployment</span><span class="lang-fa">لید سیستم · از نیازمندی تا استقرار</span></span>
+          </div>
+          <div class="compact-card">
+            <strong><span class="lang-en">Smart Seal Tracking</span><span class="lang-fa">رهگیری پلمب هوشمند</span></strong>
+            <span><span class="lang-en">System Lead · RFID &amp; shipment traceability</span><span class="lang-fa">لید سیستم · RFID و رهگیری محموله</span></span>
+          </div>
+        </div>
+
+        <div class="compact-grid two-col">
+          <div class="compact-card">
+            <strong>Semantic Search</strong>
+            <span><span class="lang-en">Prototype · Embeddings · PostgreSQL · Vector Databases</span><span class="lang-fa">نمونه فنی · امبدینگ · PostgreSQL · پایگاه‌داده برداری</span></span>
+          </div>
+          <div class="compact-card">
+            <strong>AskDB</strong>
+            <span><span class="lang-en">Text-to-SQL prototype · Natural language querying</span><span class="lang-fa">نمونه اولیه تبدیل زبان طبیعی به SQL</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Experience -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <div class="section-eyebrow">04 / <span class="lang-en">About</span><span class="lang-fa">درباره من</span></div>
+            <h2 class="section-title" style="margin-bottom: 18px;">
+              <span class="lang-en">Where people meet complex systems</span>
+              <span class="lang-fa">جایی که انسان و سیستم به هم می‌رسند</span>
+            </h2>
+            <p>
+              <span class="lang-en">I’m Ali Hosseini, a strategy-minded Technical Product Manager working across data platforms, AI systems and enterprise software.</span>
+              <span class="lang-fa">من علی حسینی هستم؛ مدیر محصول فنی با تمرکز بر استراتژی، پلتفرم‌های داده، سامانه‌های هوش مصنوعی و نرم‌افزارهای سازمانی.</span>
+            </p>
+            <p>
+              <span class="lang-en">Since 2023, I have worked at Dapa Group on Kavosh, an enterprise data-intelligence platform—connecting product strategy, analytical workspace design, data architecture, AI-assisted Jira backlog intelligence, and cross-functional delivery.</span>
+              <span class="lang-fa">از سال ۲۰۲۳ در گروه دپا روی محصول کاوش فعالیت می‌کنم؛ پلتفرمی سازمانی در حوزه هوشمندی داده که استراتژی محصول، طراحی فضای تحلیل، معماری داده و تحویل بین‌تیمی را به هم پیوند می‌دهد.</span>
+            </p>
+            <p>
+              <span class="lang-en">From 2020 to 2023 at IAIS (Iran Customs Administration), I led digital products spanning customs workflows, logistics management, smart-seal tracking, and the MonEasy digital wallet.</span>
+              <span class="lang-fa">از ۲۰۲۰ تا ۲۰۲۳ در IAIS (گمرک ایران) روی محصولات دیجیتال شامل فرایندهای گمرکی، مدیریت لجستیک، رهگیری پلمب هوشمند و کیف پول دیجیتال MonEasy کار کردم.</span>
+            </p>
+            <div class="edu-chips">
+              <span class="tag"><span class="lang-en">Digital Product Management · Bozhan School</span><span class="lang-fa">مدیریت محصول دیجیتال · بوژان</span></span>
+              <span class="tag"><span class="lang-en">ML in Production · Maktabkhooneh</span><span class="lang-fa">یادگیری ماشین در تولید · مکتب‌خونه</span></span>
+              <span class="tag"><span class="lang-en">Competitor Analysis · SimilarWeb &amp; SEOSignal</span><span class="lang-fa">تحلیل رقبا · SimilarWeb و SEOSignal</span></span>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">2023 — PRESENT</div>
+              <div>
+                <h3><span class="lang-en">Technical Product Manager · Dapa Group</span><span class="lang-fa">مدیر محصول فنی · گروه دپا</span></h3>
+                <p><span class="lang-en">Kavosh Data Intelligence Platform · Tehran, Iran</span><span class="lang-fa">پلتفرم هوشمندی داده کاوش · تهران</span></p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2021 — 2023</div>
+              <div>
+                <h3><span class="lang-en">Product Manager — FinTech · IAIS</span><span class="lang-fa">مدیر محصول فین‌تک · IAIS</span></h3>
+                <p><span class="lang-en">MonEasy Digital Wallet &amp; Payments · Iran Customs Administration</span><span class="lang-fa">کیف پول دیجیتال و پرداخت · گمرک ایران</span></p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2020 — 2021</div>
+              <div>
+                <h3><span class="lang-en">Associate Product Manager · IAIS</span><span class="lang-fa">دستیار مدیر محصول · IAIS</span></h3>
+                <p><span class="lang-en">EPL, Logistics Management &amp; Smart Seal</span><span class="lang-fa">اظهار الکترونیکی، لجستیک و پلمب هوشمند</span></p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2026 — PRESENT</div>
+              <div>
+                <h3>MBA — Business Administration</h3>
+                <p><span class="lang-en">Islamic Azad University, Central Tehran Branch</span><span class="lang-fa">دانشگاه آزاد اسلامی، واحد تهران مرکزی</span></p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2015 — 2019</div>
+              <div>
+                <h3><span class="lang-en">Bachelor’s Degree in Law</span><span class="lang-fa">کارشناسی حقوق</span></h3>
+                <p><span class="lang-en">Payam Noor University, Rey</span><span class="lang-fa">دانشگاه پیام نور، ری</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>
+              <span class="lang-en">Let’s talk about your next product problem</span>
+              <span class="lang-fa">درباره مسئله محصولی بعدی شما گفتگو کنیم</span>
+            </h2>
+            <p>
+              <span class="lang-en">Open to thoughtful conversations about product leadership, data platforms, AI systems, and enterprise workflows.</span>
+              <span class="lang-fa">برای گفتگوهای حرفه‌ای درباره مدیریت محصول، پلتفرم‌های داده، سامانه‌های هوش مصنوعی و جریان‌های سازمانی آماده هستم.</span>
+            </p>
+            <div class="contact-direct">
+              <a href="mailto:Pmwithalix@gmail.com">Pmwithalix@gmail.com</a>
+              <a href="tel:+989021600830" dir="ltr">+98 902 160 0830</a>
+              <span><span class="lang-en">Tehran, Iran</span><span class="lang-fa">تهران، ایران</span></span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/alihosseini98/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a class="btn btn-secondary" href="https://github.com/PMwithAlix" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a class="btn btn-secondary" href="./assets/documents/Ali-Hosseini-CV.pdf" download>
+              <span class="lang-en">Download CV ↓</span>
+              <span class="lang-fa">دریافت رزومه ↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <span>© <span id="year"></span> Ali Hosseini</span>
+    <span><span class="lang-en">Technical Product Management · Data &amp; AI</span><span class="lang-fa">مدیریت محصول فنی · داده و هوش مصنوعی</span></span>
+    <a href="#top"><span class="lang-en">Back to top ↑</span><span class="lang-fa">بازگشت به بالا ↑</span></a>
+  </footer>
+
+  <!-- Case Study Side Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="badge" id="drawerBadge"></span>
+          <h3 class="drawer-title" id="drawerTitle"></h3>
+        </div>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close case study">×</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-footer">
+        <span class="card-org" id="drawerOrg"></span>
+        <div id="drawerActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CASE_STUDIES = {
+      kavosh: {
+        org: "DAPA GROUP · 2023—PRESENT",
+        badge: { en: "Enterprise Data", fa: "داده سازمانی" },
+        title: { en: "Kavosh — Data Intelligence", fa: "کاوش — پلتفرم هوشمندی داده" },
+        metrics: {
+          en: ["~20 core tech team", "~70 broader org influence"],
+          fa: ["حدود ۲۰ نفر تیم فنی", "دامنه اثرگذاری: ~۷۰ نفر"]
+        },
+        sections: {
+          en: [
+            { h: "Problem & Context", p: "Delivery was largely reactive: backlog and roadmap were not sufficiently structured, and new data sources often required source-specific handling or hardcoded changes. The platform risked becoming harder to extend with every new dataset." },
+            { h: "My Role", p: "Technical Product Manager. I shaped product direction, benchmarked competing approaches, contributed to architecture decisions and coordinated with technical leads and experienced engineers." },
+            { h: "Key Decisions & Execution", list: [
+              "Move from one-off source handling toward a reusable data architecture that enabled new datasets without major service redesign.",
+              "Define requirements and workflows across data exploration, dataset management, search and graph analytics; shaped AI capabilities including RAG, GraphRAG and natural-language-to-SQL.",
+              "Introduce AI-assisted Jira backlog intelligence to assess task clarity, analyze developer comments and identify recurring requirement gaps."
+            ]},
+            { h: "Outcome & Evidence", p: "The roadmap and backlog became the operating baseline; the reusable architecture was implemented and used with new datasets. Interaction analytics examined response patterns and mention-response times across stakeholders." }
+          ],
+          fa: [
+            { h: "مسئله و زمینه", p: "توسعه عمدتاً واکنشی بود؛ بک‌لاگ و نقشه راه ساختار کافی نداشتند و ورود منابع جدید داده معمولاً به هندل اختصاصی یا تغییرات Hardcode نیاز پیدا می‌کرد. در نتیجه توسعه‌پذیری سیستم با هر منبع جدید دشوارتر می‌شد." },
+            { h: "نقش من", p: "مدیر محصول فنی؛ تعیین مسیر محصول، بررسی و مقایسه راهکارهای رقبا، مشارکت در تصمیم‌های معماری و هماهنگی با لیدهای فنی و مهندسان باتجربه." },
+            { h: "تصمیم‌های کلیدی و اجرا", list: [
+              "حرکت از پردازش اختصاصی هر منبع به سمت معماری داده قابل استفاده مجدد، بدون نیاز به بازطراحی اساسی سرویس.",
+              "تعریف نیازمندی‌ها و جریان‌های کار در کاوش داده، مدیریت دیتاست، جست‌وجو و تحلیل گراف؛ شکل‌دهی قابلیت‌های AI شامل RAG، GraphRAG و تبدیل زبان طبیعی به SQL.",
+              "معرفی هوشمندی بک‌لاگ Jira مبتنی بر هوش مصنوعی برای ارزیابی شفافیت تسک‌ها، تحلیل کامنت‌ها و شناسایی شکاف‌های تکراری نیازمندی‌ها."
+            ]},
+            { h: "نتیجه و شواهد", p: "نقشه راه و بک‌لاگ مبنای کار تیم شدند؛ معماری عمومی پیاده‌سازی شد و برای داده‌های جدید به کار رفت. همچنین از تحلیل تعاملات برای بررسی الگوهای پاسخ‌دهی و زمان پاسخ به منشن‌ها استفاده شد." }
+          ]
+        },
+        note: {
+          en: "Product lesson: scalability is also a product and operating-model decision—not only a technical property.",
+          fa: "درس محصول: مقیاس‌پذیری فقط ویژگی فنی نیست؛ به مدل محصول و شیوه اداره توسعه نیز وابسته است."
+        }
+      },
+      moneasy: {
+        org: "IAIS · 2021—2023",
+        badge: { en: "FinTech · B2G", fa: "فناوری مالی · دولت" },
+        title: { en: "MonEasy — Customs Digital Wallet", fa: "MonEasy — کیف پول دیجیتال گمرکی" },
+        metrics: {
+          en: ["1 → 95 customs offices", "1 → 3 payment services", "~70K registered (59K paying)"],
+          fa: ["گسترش از ۱ به ۹۵ گمرک", "۱ تا ۳ خدمت پرداخت", "~۷۰ هزار کاربر (۵۹ هزار پرداخت‌کننده)"]
+        },
+        sections: {
+          en: [
+            { h: "Problem & Objective", p: "Fragmented and manual payment touchpoints created friction in customs operations. The product objective was to digitize payments for operational services and expand adoption across a nationwide network." },
+            { h: "My Role & Execution", p: "As Product Manager (FinTech), I translated operational needs into product priorities and coordinated delivery with technical teams and stakeholders as the platform expanded to more offices and service types." },
+            { h: "Outcome", p: "The rollout expanded from one customs office to 95 and payment service categories grew from one to three. At transition, the platform had approximately 70,000 registered users, including 59,000 users who had completed payments. Revenue figures remain confidential." }
+          ],
+          fa: [
+            { h: "مسئله و هدف", p: "نقاط دریافت وجه پراکنده و فرایندهای دستی در عملیات گمرکی اصطکاک ایجاد می‌کردند. هدف محصول، دیجیتالی‌کردن پرداخت خدمات عملیاتی و گسترش استفاده در شبکه سراسری گمرک بود." },
+            { h: "نقش من و اجرا", p: "به‌عنوان مدیر محصول فین‌تک، نیازهای عملیاتی را به اولویت‌های محصول تبدیل کردم و هم‌زمان با گسترش سامانه به واحدها و خدمات بیشتر، تحویل را با تیم فنی و ذی‌نفعان هماهنگ کردم." },
+            { h: "نتیجه", p: "دامنه استقرار از یک گمرک به ۹۵ گمرک رسید و دسته خدمات پرداخت از یک به سه افزایش یافت. در زمان تحویل، پلتفرم حدود ۷۰ هزار کاربر ثبت‌نامی داشت که ۵۹ هزار نفر از آن‌ها پرداخت موفق انجام داده بودند. ارقام درآمدی محرمانه است." }
+          ]
+        }
+      },
+      laboriq: {
+        org: "INDEPENDENT · PUBLIC ACCESS",
+        badge: { en: "Labor-Market Intelligence", fa: "هوشمندی بازار کار" },
+        title: { en: "LaborIQ", fa: "LaborIQ" },
+        liveUrl: "http://87.107.166.59:2222/",
+        metrics: {
+          en: ["124K+ listings", "6 months", "1 source · JobVision"],
+          fa: ["بیش از ۱۲۴ هزار آگهی", "طی ۶ ماه", "یک منبع · جاب‌ویژن"]
+        },
+        sections: {
+          en: [
+            { h: "Problem & Objective", p: "Career decisions are often made with incomplete or anecdotal information. I built LaborIQ to make Iranian labor-market signals more accessible for job seekers, career explorers and HR users." },
+            { h: "Data Foundation", p: "Collected and structured more than 124,000 job listings over six months from one source: JobVision. Fields include job title, employer, salary, skills, city and work arrangement." },
+            { h: "Product Capabilities", list: [
+              "Salary distributions and benchmarking by role and location.",
+              "Demand signals for skills, languages and employers.",
+              "Geographic and hiring trend analysis with advanced search and exports."
+            ]}
+          ],
+          fa: [
+            { h: "مسئله و هدف", p: "تصمیم‌های شغلی اغلب بر پایه اطلاعات ناقص یا تجربه‌های محدود گرفته می‌شوند. LaborIQ را برای دسترس‌پذیرکردن داده‌های بازار کار ایران برای جویندگان کار، افراد در حال انتخاب مسیر شغلی و کاربران منابع انسانی ساختم." },
+            { h: "زیرساخت داده", p: "بیش از ۱۲۴ هزار آگهی طی شش ماه از یک منبع، جاب‌ویژن، جمع‌آوری و ساختاریافته شده‌اند. داده‌ها شامل عنوان شغلی، شرکت، حقوق، مهارت‌ها، شهر و نوع همکاری هستند." },
+            { h: "قابلیت‌های محصول", list: [
+              "توزیع و مقایسه حقوق بر اساس شغل و موقعیت جغرافیایی.",
+              "تحلیل تقاضا برای مهارت‌ها، زبان‌ها و کارفرمایان.",
+              "تحلیل جغرافیایی و روند استخدام همراه با جست‌وجوی پیشرفته و خروجی داده."
+            ]}
+          ]
+        },
+        note: {
+          en: "Coverage boundary: current analytics are based on JobVision only; this is not a census of the entire labor market.",
+          fa: "محدودیت پوشش: تحلیل فعلی فقط بر داده‌های جاب‌ویژن متکی است و نماینده تمام بازار کار نیست."
+        }
+      },
+      pahoush: {
+        org: "INTERNAL PRODUCT · IN USE",
+        badge: { en: "AI Workplace Intelligence", fa: "هوشمندی محیط کار با هوش مصنوعی" },
+        title: { en: "Pahoush Bot", fa: "بات پاهوش" },
+        metrics: {
+          en: ["~50 organizational users", "12 internal groups", "Scheduled + on-demand"],
+          fa: ["حدود ۵۰ کاربر سازمانی", "۱۲ گروه داخلی", "زمان‌بندی‌شده و درخواستی"]
+        },
+        sections: {
+          en: [
+            { h: "Problem", p: "Important context, decisions and follow-ups are scattered across group conversations. Reviewing the full history manually is costly and makes it hard to recover what matters." },
+            { h: "Current Capabilities", list: [
+              "Conversation summaries and key topics.",
+              "Extraction of decisions and follow-up items.",
+              "Scheduled and on-demand reports; review of AI requests and responses."
+            ]},
+            { h: "Adoption", p: "Used by around 50 people across 12 organizational groups, with several additional external groups using it free of charge." }
+          ],
+          fa: [
+            { h: "مسئله", p: "اطلاعات مهم، تصمیم‌ها و پیگیری‌ها در گفتگوهای گروهی پراکنده‌اند. مرور دستی تاریخچه کامل زمان‌بر است و بازیابی نکات مهم را دشوار می‌کند." },
+            { h: "قابلیت‌های فعلی", list: [
+              "خلاصه گفتگوها و موضوعات مهم.",
+              "استخراج تصمیم‌ها و موارد نیازمند پیگیری.",
+              "گزارش زمان‌بندی‌شده و درخواستی؛ ثبت و بررسی درخواست‌ها و پاسخ‌های هوش مصنوعی."
+            ]},
+            { h: "میزان استفاده", p: "حدود ۵۰ نفر در ۱۲ گروه سازمانی از آن استفاده می‌کنند و چند گروه خارج از سازمان نیز به‌صورت رایگان از آن بهره می‌برند." }
+          ]
+        },
+        note: {
+          en: "Product lesson: AI creates value when it is embedded in an existing workflow and produces something people can act on.",
+          fa: "درس محصول: هوش مصنوعی زمانی ارزش می‌سازد که در جریان کاری واقعی قرار بگیرد و خروجی قابل اقدام تولید کند."
+        }
+      },
+      timework: {
+        org: "INTERNAL TOOL · 2 TEAMS",
+        badge: { en: "Workflow Automation", fa: "خودکارسازی جریان کار" },
+        title: { en: "Bale Timework", fa: "Bale Timework" },
+        metrics: {
+          en: ["~50 users", "2 teams"],
+          fa: ["حدود ۵۰ کاربر", "۲ تیم"]
+        },
+        sections: {
+          en: [
+            { h: "Problem & Approach", p: "Work-session tracking and monthly working-hour administration involve recurring updates and follow-ups. This internal product organizes these activities in a shared workflow instead of fragmented manual handling." },
+            { h: "Core Workflows", list: [
+              "Register and calculate work sessions and activity time.",
+              "Track monthly required hours and leave.",
+              "Remind users about open sessions and retry pending message delivery."
+            ]},
+            { h: "Adoption & Evidence", p: "In use by approximately 50 people across two teams. I do not claim quantified time savings because that impact has not been measured." }
+          ],
+          fa: [
+            { h: "مسئله و رویکرد", p: "ثبت جلسات کاری و مدیریت ساعات ماهانه به پیگیری‌های تکراری نیاز دارد. این ابزار فعالیت‌ها را در یک جریان کاری مشترک سامان‌دهی می‌کند تا وابسته به پیگیری‌های دستی و پراکنده نباشند." },
+            { h: "جریان‌های اصلی", list: [
+              "ثبت و محاسبه جلسات کاری و زمان فعالیت.",
+              "پیگیری ساعات موظفی ماهانه و مرخصی.",
+              "یادآوری جلسات باز و تلاش مجدد برای ارسال پیام‌های معوق."
+            ]},
+            { h: "استفاده و شواهد", p: "حدود ۵۰ نفر در دو تیم از آن استفاده می‌کنند. چون میزان صرفه‌جویی زمانی اندازه‌گیری نشده، ادعای عددی درباره کاهش زمان ندارم." }
+          ]
+        }
+      },
+      agile: {
+        org: "INTERNAL PRODUCT · 2 TEAM LEADS",
+        badge: { en: "Team Intelligence", fa: "هوشمندی تیم" },
+        title: { en: "Smart Agile", fa: "Smart Agile" },
+        metrics: {
+          en: ["2 team leads using it", "~4 hrs/lead/week before", "~3 hrs/week personal review before"],
+          fa: ["استفاده توسط ۲ لید تیم", "~۴ ساعت بررسی هفتگی قبلی", "~۳ ساعت بررسی دستی قبلی"]
+        },
+        sections: {
+          en: [
+            { h: "Problem", p: "Team leads spent recurring time checking interactions and activity in Jira. I also spent around three hours each week reviewing Jira manually. The information existed, but turning it into a consistent view required repeated inspection." },
+            { h: "My Role & Build Approach", p: "I designed the product and architecture, compared data-ingestion approaches, structured modules and guided AI-assisted implementation. I directed prompts, code structure and tests, then reviewed the outputs." },
+            { h: "Current Capabilities & Boundaries", p: "Current indicators include mentions, unanswered mentions, average response time and worklogs, with on-demand and scheduled reporting. AI narrative analysis, automated alerts and integrations with other platforms are future directions." }
+          ],
+          fa: [
+            { h: "مسئله", p: "لیدهای تیم برای بررسی تعاملات و فعالیت‌ها در Jira زمان تکراری صرف می‌کردند. خودم نیز حدود سه ساعت در هفته Jira را دستی بررسی می‌کردم. داده وجود داشت، اما تبدیل آن به تصویری منسجم به بررسی مداوم نیاز داشت." },
+            { h: "نقش من و شیوه ساخت", p: "طراحی محصول و معماری، بررسی روش‌های دریافت داده، ساختاردهی ماژول‌ها و هدایت پیاده‌سازی با کمک هوش مصنوعی را برعهده داشتم. پرامپت‌ها، ساختار کد و تست‌ها را هدایت و خروجی‌ها را بازبینی کردم." },
+            { h: "قابلیت‌های فعلی و مرزها", p: "شاخص‌های فعلی شامل تعداد منشن، منشن‌های بی‌پاسخ، میانگین زمان پاسخ و Worklog است؛ گزارش‌ها به‌صورت درخواستی و زمان‌بندی‌شده ارائه می‌شوند. تحلیل متنی هوش مصنوعی، هشدار خودکار و اتصال به پلتفرم‌های دیگر در برنامه آینده قرار دارند." }
+          ]
+        },
+        note: {
+          en: "The figures describe previous manual workload—not measured time saved or productivity uplift.",
+          fa: "این اعداد بیانگر حجم کار دستی قبلی هستند، نه میزان صرفه‌جویی یا افزایش بهره‌وری اندازه‌گیری‌شده."
+        }
+      },
+      legal: {
+        org: "PERSONAL VENTURE · PRE-LAUNCH",
+        badge: { en: "Legal AI · In Development", fa: "هوش مصنوعی حقوقی · در حال توسعه" },
+        title: { en: "LegalTech Platform", fa: "پلتفرم LegalTech" },
+        metrics: {
+          en: ["In development", "RAG + Citations"],
+          fa: ["در حال توسعه", "RAG و استناد به منبع"]
+        },
+        sections: {
+          en: [
+            { h: "Problem & Product Principles", p: "Legal information is difficult to navigate, and unsupported AI answers can create serious misunderstandings. The product is designed for Iranian public users, with source-grounded answers, citations and explicit uncertainty." },
+            { h: "My Ownership", p: "End-to-end product ownership across problem definition, market needs, business model, user journey, architecture direction, AI/RAG knowledge design, PRD, development coordination, QA and launch preparation." },
+            { h: "Current Status", p: "In development and pre-launch. Public traction, production launch and validated revenue are not claimed." }
+          ],
+          fa: [
+            { h: "مسئله و اصول محصول", p: "دسترسی و فهم اطلاعات حقوقی دشوار است و پاسخ‌های بدون پشتوانه هوش مصنوعی می‌توانند برداشت‌های نادرست جدی ایجاد کنند. محصول برای کاربران عمومی ایران و با پاسخ مبتنی بر منبع، استناد و بیان صریح عدم قطعیت طراحی می‌شود." },
+            { h: "مسئولیت‌های من", p: "مالکیت سرتاسری محصول از تعریف مسئله و نیاز بازار، مدل کسب‌وکار و سفر کاربر تا جهت‌گیری معماری، طراحی دانش و RAG، PRD، هماهنگی توسعه، QA و آماده‌سازی عرضه." },
+            { h: "وضعیت فعلی", p: "در مرحله توسعه و پیش از عرضه است؛ ادعایی درباره جذب کاربر عمومی، عرضه نهایی یا درآمد اعتبارسنجی‌شده مطرح نمی‌شود." }
+          ]
+        }
+      }
+    };
+
+    const root = document.documentElement;
+    const themeToggle = document.getElementById("themeToggle");
+    const langToggle = document.getElementById("langToggle");
+    const menuToggle = document.getElementById("menuToggle");
+    const primaryNav = document.getElementById("primaryNav");
+    const filterButtons = [...document.querySelectorAll(".filter-btn")];
+    const projectCards = [...document.querySelectorAll(".project-card")];
+    const workCount = document.getElementById("workCount");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Theme Switcher (Light default matched to CV, Teal-slate Dark optional)
+    function setTheme(theme) {
+      root.setAttribute("data-theme", theme);
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#0D1619" : "#F7FAFA");
+      themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+      try { localStorage.setItem("portfolio-theme", theme); } catch (e) {}
+    }
+    let savedTheme = "light";
+    try { savedTheme = localStorage.getItem("portfolio-theme") || "light"; } catch (e) {}
+    setTheme(savedTheme === "dark" ? "dark" : "light");
+
+    themeToggle.addEventListener("click", () => {
+      setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+
+    function updateWorkCount() {
+      const visible = projectCards.filter(c => !c.hidden).length;
+      workCount.textContent = root.lang === "fa"
+        ? `${visible} پروژه نمایش داده شده`
+        : `${visible} ${visible === 1 ? "project" : "projects"}`;
+    }
+
+    function setLanguage(lang) {
+      root.lang = lang;
+      root.dir = lang === "fa" ? "rtl" : "ltr";
+      langToggle.textContent = lang === "en" ? "FA" : "EN";
+      langToggle.setAttribute("aria-label", lang === "en" ? "Switch to Persian" : "Switch to English");
+      document.title = lang === "en"
+        ? "Ali Hosseini — Technical Product Manager | Data & AI"
+        : "علی حسینی — مدیر محصول فنی، داده و هوش مصنوعی";
+      updateWorkCount();
+      try { localStorage.setItem("portfolio-language", lang); } catch (e) {}
+    }
+
+    let savedLang = "en";
+    try { savedLang = localStorage.getItem("portfolio-language") || "en"; } catch (e) {}
+    setLanguage(savedLang === "fa" ? "fa" : "en");
+
+    langToggle.addEventListener("click", () => {
+      setLanguage(root.lang === "en" ? "fa" : "en");
+      if (activeDrawerId) renderDrawer(activeDrawerId);
+    });
+
+    // Mobile Nav
+    function closeMobileNav() {
+      primaryNav.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") !== "true";
+      primaryNav.classList.toggle("is-open", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+    primaryNav.querySelectorAll("a").forEach(a => a.addEventListener("click", closeMobileNav));
+
+    // Project Filters
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach(b => {
+          const active = b === btn;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+        projectCards.forEach(card => {
+          card.hidden = !(filter === "all" || card.dataset.category === filter);
+        });
+        updateWorkCount();
+      });
+    });
+
+    // Case Study Drawer
+    const backdrop = document.getElementById("drawerBackdrop");
+    const drawerClose = document.getElementById("drawerClose");
+    const drawerBadge = document.getElementById("drawerBadge");
+    const drawerTitle = document.getElementById("drawerTitle");
+    const drawerBody = document.getElementById("drawerBody");
+    const drawerOrg = document.getElementById("drawerOrg");
+    const drawerActions = document.getElementById("drawerActions");
+    let lastTrigger = null;
+    let activeDrawerId = null;
+
+    function renderDrawer(id) {
+      const data = CASE_STUDIES[id];
+      if (!data) return;
+      const lang = root.lang === "fa" ? "fa" : "en";
+      drawerBadge.textContent = data.badge[lang];
+      drawerTitle.textContent = data.title[lang];
+      drawerOrg.textContent = data.org;
+
+      let html = '<div class="drawer-metrics">';
+      data.metrics[lang].forEach(m => {
+        html += `<span class="metric-chip">${m}</span>`;
+      });
+      html += "</div>";
+
+      data.sections[lang].forEach(sec => {
+        html += `<div class="drawer-section"><h4>${sec.h}</h4>`;
+        if (sec.p) html += `<p>${sec.p}</p>`;
+        if (sec.list) {
+          html += "<ul>" + sec.list.map(item => `<li>${item}</li>`).join("") + "</ul>";
+        }
+        html += "</div>";
+      });
+
+      if (data.note) {
+        html += `<div class="drawer-callout">${data.note[lang]}</div>`;
+      }
+      drawerBody.innerHTML = html;
+
+      drawerActions.innerHTML = data.liveUrl
+        ? `<a class="btn btn-primary" href="${data.liveUrl}" target="_blank" rel="noopener noreferrer">${lang === "fa" ? "مشاهده محصول زنده ↗" : "View live product ↗"}</a>`
+        : "";
+    }
+
+    function openDrawer(id, triggerEl) {
+      activeDrawerId = id;
+      lastTrigger = triggerEl;
+      renderDrawer(id);
+      backdrop.classList.add("is-open");
+      backdrop.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      drawerClose.focus();
+    }
+
+    function closeDrawer() {
+      backdrop.classList.remove("is-open");
+      backdrop.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      activeDrawerId = null;
+      if (lastTrigger) lastTrigger.focus();
+    }
+    document.querySelectorAll("[data-open]").forEach(btn => {
+      btn.addEventListener("click", () => openDrawer(btn.dataset.open, btn));
+    });
+    drawerClose.addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", e => {
+      if (e.target === backdrop) closeDrawer();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeMobileNav();
+        if (backdrop.classList.contains("is-open")) closeDrawer();
+      }
+    });
+  </script>
+</body>
+</html>
